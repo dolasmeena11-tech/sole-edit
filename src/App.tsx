@@ -152,11 +152,15 @@ export default function App() {
     setMeta('meta[property="og:title"]', 'property', 'og:title', seo.title);
     setMeta('meta[property="og:description"]', 'property', 'og:description', seo.description);
     setMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
-    setMeta('meta[property="og:image"]', 'property', 'og:image', seo.ogImage);
+    const absoluteOgImage = seo.ogImage.startsWith('/')
+      ? `${origin}${seo.ogImage}`
+      : seo.ogImage;
+
+    setMeta('meta[property="og:image"]', 'property', 'og:image', absoluteOgImage);
     setMeta('meta[property="og:image:alt"]', 'property', 'og:image:alt', seo.ogImageAlt);
     setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', seo.title);
     setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', seo.description);
-    setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', seo.ogImage);
+    setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', absoluteOgImage);
 
     let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {

@@ -8,8 +8,7 @@ import type {
 } from './types';
 
 export const IMAGES = {
-  heroRedline:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCT2pm8Fq6ApinyBcFwf7sTGm8o3jvBrlYDkoLDsVY59noV6wEYApjVU6FA5uniJJxUNWhCQFomOZHeG7LCGJsK8KPfwwCzj_jUM-tgfoMWN9LZMi1j6eETcfvND3IZeyyO4-5W_vks9OhGQKrQMvUf4s9q7nnqKHxWRuZVGzC6gf3xH_dBwrQjMp79L5Xr8UzxoZt9aP7UmaTpXcAlMDDv8Wjn24lWrwPAzt0aNvXZ4_FBCcnEbYM81HliTWl7',
+  heroRedline: '/images/editorial/hero-redline-lookbook.webp',
   look01Main:
     'https://lh3.googleusercontent.com/aida/ALJJyrDKM_-XAru9eqpFEUlPB19Ca6sFJiVWVHADSR5OVSGRmDIgeDSlgaktsp__zWkUHjQ6c6dqHBpEk1ksl6utjDgbHQUIJoXdONGT-4bL5h7jJYp6UgT2mEmk8AEPNQ6UdQht9U026rdPSJZ0g-3eys7VuoQrP9A0z6zssHuZAeYi3S_jTSCaTx0ivnrh8pfiv59GwAj6UJOpmgm5cm44FHdrbD7ATIphy6FX-H0POBmJQX7HCiGo2yyT8qmTenfrPZw',
   look01Closeup:
@@ -28,16 +27,13 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrBdgSK_fib3t2Jr0VF7dsPMMUozlupCgqgaqJLgeG0zNxhAbztmLfVAu8-AbdOE_ZTc-e4PXwnYT0nc72bCDDgQ3j8sz0rSKnQOKwz8nxrVyOYe4FbCfZxaxl-eEf3IrTt1yxel4LR7-b9bY55qD4zzPa_Bek1iYbuGu_d3AOz6LsY58CrOaDtjhOzztT1LF9EJHINoO29Wzjgz7_p6HPpSFd0jLo-5BUymV0HHrO1qUagjmwmP2mbC6Clyofw',
   detailRedSole:
     'https://lh3.googleusercontent.com/aida/ALJJyrCXldJ6h0MeeZMoS5yWwptDgyKjqFVF8z_SA4WTpQY985KD-j06xPQ0a-lenfHnFRA2O14pwYTlATFkU4ivEUdc10tgvGUvGuWV0dcYvOkG42RCSPntGNSzSML2wZ-Jw-josc3t8gaOZe5bZvv6k5HAM_UWu2Ej_2_a87DG6w3RnR2hNYPkM2qSRyCRuIibIdPsSgmN_fJCzkg1ilGODSk0BHYCT-yJ3WSeIJPtzPJEU0OHXAUExHp1Xw',
-  heelStiletto:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAJctmIzY_s9auHEFWeqGODu8w83XXukyN6Hko8m6qFXepn9u3m6PdzlwA4YNO2xM4caae4WscjYNtH5r4be-MdmT4j80gGhqxaUjV2oLQkAl9LFDN4j4d8aQC5YraJoOnSDy9azQXEpH9v_GRCMvYy-2NiVSx6GH7PsDGlO8LGP41pco0h4SP8U1Th3Nq3RCVD6t-Mm1oy8ctxeAFS43o1Djpl8-Ex636_Kdd2zRGqie7tqSRwBQ',
-  heelBlock:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBVy2kJbh2-BhMH734mmYVKYay800mVPbfVIkcATk6N1eoMloVIbYYehZVlqekVF1n2U5ka_9U8BXekQU3HSmoEuYDh3KeMSw2fWiXoMmNVpy6fQIlPjJDjrflilkRIdjMZTWfHrcvVyJR_P0s3haeHK5az6MJ5hxJE88LHTxw3SVaTS0DAF3CMzTvlwkPXftHSVZh1V36lr_lxmmID_qmgf1oI0Al8f7DLHh_LBU6hL0nKEQ',
-  heelKitten:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBnVFpDkayIRgN1yCckfN1vOBA8e4Rf7-7ac1JPKhmMJBbsZb57eNjW8Xjsi-KmjMHJEFhxAq1FvtbF1QQxNZmaBQHq4VlQWw0IqfLh0SW7U71ouqx42kfX_35SKa87ckhsjyCV42SYoLcYMXSNwWL_sHcFaA1s53Hf3qFjnVHJKNp1LwrBTP2ALyjZioU5cjDiNgDvNGy4cerGg1-GlvD17L6ecHHAdgTzZwAN1vdhlklFWA',
+  heelStiletto: '/images/heels/crimson-rhinestone-stilettos.webp',
+  heelBlock: '/images/heels/emerald-low-block-heels.webp',
+  heelKitten: '/images/heels/black-suede-kitten-heel-pumps.webp',
   heelPlatform:
     'https://lh3.googleusercontent.com/aida/ALJJyrBEOMmV9k_YUwc3mDjplpF95pOW9B2NckOY7HjDiD0IK_HaPClDc5EWpxSJv-pSAosZf9eiNI4bt963ouNB5BG3eQycLqepf4z2_aYOFmh-VW-P2C4xp92AexY9cokpBPPDeZL5MtOiG7G6KI0ll4kfMrZHvtC1eyGoCzl7PssPJ5HfeahOtEu-0XJF5VNLTL0-6paS37c_I74EiFrwJdLKikaHTQmPCG1Fv3WjvlW8T9DWFAe_',
-  heelSlingback:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDCW8K_3x0HQY1IELKTWHIY4lMFGjG-93BHYYOc6Ari1LzMVPWgWmH0GuRxgHJPhDUhQwGomv7K4-BhaNAUXnLtS-Hep1hk6mqSf-EI63u2tEX2GqBwfZwFTuGg-riILt6fQa2JQSgZWuwpnH02EKfsaiFeYtDQeOD7rPZDmMXtVywMSqSaxItEQqMqWPyVXdw8ezbdlYsm9Pa3vEAOslg3TxlR8H82KQy1UXKtJWwPg5ql46_6N7ir',
+  heelSlingback: '/images/heels/cognac-leather-office-slingbacks.webp',
+  heelConePending: '/images/heels/cognac-leather-cone-heels.webp',
   heelMaryjaneBlack:
     'https://lh3.googleusercontent.com/aida/ALJJyrDT24E_eeFhzLBBW5VeUFxzwjaLZ46y28u-DrDgc8R3VRAJYMOTtF1qTztUOBBgJeqtOl_fXIa0ZJaT7UDbw55pyPJndF5qxqquJPUOmG_OEEyhvEtQCFQMXDS9E0lBTcYIeQrlDAysWXoxLi7xgCohSbgz1QfEC4U5lhphpW-JgVPcqqqXDaUroalGqW6Yd5my1mSce9bUexWVtdPkV2rdvmGJIgG5g6diDI_A4TiingOI3PGFD3-GkoY1eNA',
   heelSculpturalGold:
@@ -58,14 +54,13 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrAbpWz6ryg_vqi9He7IIaG4z52hnUAp04A2R8A2s0KObos3XZcwWVYRCsk4dInEpxl9L3U7Va3y8srvInamB4_rEhgFuSsdHRGqlYDEFEXOEqjOzCpFUZkSHojQh0spWSCKNRBeu2Iwe6gNVFuc0X4vcLbbaOq-A5sc91ismv1XUg0uEUgD4nbxyGLAUeLzmGHmOzpdNp9HgfUCWUvd5tFI-pMVOwn_YKgfJotm6BW32GO87n4iDa_6rZi5YNJE',
   heelTstrapNoir:
     'https://lh3.googleusercontent.com/aida/ALJJyrC6axGGZcPBCjwT4LSUmRwbRePDC9LsswBZecQJ593L-6_J5LjVWbNfly2dGiwnDEN37drjvuEHndo7zzbtwAtQr_Bp3r-mhKbSgmb_H5bV-fmJe57wrdWTk9bGMxkPSiOtCQD0Ce1b4gVMMJ5JABUi0pABEEtLlNJh2okL6gUryrwe0wKRXUaeKNcKxyravLHPaNSYIHFUvcyf_iiJX9RlVtbGxkiG85kWkqaSwwPZET8FqMAz_UKl9IU',
-  heelDorsayNude:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDt4qk8rhiu-ExS6a5psnzco2HxoMGP9bJ9OMANgi_BgJ_s2W_zV6DB9dKC2KWdaWW_FPF5-qXU615620noOG3piUS6Ge2uAr8_qKEGHFyrUSLYmn0huYC2ltZfjFrcekr-qt_fO-gLqBN5Urrw-dMBX9xvqKlUSdLQXUB5rVSIqvr0X_o5NyaLMSm0PF48CWmhqvmlXuaKset9p5AtZwKj8eK2ZsMyxmsXuf6hbL-KPXjQ_-FxBlccvxo',
+  heelDorsayNude: '/images/heels/nude-patent-dorsay-heels.webp',
   heelTransparent:
     'https://lh3.googleusercontent.com/aida/ALJJyrA3M-Ijmcnr8BipMdZ-SjFaiHtSkyY-xeyBMP7f4r2rfxrY-JoTI_R8Ig0-L-f-IxDYrnDxX0nxrT1ia69ESWMqKuJ9tCx_xsULbxPv3wJy0dRrHa7SIlnjfALzrddUI9ksrB2Ti0n2WcoMsNkgymgGAWtFUSQFdmvBwOq_3_XXAKB-k-AbJqQaaQnAQ4iBDMqOfzt-DUNnUmc2pevSnnliZV-kEnucqIw1gmqIRhGQyfj9T2Qg0cLEqdY',
   heelFeatherBlush:
     'https://lh3.googleusercontent.com/aida/ALJJyrASyTEY9Bdy3MNQFVlckRUaCavlKda4yQqMYwYAcSWcWqVxkF0K1D3fEFI83aFhBbPjANV2efttVWywfc9Iay3efDZxl9g9csiKLNEyfH1m5kpv3S3ixXDXHHXEXgrAhzHSOilFlX6Xkm78OGyAbccpznHQ6VTfE76hOiKmECrmhoC6TwyW7nTgPfdxZZ7Yb7rI6ZxvYs76djL7hMy4-dxVkXZFSd6CqY9T09FKoSLuBAKCqGAWzvZHgnunsw',
-  flatBalletRose:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBcqyWJqz4lo1GUK4HoupHokgO0XmvD-L9R_cAR8dMO0f0EpqoutuoyEanQEueUondnuMm4qmHCvvv7JFaGGtnLxr6NyTXlowuLDVKKroagJPqOkeiUJSuLIx5XzcUh2tKQ87pg4cyPuxan3fwwN3QUJWN11C5dC6LvMKoL81sgKLuMc0WKpdNwn2diF6j9adIj2PYWmNHGu4iYdouYViCTnioKQeYvBAj1fo0aZLO4YKEbJlsKvL3IsAs',
+  flatBalletRose: '/images/flats/celeste-blush-ballet-flat.webp',
+  flatRoseSatinPending: '/images/flats/rose-satin-ribbon-ballet.webp',
   flatBalletNoir:
     'https://lh3.googleusercontent.com/aida/ALJJyrCGBJxnq7ueDYRztbeX_dyLpIcUhOGMbnm8XsHfIDUAFA_IRCH1sZO4uCa_sY8yf4lR1or1tQ44VMJsSns3XbRn_SiP06MWFwI0hwhzmvIByi6eFVVN3yv5S8IBSZlHdqYDMTQO8MSO4ZWzAXTlBMy8a4qkrEqCtkSMPDZA16sbV3tNTzgKeOm0qwKmL9cs-sB56gFzivHml-h_bmfhjxkEBOZno6ZsWLTifGCA3mbIOUuNV7ugd_LJFmA',
   flatMeshIvory:
@@ -84,8 +79,8 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrCm1NPbOaBNI0kWYnW3lQ5an98-OHzmXwOyAYRXBmGe2GAg1sJ2mO9k9yvMqwieFVw2qh3qy1vMOfP-R1IHibZIthAjuoGmPpObvbL282SB2_3vMma74zTwCXbth3mjs1XhnJvCjWmZsfKINu0DMifhO1G1YvFDSiq5wl2hxnZ1nBfEnco3_c3vLwHUOG0-L_3qjYAVasH4y80Y1fIvPwrUd7VdJmu_zMU2SaxQ7aqCuwuNCEYUmud0845C',
   flatKolhapuriRust:
     'https://lh3.googleusercontent.com/aida/ALJJyrB6DdraIsJeQRQ5APGLBkWQYHK2fr4-vXLOLAwtf8HDxtXjzuS7yNLnGzxTiaS82KRz3EddCOvAGBem8ymhoLXvE5zsAIHPPJijKDT3WsQpZpiCj2WudEdUsV49pblc-M_Z6yC5B8RerUT-L752AihnONRAjhDg7UODU3xF6k_SssAEMYeV_LYLEj-js59X0OPXyBhpYfH4p8OzemjsU31_cceqm_ZbDy26AYOHjxyXginVo5Swiiyse4j7Nis',
-  shoeSneakerWhite:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBeTyHE12m4xBtu9E1HVDQRnHz2Vd5ggFslL2AmgWe8L3ZCSN9KTdfh1HqzhOMnu20-kzmWNpBjhleWs1QOwq4iXfrVtfc6xtEJTjzBpqRMtBH81_30sKEni7nM3G5ZqzUwKD85SRypLwrqUaAnbtAsCd5sWd4CtKaPbPeXGc4JAMkv3zLaROXzicqjp0GUI-yZK7ll6UtpDSVvjoYZl6eDr_TKEXCJk5bjQZyyKcQmwY0T2KhF-n3tE4k8',
+  shoeSneakerWhite: '/images/sneakers/louisa-crisp-court-sneaker.webp',
+  shoePlatformCreamPending: '/images/sneakers/elevated-cream-platform-sneaker.webp',
   shoeChunkySage:
     'https://lh3.googleusercontent.com/aida/ALJJyrAV82Pqo0WzNvFPEZRgyCqx6q2d8FNhgCSnomg6guOW6x7o1xbpM2JA5I3bcft9tvh9w6exWJaUwRTx-nbR4ONSBLt1808RICogT2TM23dW3d7uohFzfnMdvTTtuc8pgejqWEUBSCGcqXlqyJeDmC4NYS8x-uaDT_B-MYfLe_3UvA72UWq4JGtwjKtvagPbA_E_35SK-sBCQNVdTIDd3yjJ0S-sGArQ-XsneYPzuzTNPFwWyDYtgGDs2Iw',
   shoeChunkyBlush:
@@ -108,8 +103,8 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrByHx9OguCW98QIeCMObNTAje7t-lapS3RZRo5uWf2_DVUNv-KzGmBFiErFElmDaEVPGj31azkZp8zj4Qs6iiQuKvj5gbIDv7S-QVY7NFXLu_RzllMgQTTK9NzM1MgB-NuKKGqeJV7p2Fzk38f2Gmr-YyfBY3p_ucrG68yrYgoDF72Pjo-cZBfj-ce8QKpZBLw472dAFWIWKzYYwH565wCc7e7YjE8scA5uJ3jw-CXSlSRl',
   bootChelseaNoir:
     'https://lh3.googleusercontent.com/aida/ALJJyrDMRXG9JGzQTeK-TsHjL98sBlsevfLmZfGvE0e5ydaq5OuLTum03yOItfiNonHSG6OytT6xICnds5GOysqCvjDsj0PTVwpPPRxtvJn2ucnaIjeG-Wx_v9xo1GIsKb9uoLeQ1_hyBnNyMSpQ8M3E6j5jDIil2ILklwEU3ztNHrI62Yxw90oZ9YwHBch3CRH5D1I3dhvQ2CGlbU3El9FqBPZ-5zTgBIjr7DrvdGbHSOognEci0eFGIi4HpAVq',
-  bootKneehighCognac:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDy5oCjJagxrZzMSqjoS7S0j5uTNULpxneuJ37bid7qmxAvlYRUQfUXOBxUvEHMlXsgSZZgFJGJyf1REj1ptULkQM7451BkEXuxevIQ8ZPko61gmV6tbuFzWOIWM58EQpendhfBTKuqEJEgjwNOdRdIO7mFESMFMBcEB0gRSZRReDqTx4WlK2ve6Xe_CbuKQvpvusowAQajfmEaDrvEOWBDxmbPxhbM1x_qOoTqqthr4BoUifck22WJyCDFoCCC',
+  bootKneehighCognac: '/images/boots/cognac-knee-high-boots.webp',
+  bootOverTheKneePending: '/images/boots/espresso-over-the-knee-boots.webp',
   bootWesternSuede:
     'https://lh3.googleusercontent.com/aida/ALJJyrBRQR_rq1KHbpU6PQQ1cZgrnMSHtKPW1PVH9FRolRUJ05N9Iwz0q2B9PjILqK73pLcOsjdWJXuSPrb-0PoB1MIqxtI3BN4logvQhh2XTrWTfXMIzDl6gNCbdPwhmKK4f00L6wkxDLkE5jEq96sOKCWZsAzpqDgIXi9KSU3faisB_GTkw9bOWP2KW13Qj-Jrxil2klJWez-sPB4VX2OZo8RLweNYncqqoEhFXwCSC44eRguIsvnE3xFSq4A1',
   bootCombatOlive:
@@ -245,7 +240,7 @@ export const HEELS_PRODUCTS: ProductItem[] = [
   { id: 'heel-9', catalogue: 'heels', category: 'Sculptural Heels', badge: "EDITOR'S PICK", name: 'Sculptural Heels', price: 3799, priceDisplay: '₹3,799', profileLabel: 'Heel Profile', height: '85mm Architectural Gold', material: 'Black Calfskin & Sculpted Brass', description: 'Artistic geometric heel structure uniting architectural drama with balance.', image: IMAGES.heelSculpturalGold },
   { id: 'heel-10', catalogue: 'heels', category: 'Strappy Heels', badge: 'BESTSELLER', name: 'Golden Strappy Heels', price: 2799, priceDisplay: '₹2,799', profileLabel: 'Heel Profile', height: '85mm Slim Heel', material: 'Midnight Navy Silk Satin', description: 'Minimalist tubular straps wrap the ankle for luminous evening occasions.', image: IMAGES.heelStrappy },
   { id: 'heel-11', catalogue: 'heels', category: 'T-Strap Heels', badge: 'NEW ARRIVAL', name: 'T-Strap Heels', price: 2499, priceDisplay: '₹2,499', profileLabel: 'Heel Profile', height: '70mm Vintage Heel', material: 'Patent Noir & Brass Buckle', description: 'Vintage-inspired T-shaped straps framing the instep with timeless grace.', image: IMAGES.heelTstrapNoir },
-  { id: 'heel-12', catalogue: 'heels', category: 'Cone Heels', badge: "EDITOR'S PICK", name: 'Cone Heels', price: 2699, priceDisplay: '₹2,699', profileLabel: 'Heel Profile', height: '75mm Tapered Cone', material: 'Burnished Cognac Leather', description: 'Distinctive cone-shaped heel offering architectural poise and easy wear.', image: IMAGES.heelSlingback },
+  { id: 'heel-12', catalogue: 'heels', category: 'Cone Heels', badge: "EDITOR'S PICK", name: 'Cone Heels', price: 2699, priceDisplay: '₹2,699', profileLabel: 'Heel Profile', height: '75mm Tapered Cone', material: 'Burnished Cognac Leather', description: 'Distinctive cone-shaped heel offering architectural poise and easy wear.', image: IMAGES.heelConePending },
   { id: 'heel-13', catalogue: 'heels', category: 'Flared Heels', badge: 'NEW ARRIVAL', name: 'Flared Heels', price: 2899, priceDisplay: '₹2,899', profileLabel: 'Heel Profile', height: '80mm Flared Base', material: 'Optical PVC & Silver Leather', description: 'Wider heel base with a flared silhouette paired with minimalist clear straps.', image: IMAGES.heelTransparent },
   { id: 'heel-14', catalogue: 'heels', category: 'Peep-Toe Heels', badge: 'BESTSELLER', name: 'Peep-Toe Heels', price: 2399, priceDisplay: '₹2,399', profileLabel: 'Heel Profile', height: '75mm Classic Heel', material: 'Burgundy Smooth Calfskin', description: 'Open-toe design with a classic heel for effortless warm-weather elegance.', image: IMAGES.heelPeeptoeBurgundy },
   { id: 'heel-15', catalogue: 'heels', category: "D'Orsay Heels", badge: "EDITOR'S PICK", name: "D'Orsay Heels", price: 2799, priceDisplay: '₹2,799', profileLabel: 'Heel Profile', height: '85mm Pointed Pump', material: 'Warm Nude Patent Leather', description: 'Side-cut design with an elongated silhouette in minimal sand-nude leather.', image: IMAGES.heelDorsayNude },
@@ -279,7 +274,7 @@ export const FLATS_PRODUCTS: ProductItem[] = [
   { id: 'flat-9', catalogue: 'flats', category: 'T-Strap Flats', badge: "EDITOR'S PICK", name: 'Clara Olive T-Strap Flat', price: 1699, priceDisplay: '₹1,699', profileLabel: 'Sole Profile', height: '10mm Flexible Rubber-Crepe', material: 'Muted Olive Nappa Leather', description: 'Breathable olive nappa leather T-strap flat with antique brass buckle and cushioned footbed.', image: IMAGES.flatSandalOlive },
   { id: 'flat-10', catalogue: 'flats', category: 'Kolhapuri Flats', badge: 'BESTSELLER', name: 'Aanya Heritage Kolhapuri', price: 1599, priceDisplay: '₹1,599', profileLabel: 'Sole Profile', height: '12mm Artisanal Leather Sole', material: 'Hand-Braided Terracotta & Gold Leather', description: 'Artisanal Kolhapuri silhouette featuring traditional braided straps and whipstitched edges.', image: IMAGES.flatKolhapuriRust },
   { id: 'flat-11', catalogue: 'flats', category: 'Pointed-Toe Flats', badge: 'NEW ARRIVAL', name: 'Almond Toe Mesh Sling Flat', price: 2099, priceDisplay: '₹2,099', profileLabel: 'Sole Profile', height: '10mm Low Heel', material: 'Ivory Mesh & Calfskin', description: 'Elongated pointed-toe flat combining translucent mesh panels with structured leather.', image: IMAGES.flatMeshIvory },
-  { id: 'flat-12', catalogue: 'flats', category: 'Satin Flats', badge: "EDITOR'S PICK", name: 'Rose Satin Ribbon Ballet', price: 1999, priceDisplay: '₹1,999', profileLabel: 'Sole Profile', height: '10mm Flexible Sole', material: 'Dusty Rose Silk Satin', description: 'Softly draped rose satin flat with wrap-around ankle ribbons for romantic styling.', image: IMAGES.flatBalletRose },
+  { id: 'flat-12', catalogue: 'flats', category: 'Satin Flats', badge: "EDITOR'S PICK", name: 'Rose Satin Ribbon Ballet', price: 1999, priceDisplay: '₹1,999', profileLabel: 'Sole Profile', height: '10mm Flexible Sole', material: 'Dusty Rose Silk Satin', description: 'Softly draped rose satin flat with wrap-around ankle ribbons for romantic styling.', image: IMAGES.flatRoseSatinPending },
 ];
 
 export const SHOES_CATEGORIES = [
@@ -303,7 +298,7 @@ export const SHOES_PRODUCTS: ProductItem[] = [
   { id: 'shoe-1', catalogue: 'shoes', category: 'Classic Sneakers', badge: 'BESTSELLER', name: 'Louisa Crisp Court Sneaker', price: 2499, priceDisplay: '₹2,499', profileLabel: 'Sole Profile', height: '25mm Cupsole', material: 'Optic White Full-Grain Calfskin', description: 'Minimalist low-top court sneaker in optic white leather with tonal stitching.', image: IMAGES.shoeSneakerWhite },
   { id: 'shoe-2', catalogue: 'shoes', category: 'Retro Sneakers', badge: 'NEW ARRIVAL', name: 'Nora Sage Retro Runner', price: 2799, priceDisplay: '₹2,799', profileLabel: 'Sole Profile', height: '35mm Gum Sole', material: 'Muted Sage Suede & Breathable Mesh', description: 'Vintage-inspired low-profile runner in sage suede and cream mesh.', image: IMAGES.shoeChunkySage },
   { id: 'shoe-3', catalogue: 'shoes', category: 'Chunky Sneakers', badge: "EDITOR'S PICK", name: 'Mila Dusty Rose Chunky Sneaker', price: 3199, priceDisplay: '₹3,199', profileLabel: 'Sole Profile', height: '48mm Platform Tread', material: 'Dusty Rose & Mocha Nubuck', description: 'Architectural dusty rose and mocha nubuck trainer balancing bold proportions.', image: IMAGES.shoeChunkyBlush },
-  { id: 'shoe-4', catalogue: 'shoes', category: 'Platform Sneakers', badge: 'BESTSELLER', name: 'Elevated Cream Platform Sneaker', price: 2899, priceDisplay: '₹2,899', profileLabel: 'Sole Profile', height: '42mm Flatform Sole', material: 'Optic White Calfskin', description: 'Crisp white leather sneaker elevated on a clean, cushioned platform cupsole.', image: IMAGES.shoeSneakerWhite },
+  { id: 'shoe-4', catalogue: 'shoes', category: 'Platform Sneakers', badge: 'BESTSELLER', name: 'Elevated Cream Platform Sneaker', price: 2899, priceDisplay: '₹2,899', profileLabel: 'Sole Profile', height: '42mm Flatform Sole', material: 'Optic White Calfskin', description: 'Crisp white leather sneaker elevated on a clean, cushioned platform cupsole.', image: IMAGES.shoePlatformCreamPending },
   { id: 'shoe-5', catalogue: 'shoes', category: 'High-Top Sneakers', badge: 'NEW ARRIVAL', name: 'Canvas High-Top Trainer', price: 2999, priceDisplay: '₹2,999', profileLabel: 'Sole Profile', height: '28mm Rubber Sole', material: 'Warm Cream Canvas & Tan Suede', description: 'Structured ankle-covering high-top sneaker in cream canvas with tan suede paneling.', image: IMAGES.shoeSneakerHightop },
   { id: 'shoe-6', catalogue: 'shoes', category: 'Mesh Sneakers', badge: 'NEW ARRIVAL', name: 'Airy Sage Mesh Runner', price: 2699, priceDisplay: '₹2,699', profileLabel: 'Sole Profile', height: '38mm Cushioned Sole', material: 'Technical Mesh & Suede', description: 'Featherlight breathable mesh sneaker engineered for effortless all-day movement.', image: IMAGES.shoeChunkySage },
   { id: 'shoe-7', catalogue: 'shoes', category: 'Slip-On Sneakers', badge: "EDITOR'S PICK", name: 'Blush Suede Slip-On', price: 2399, priceDisplay: '₹2,399', profileLabel: 'Sole Profile', height: '24mm Rubber Cupsole', material: 'Dusty Rose Nubuck', description: 'Laceless slip-on sneaker in soft nubuck for quick weekend errands and travel.', image: IMAGES.shoeChunkyBlush },
@@ -334,7 +329,7 @@ export const BOOTS_PRODUCTS: ProductItem[] = [
   { id: 'boot-5', catalogue: 'boots', category: 'Combat Boots', badge: 'BESTSELLER', name: 'Combat Boots', price: 3499, priceDisplay: '₹3,499', profileLabel: 'Shaft & Heel', height: '40mm Commando Sole', material: 'Deep Olive Grained Leather', description: 'Edgy lace-up boots in deep olive leather grounded on a durable commando tread.', image: IMAGES.bootCombatOlive },
   { id: 'boot-6', catalogue: 'boots', category: 'Platform Boots', badge: "EDITOR'S PICK", name: 'Platform Boots', price: 3799, priceDisplay: '₹3,799', profileLabel: 'Shaft & Heel', height: '75mm Block / 25mm Platform', material: 'Espresso Box Calfskin', description: 'Elevated chunky sole ankle boot in rich espresso leather for effortless winter height.', image: IMAGES.bootPlatformEspresso },
   { id: 'boot-7', catalogue: 'boots', category: 'Sock Boots', badge: 'NEW ARRIVAL', name: 'Heeled Sock Boots', price: 3499, priceDisplay: '₹3,499', profileLabel: 'Shaft & Heel', height: '70mm Slim Heel', material: 'Burgundy Ribbed Stretch Knit', description: 'Fitted silhouette with a sleek heel in deep burgundy stretch knit for second-skin comfort.', image: IMAGES.bootSockBurgundy },
-  { id: 'boot-8', catalogue: 'boots', category: 'Knee-High Boots', badge: "EDITOR'S PICK", name: 'Over-the-Knee Boots', price: 4799, priceDisplay: '₹4,799', profileLabel: 'Shaft & Heel', height: '65mm Block Heel', material: 'Espresso Stretch Suede', description: 'Statement thigh-high silhouette in velvety espresso suede with an effortless inner zip.', image: IMAGES.bootKneehighCognac },
+  { id: 'boot-8', catalogue: 'boots', category: 'Knee-High Boots', badge: "EDITOR'S PICK", name: 'Over-the-Knee Boots', price: 4799, priceDisplay: '₹4,799', profileLabel: 'Shaft & Heel', height: '65mm Block Heel', material: 'Espresso Stretch Suede', description: 'Statement thigh-high silhouette in velvety espresso suede with an effortless inner zip.', image: IMAGES.bootOverTheKneePending },
 ];
 
 export const ALL_PRODUCTS: ProductItem[] = [
