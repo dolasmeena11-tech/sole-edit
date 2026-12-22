@@ -1,0 +1,6 @@
+{
+  "name": "THE SOLE EDIT",
+  "description": "Every Step Has a Style. A curated women's footwear fashion catalogue and editorial showcase featuring heels, flats, shoes, boots, curated collections, and fashion history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

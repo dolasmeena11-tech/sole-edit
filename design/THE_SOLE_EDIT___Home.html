@@ -1,0 +1,811 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE SOLE EDIT — Every Step Has a Style.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25be401d2449966b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F5F0',
+        'burgundy': '#720F20',
+        'deep-wine': '#4B101B',
+        'soft-beige': '#DED5CA',
+        'charcoal': '#292727',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#720F20',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F2E4E6',
+        'light-on-primary-container': '#4B101B',
+        'light-secondary': '#DED5CA',
+        'light-on-secondary': '#292727',
+        'light-secondary-container': '#EFE9E1',
+        'light-on-secondary-container': '#292727',
+        'light-tertiary': '#4B101B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#F8F5F0',
+        'light-on-surface': '#292727',
+        'light-surface-variant': '#EFE9E1',
+        'light-on-surface-variant': '#5A5350',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F4',
+        'light-surface-container': '#F2EDE6',
+        'light-surface-container-high': '#EAE3DA',
+        'light-surface-container-highest': '#DED5CA',
+        'light-outline': '#8C827A',
+        'light-outline-variant': '#DED5CA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-zoom': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+
+    <!-- Minimal Luxury Header (Reference Layout: Left Links | Center Serif Logo | Right Actions) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md grid grid-cols-3 items-center gap-gutter-md">
+        <!-- Left Navigation -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../heels/HeelsCatalogue.html" class="font-label text-label-sm uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change tracking-widest">Shop</a>
+          <a href="#heel-edit" class="font-label text-label-sm uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change tracking-widest">New Arrivals</a>
+          <a href="../collections/Collections.html" class="font-label text-label-sm uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change tracking-widest">Collections</a>
+          <a href="../journal/Journal.html" class="font-label text-label-sm uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change tracking-widest">Journal</a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <div class="lg:hidden flex items-center">
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <!-- Centered Serif Logo -->
+        <a href="TheSoleEditHome.html" class="flex flex-col items-center text-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="headline-md" class="font-display text-headline-sm md:text-headline-md text-light-primary tracking-widest uppercase">THE SOLE EDIT</span>
+        </a>
+
+        <!-- Right Navigation & Search -->
+        <div class="flex items-center justify-end gap-gutter-lg">
+          <button id="search-toggle-btn" type="button" aria-label="Open catalogue search" class="font-label text-label-sm uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change tracking-widest inline-flex items-center gap-gutter-xs">
+            <span class="hidden sm:inline">Search</span>
+            <span class="material-symbols-outlined text-body-lg sm:hidden" aria-hidden="true">search</span>
+          </button>
+          <a href="../about/About.html" class="hidden lg:inline font-label text-label-sm uppercase text-light-on-surface hover:text-light-primary transition-colors duration-state-change tracking-widest">About</a>
+        </div>
+      </div>
+
+      <!-- Expandable Global Search Bar -->
+      <div id="global-search-panel" hidden class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-3xl mx-auto px-gutter-lg py-gutter-md">
+          <form action="../heels/HeelsCatalogue.html" method="get" role="search" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" class="flex items-center bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm focus-within:border-light-primary">
+            <input name="q" type="search" aria-label="Search footwear catalogue" placeholder="Search stilettos, kitten heels, slingbacks, loafers, boots..." class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+            <button type="submit" aria-label="Submit search" class="text-light-on-surface-variant hover:text-light-primary p-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="TheSoleEditHome.html" aria-current="page" class="font-label text-label-md uppercase text-light-primary py-gutter-xs">Home</a>
+        <a href="../heels/HeelsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">Shop · Heels</a>
+        <a href="../flats/FlatsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">Flats</a>
+        <a href="../shoes/ShoesCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">Shoes</a>
+        <a href="../boots/BootsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">Boots</a>
+        <a href="../collections/Collections.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">Collections</a>
+        <a href="../journal/Journal.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">Journal</a>
+        <a href="../about/About.html" class="font-label text-label-md uppercase text-light-on-surface py-gutter-xs">About</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION – THE SIGNATURE EDIT -->
+      <section class="relative w-full bg-light-surface overflow-hidden border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto relative min-h-[540px] lg:min-h-[680px] flex flex-col justify-between px-gutter-lg py-section">
+          <!-- Full-Width Editorial Studio Photograph -->
+          <div class="relative w-full aspect-[16/10] lg:aspect-[16/9] max-h-[620px] overflow-hidden bg-light-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCT2pm8Fq6ApinyBcFwf7sTGm8o3jvBrlYDkoLDsVY59noV6wEYApjVU6FA5uniJJxUNWhCQFomOZHeG7LCGJsK8KPfwwCzj_jUM-tgfoMWN9LZMi1j6eETcfvND3IZeyyO4-5W_vks9OhGQKrQMvUf4s9q7nnqKHxWRuZVGzC6gf3xH_dBwrQjMp79L5Xr8UzxoZt9aP7UmaTpXcAlMDDv8Wjn24lWrwPAzt0aNvXZ4_FBCcnEbYM81HliTWl7" alt="Female model striding in flowing cream wool coat, charcoal trousers, and black slingback heels with burgundy-red lacquered heels" class="w-full h-full object-cover object-center" data-stitch-original-src="2c2913172d0643cd===../../images/hero_redline_lookbook.jpg">
+            <!-- Subtle ivory edge scrim on bottom/right for crisp serif & CTA legibility -->
+            <div class="absolute inset-0 bg-gradient-to-t from-light-surface/85 via-transparent to-light-surface/30 pointer-events-none"></div>
+
+            <!-- Oversized Burgundy Serif Headline Spanning Across Hero -->
+            <div class="absolute inset-x-0 top-6 sm:top-10 lg:top-10 text-center px-gutter-md pointer-events-none">
+              <h1 data-design-text-token="display-lg" class="inline-block bg-light-surface/90 px-gutter-lg py-gutter-xs font-display text-display-lg-mobile sm:text-display-md lg:text-display-lg text-light-primary uppercase tracking-tight leading-none text-balance">
+                THE ART OF EVERY STEP
+              </h1>
+            </div>
+
+            <!-- Bottom-Right Subtitle + Burgundy Rectangular CTA -->
+            <div class="relative lg:absolute lg:right-10 lg:bottom-10 bg-light-surface/95 lg:bg-light-surface/90 border border-light-outline-variant p-gutter-lg lg:p-gutter-xl max-w-sm flex flex-col items-start gap-gutter-md mt-gutter-md lg:mt-0">
+              <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface tracking-widest">
+                A curated world of contemporary women&#39;s footwear.
+              </p>
+              <a href="../heels/HeelsCatalogue.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-none uppercase tracking-widest hover:bg-deep-wine focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Explore the Collection</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. THE LOOKBOOK — Asymmetrical Editorial Collage -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section lg:py-16">
+        <div class="mb-gutter-xl">
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary uppercase tracking-tight">THE LOOKBOOK</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <!-- Look 01 & Look 02 Top Row -->
+          <article class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-end">
+            <div class="sm:col-span-8 aspect-[3/4] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKM_-XAru9eqpFEUlPB19Ca6sFJiVWVHADSR5OVSGRmDIgeDSlgaktsp__zWkUHjQ6c6dqHBpEk1ksl6utjDgbHQUIJoXdONGT-4bL5h7jJYp6UgT2mEmk8AEPNQ6UdQht9U026rdPSJZ0g-3eys7VuoQrP9A0z6zssHuZAeYi3S_jTSCaTx0ivnrh8pfiv59GwAj6UJOpmgm5cm44FHdrbD7ATIphy6FX-H0POBmJQX7HCiGo2yyT8qmTenfrPZw" alt="Look 01 full-length charcoal blazer suit with ivory and burgundy pointed pumps" class="w-full h-full object-cover" data-stitch-original-src="8696d7855eb9c8b0===../../images/lookbook_01_power_pump.jpg">
+            </div>
+            <div class="sm:col-span-4 flex flex-col gap-gutter-md">
+              <div class="aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWZe0Ow9md8edKTIPNB7utye9hSl1itr4L2D-zBtwRo8Vaadu6AIXydplTCgnkLZ_mCcuiF0R8qg8tfIqC_xeN9dog-dHEndj_yyyz4yGdmHiYCq7eVyQPX4hFe3J-wm-WLAhQfKu12lTGsmxkWpx4tril9Sn9AwlVAQNkcNwOpbXO2IZjfeZTN_GYaQ644MhQIZspH-6y92q_8C-iIWf1HehaHQllG5O8RxBYbw7ww_RyjB_6tBJfYqCuD30" alt="Close-up of ivory leather pointed-toe pump with burgundy patent toe cap" class="w-full h-full object-cover" data-stitch-original-src="00103995f56974eb===../../images/lookbook_01_closeup.jpg">
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface tracking-widest leading-relaxed">
+                LOOK 01 —<br>THE POWER PUMP
+              </p>
+            </div>
+          </article>
+
+          <article class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-end">
+            <div class="sm:col-span-8 aspect-[3/4] overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2IxgLYJ9ad_fJPcpBxyM17hd_n5ObcVqquCmZXe53m0hcHx0gHCvMXhifAxLi_4jye85Wj8UCwny-AOo4k9eq8Uipu0Un0nYT9pSu1_pAWyQqP16kN7fSlZjiEgvQapFPMe3MegXw-mHrpQ4g_oCwUcoYXKhWtpHSbhKsqZOZHXqJ_nh8E27kAJ2DmKFUEW3hq0psm7OGB9E2DNdDnAyFmuMidkZhvrpfsN2Wgj7_TvoccrpepFDjlT2jcYNj2wyM" alt="Look 02 full-length black midi dress with deep burgundy leather boots" class="w-full h-full object-cover" data-stitch-original-src="dea6e34d226bffc1===../../images/lookbook_02_after_hours.jpg">
+            </div>
+            <div class="sm:col-span-4 flex flex-col gap-gutter-md">
+              <div class="aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDnmeq7PtGdpzvKPtOgH2zvkyWV3kjSH-L884z4fdsSd38PGulglrNFu551VqvtwN5xnujBxGnQ3-fohHkjXzrh_49K-3-F3C754u7SzhWoAufFM96WiQlm_rDwManfcUTciRJQNs1so7omST3J3b7nnESvCuh5pPNYWMUDlYB7EpGmRH53fPvg23jM1kY-P1r9J3SG_8tqt3JR4YW2CqW88sJZH6yEXXffXTFqBIGrRdkTCyEPC-3WMLi3HMY" alt="Close-up of smooth deep burgundy leather pointed-toe stiletto ankle boot" class="w-full h-full object-cover" data-stitch-original-src="f8c0e8461600e6bc===../../images/lookbook_02_closeup.jpg">
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface tracking-widest leading-relaxed">
+                LOOK 02 —<br>AFTER HOURS
+              </p>
+            </div>
+          </article>
+
+          <!-- Look 03 & Look 04 Second Asymmetrical Row -->
+          <article class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-start lg:pt-gutter-xl">
+            <div class="sm:col-span-4 flex flex-col gap-gutter-md order-2 sm:order-1">
+              <div class="aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrATYVgpsTw2qk0gL2I_SpuE_D_0hQGaTkGSDE-RBWCUCReS6fW4YET2B3VccswRn0eDIcdqPJzKn4_b3ETVAzqdosStdGsc9kkj3xYhPf5Fhwlwz6myNgMkLQJOpn8oyGKGzzxWHXO4bSLLm3QEiq4KsUNDMhsnpYqVQfctmHli30_MAp7oWJrgrycEF38h7Ehl2z9-60mFv9ieNwt4EgCWsQfrxzbp1b0UbpLW-1w_E-TVQUyX5zInlltEH1Q" alt="Close-up of sleek cognac leather pointed-toe kitten-heel slingbacks" class="w-full h-full object-cover" data-stitch-original-src="35d35cc83789eb7b===../../images/lookbook_03_closeup.jpg">
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface tracking-widest leading-relaxed">
+                LOOK 03 —<br>EVERYDAY ELEGANCE
+              </p>
+            </div>
+            <div class="sm:col-span-8 aspect-[3/4] overflow-hidden bg-light-surface-container order-1 sm:order-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQLxKtRVLHhAxl9aEYt5QzfTsyr4o0RIUtRVZPF2d7oOyRWP7PdKSxUpyNCDqMb1g_HT29hEAaFyFHpbfDl-MG98L1p2M7CqS2UMuLlM4eakk9ROIPkXti6g3ePD1VjlncUM8i1xk131cVCWJK09LpTPrC0pSrlPo1oN66UBtkAvc0bQHQUEfIkLv8s6eD5j73YdHzvsXTo_jh0jkM7uB6oGxJs4n8w_HdMnRCTvhCGNhjF3OAIQUDwclr3hZy" alt="Look 03 cream linen trousers with cognac slingbacks" class="w-full h-full object-cover" data-stitch-original-src="c9c8c7d8168e49ab===../../images/lookbook_03_everyday.jpg">
+            </div>
+          </article>
+
+          <article class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-start lg:pt-gutter-xl">
+            <div class="sm:col-span-4 flex flex-col gap-gutter-md order-2 sm:order-1">
+              <div class="aspect-square overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdgSK_fib3t2Jr0VF7dsPMMUozlupCgqgaqJLgeG0zNxhAbztmLfVAu8-AbdOE_ZTc-e4PXwnYT0nc72bCDDgQ3j8sz0rSKnQOKwz8nxrVyOYe4FbCfZxaxl-eEf3IrTt1yxel4LR7-b9bY55qD4zzPa_Bek1iYbuGu_d3AOz6LsY58CrOaDtjhOzztT1LF9EJHINoO29Wzjgz7_p6HPpSFd0jLo-5BUymV0HHrO1qUagjmwmP2mbC6Clyofw" alt="Close-up of champagne metallic crystal-embellished strappy stiletto sandals" class="w-full h-full object-cover" data-stitch-original-src="bfff848205fd85c4===../../images/lookbook_04_closeup.jpg">
+              </div>
+              <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-light-on-surface tracking-widest leading-relaxed">
+                LOOK 04 —<br>THE STATEMENT HEEL
+              </p>
+            </div>
+            <div class="sm:col-span-8 aspect-[3/4] overflow-hidden bg-light-surface-container order-1 sm:order-2">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD3svXHX97-qk_Uunuz6KIJG23OJ0nci-mbxQQF-P5hbZtQTjTVXh_6fTEwq1fe79rDcwQYQxgl8K7lrRHtbYuQA1ak7qtFCFfNGqNXFsO-02YfvDQhOXCrRMZwPtJ7Vtuxa1mawIbR_SPjcnUFguLNkj-axLUxF-haS2chI-7vWx7dKnQ_pjah6wcVWlL6BqvAYaumYuGphcWA51BFDlRWrELccwoU1jsKdIVGgrKy16F4MIKFOjERgeq72tva" alt="Look 04 burgundy satin evening gown with statement heels" class="w-full h-full object-cover" data-stitch-original-src="391eee59e24bcaad===../../images/lookbook_04_statement.jpg">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. THE HEEL EDIT (Largest Product Category — 16 Silhouettes in 4-Column Grid) -->
+      <section id="heel-edit" class="border-y border-light-outline-variant bg-light-surface-container-low py-section lg:py-16">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary uppercase tracking-tight">THE HEEL EDIT</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Designed to make an entrance.</p>
+            </div>
+            <a href="../heels/HeelsCatalogue.html" class="font-label text-label-md uppercase text-light-primary border-b border-light-primary pb-gutter-xs tracking-widest hover:text-deep-wine">
+              View All Heels
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- 1. Stilettos -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAJctmIzY_s9auHEFWeqGODu8w83XXukyN6Hko8m6qFXepn9u3m6PdzlwA4YNO2xM4caae4WscjYNtH5r4be-MdmT4j80gGhqxaUjV2oLQkAl9LFDN4j4d8aQC5YraJoOnSDy9azQXEpH9v_GRCMvYy-2NiVSx6GH7PsDGlO8LGP41pco0h4SP8U1Th3Nq3RCVD6t-Mm1oy8ctxeAFS43o1Djpl8-Ex636_Kdd2zRGqie7tqSRwBQ" alt="Valentina Crimson Stiletto" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="c854abb75bbf7192===../../images/heel_stiletto.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Stilettos</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Valentina Crimson</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹11,400</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 2. Block Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVy2kJbh2-BhMH734mmYVKYay800mVPbfVIkcATk6N1eoMloVIbYYehZVlqekVF1n2U5ka_9U8BXekQU3HSmoEuYDh3KeMSw2fWiXoMmNVpy6fQIlPjJDjrflilkRIdjMZTWfHrcvVyJR_P0s3haeHK5az6MJ5hxJE88LHTxw3SVaTS0DAF3CMzTvlwkPXftHSVZh1V36lr_lxmmID_qmgf1oI0Al8f7DLHh_LBU6hL0nKEQ" alt="Aurelia Emerald Block Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="b79c76cb5514431b===../../images/heel_block.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Block Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Aurelia Emerald</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹9,800</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 3. Kitten Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnVFpDkayIRgN1yCckfN1vOBA8e4Rf7-7ac1JPKhmMJBbsZb57eNjW8Xjsi-KmjMHJEFhxAq1FvtbF1QQxNZmaBQHq4VlQWw0IqfLh0SW7U71ouqx42kfX_35SKa87ckhsjyCV42SYoLcYMXSNwWL_sHcFaA1s53Hf3qFjnVHJKNp1LwrBTP2ALyjZioU5cjDiNgDvNGy4cerGg1-GlvD17L6ecHHAdgTzZwAN1vdhlklFWA" alt="Margot Noir Kitten Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="2b3a321933ec628c===../../images/heel_kitten.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Kitten Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Margot Noir</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹9,250</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 4. Platform Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBEOMmV9k_YUwc3mDjplpF95pOW9B2NckOY7HjDiD0IK_HaPClDc5EWpxSJv-pSAosZf9eiNI4bt963ouNB5BG3eQycLqepf4z2_aYOFmh-VW-P2C4xp92AexY9cokpBPPDeZL5MtOiG7G6KI0ll4kfMrZHvtC1eyGoCzl7PssPJ5HfeahOtEu-0XJF5VNLTL0-6paS37c_I74EiFrwJdLKikaHTQmPCG1Fv3WjvlW8T9DWFAe_" alt="Noemi Gold Platform" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="32180116b193a867===../../images/heel_platform.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Platform Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Noemi Gold</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹13,900</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 5. Slingback Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCW8K_3x0HQY1IELKTWHIY4lMFGjG-93BHYYOc6Ari1LzMVPWgWmH0GuRxgHJPhDUhQwGomv7K4-BhaNAUXnLtS-Hep1hk6mqSf-EI63u2tEX2GqBwfZwFTuGg-riILt6fQa2JQSgZWuwpnH02EKfsaiFeYtDQeOD7rPZDmMXtVywMSqSaxItEQqMqWPyVXdw8ezbdlYsm9Pa3vEAOslg3TxlR8H82KQy1UXKtJWwPg5ql46_6N7ir" alt="Camille Cognac Slingback" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="6decf75404e7d692===../../images/heel_slingback.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Slingback Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Camille Cognac</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹10,800</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 6. Mary Jane Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDT24E_eeFhzLBBW5VeUFxzwjaLZ46y28u-DrDgc8R3VRAJYMOTtF1qTztUOBBgJeqtOl_fXIa0ZJaT7UDbw55pyPJndF5qxqquJPUOmG_OEEyhvEtQCFQMXDS9E0lBTcYIeQrlDAysWXoxLi7xgCohSbgz1QfEC4U5lhphpW-JgVPcqqqXDaUroalGqW6Yd5my1mSce9bUexWVtdPkV2rdvmGJIgG5g6diDI_A4TiingOI3PGFD3-GkoY1eNA" alt="Clara Patent Mary Jane" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="73cbcfa7f746dc94===../../images/heel_maryjane_black.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Mary Jane Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Clara Patent</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹8,950</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 7. Sculptural Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0oyQktrS8-mq6qHJh-xOKHHMyxnsOhnuUxb8_HvmEqJBfQDwAKOlWO8225Ze62nTBQ3f7zSwlgfgsvx9bilJotHZTEsrxh8Vyr9QdB3HwRvA9GKnxstB9Pzn7Ae_diy1hFUZUSj6i3oIICCXPf2SHYiRH4IDMtLeyyaPIxDYOTq5HIffw6EToOQYyTh2O8KM0jmIJmdPv2XRfpkW5bgKPvpln_vf-yW3f1xQUXi3mVrtG27Ddf-5YydpgrWhL" alt="Solenne Sculptural Gold Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="78e9daf369474fae===../../images/heel_sculptural_gold.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Sculptural Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Solenne Sculptural</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹14,500</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 8. Mule Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKGkx5r-sslJ1CWAckuSHbQ41g6-CDX6VqPbOrae_Z9GgrgLCpdrIsQCQJHsO7AbpZmnGb7_i3wfA5XkqVq15qf88M5_eIN7Dq6sFuKWRVsOVk0swQ9z0S-YgzgIC66v6nbqGttao95_crzQUGTtybxYRk_W_aMzkm0BjKMqc-1WJi5has9EOOwt_z1u8kesqXJHnOwP99FJvYBL9eFNFchd4WkKreRaCoMmZuRD61ONxDdMsHIXs8CgfLDFd6" alt="Sienna Terracotta Mule" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="fd77f8384d39d8e6===../../images/heel_mule_terracotta.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Mule Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Sienna Terracotta</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹8,400</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 9. Wedge Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAzd8vXOVBQRwKj9chD9o8PMY82k6Nm66JySoGmAweNw05h2TR9MRkQx2FUkePBSJg5GQe7x5PUn28wmuz4ZnwG6w7ocvv7gUHKjG2Dbvt5xf2tXwiXQLgX7bD4ElwceQLO6kJlF8b0flUW9oJ3DSKi_BhQUYja8nNRvkI61EN1WkUkXijqSX_h5YCk56zo_h8biUH_RbssM9fG8RZmxZJibxfNlyGPaEJlcfLA7SsKIsKs8UzeDF-h4v5BfsgW" alt="Paloma Espadrille Wedge" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="29d2547882f26437===../../images/heel_wedge_espadrille.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Wedge Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Paloma Wedge</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹7,800</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 10. Embellished Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCAMyJrdbGYdfHVUJHhCw55gqIVsXInJLHYrwg4wrbfXh3P7tLV8IPqkUJr4OtIKluyus-bljf2M96Qz8NvCfNq705mkM2Mm2laWV0xv6VwqqlrVpBiCagUAuLwy5y9t_JtUz5ml1gB0UiBj9loikUyJnNmdgMVyOxWN6ES6evjkrGQ2nxj5-KpAFEQEjNTHuAHKD2KimJMtCLS61WruSvonIw-GedZoFwy2IUDa_NAvlxidQK6SNe87y2iZiQja5M" alt="Celeste Crystal Embellished Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="f0ab4a0358f97024===../../images/heel_crystal_champagne.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Embellished Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Celeste Crystal</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹15,200</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 11. Strappy Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMDtdluqzFwiNwU8uRJuoRS0bUPJSbe4ZP8FJbwPobQKzCURfCxGReJeHX9a8xN1fb1ih-BORuKMZ-a0IZkOcMKIyFxXvONiIKfgfm4z0vGqN5-OB6lR7Xhi5ySIP7b5703awFFDWB85imwCdcpFfIRwpAhLo0rKmSSc1rtyZKWPu6ByRMinagvgOZbOCG8ElYyaneBZKZqK86_Oe_cghJdfcBn8SFCchcR3F74DVaUmJK_FD8" alt="Elena Midnight Strappy Sandal" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="59bb387cfc36a2b2===../../images/heel_strappy.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Strappy Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Elena Strappy</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹10,200</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 12. Metallic Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBZJnojTFF88B7ubgByr8G7MUf6YBZ3_zEyT9Mas5KTKxTOVr-Qr4HXsO1iVhLML-_WVOoA_mOcxrdvVlXjMAtPRpyDEf-niS4a9B-fWXIW3pjNOnUxByRkpJSzJheWcBbPCiU6iir4AYodJBwrWQORsT9uDUcH4XSx6qWiI9jzsbzVJUNRuFXjwPcHKaXeh6iLtO9gST1CWfrT67ZbUn1ldzGUoB7yhbo2Is79_C7AlvdZs1SmdS-nVQ4tebe" alt="Lyra Metallic Silver Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="2b8521ab797bb483===../../images/heel_metallic_silver.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Metallic Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Lyra Silver</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹11,900</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 13. Bow Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTCsb96D1x3CdDtadusw2MqTd5XhPXO59-ve7X4PXK1fkn-Pozt_n_OLZuyvGezBx2FwFgencLLdv-e4xNxFIiSpkFiHtFYkIlRo0nn9NgxLGCWIQzi8eypnQQ4vWJH90aXDbfjuab8n_vx0e2WkiyC_TDu44HZ3wRixtnqX8nCVpQqJaJnZlFMjhAzZUQrO5NiGvaZAOPalibFjYfXp2ysURiPM9UiVbB7WPVtawIcWo" alt="Colette Pearl Bow Pump" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="d7c9f7f08867ebdf===../../images/heel_bow.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Bow Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Colette Pearl Bow</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹12,600</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 14. Peep-Toe Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbpWz6ryg_vqi9He7IIaG4z52hnUAp04A2R8A2s0KObos3XZcwWVYRCsk4dInEpxl9L3U7Va3y8srvInamB4_rEhgFuSsdHRGqlYDEFEXOEqjOzCpFUZkSHojQh0spWSCKNRBeu2Iwe6gNVFuc0X4vcLbbaOq-A5sc91ismv1XUg0uEUgD4nbxyGLAUeLzmGHmOzpdNp9HgfUCWUvd5tFI-pMVOwn_YKgfJotm6BW32GO87n4iDa_6rZi5YNJE" alt="Vivienne Burgundy Peep-Toe Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="126ff7f15e389b0a===../../images/heel_peeptoe_burgundy.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Peep-Toe Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Vivienne Burgundy</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹10,600</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 15. T-Strap Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6axGGZcPBCjwT4LSUmRwbRePDC9LsswBZecQJ593L-6_J5LjVWbNfly2dGiwnDEN37drjvuEHndo7zzbtwAtQr_Bp3r-mhKbSgmb_H5bV-fmJe57wrdWTk9bGMxkPSiOtCQD0Ce1b4gVMMJ5JABUi0pABEEtLlNJh2okL6gUryrwe0wKRXUaeKNcKxyravLHPaNSYIHFUvcyf_iiJX9RlVtbGxkiG85kWkqaSwwPZET8FqMAz_UKl9IU" alt="Josephine Noir T-Strap Heel" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="6adff04f82dab265===../../images/heel_tstrap_noir.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">T-Strap Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Josephine Noir</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹11,100</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- 16. D'Orsay Heels -->
+            <a href="../heels/HeelsCatalogue.html" class="group bg-light-surface-container-lowest border border-light-outline-variant flex flex-col hover:border-light-primary transition-colors duration-state-change">
+              <div class="aspect-[3/4] w-full overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDt4qk8rhiu-ExS6a5psnzco2HxoMGP9bJ9OMANgi_BgJ_s2W_zV6DB9dKC2KWdaWW_FPF5-qXU615620noOG3piUS6Ge2uAr8_qKEGHFyrUSLYmn0huYC2ltZfjFrcekr-qt_fO-gLqBN5Urrw-dMBX9xvqKlUSdLQXUB5rVSIqvr0X_o5NyaLMSm0PF48CWmhqvmlXuaKset9p5AtZwKj8eK2ZsMyxmsXuf6hbL-KPXjQ_-FxBlccvxo" alt="Camilla Nude D&#39;Orsay Pump" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="1d54650111c0190d===../../images/heel_dorsay_nude.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">D&#39;Orsay Heels</span>
+                <div class="flex items-baseline justify-between gap-gutter-sm">
+                  <h3 class="font-title text-title-lg text-light-on-surface">Camilla Nude</h3>
+                  <span class="font-body text-label-md text-light-on-surface tabular-nums">₹9,600</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. DETAILS THAT DEFINE (Inspired by DETAILS IN RED) -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section lg:py-16">
+        <div class="mb-gutter-xl">
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary uppercase tracking-tight">DETAILS THAT DEFINE</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXldJ6h0MeeZMoS5yWwptDgyKjqFVF8z_SA4WTpQY985KD-j06xPQ0a-lenfHnFRA2O14pwYTlATFkU4ivEUdc10tgvGUvGuWV0dcYvOkG42RCSPntGNSzSML2wZ-Jw-josc3t8gaOZe5bZvv6k5HAM_UWu2Ej_2_a87DG6w3RnR2hNYPkM2qSRyCRuIibIdPsSgmN_fJCzkg1ilGODSk0BHYCT-yJ3WSeIJPtzPJEU0OHXAUExHp1Xw" alt="Red sole lacquered stiletto slingback detail" class="w-full h-full object-cover" data-stitch-original-src="0d8c725153252d5b===../../images/detail_red_sole.jpg">
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">Red Sole Stilettos</h3>
+            <a href="../heels/HeelsCatalogue.html" class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest hover:text-light-primary self-start">
+              View Collection
+            </a>
+          </article>
+
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDt4qk8rhiu-ExS6a5psnzco2HxoMGP9bJ9OMANgi_BgJ_s2W_zV6DB9dKC2KWdaWW_FPF5-qXU615620noOG3piUS6Ge2uAr8_qKEGHFyrUSLYmn0huYC2ltZfjFrcekr-qt_fO-gLqBN5Urrw-dMBX9xvqKlUSdLQXUB5rVSIqvr0X_o5NyaLMSm0PF48CWmhqvmlXuaKset9p5AtZwKj8eK2ZsMyxmsXuf6hbL-KPXjQ_-FxBlccvxo" alt="Pointed-toe pump silhouette close-up" class="w-full h-full object-cover" data-stitch-original-src="1d54650111c0190d===../../images/heel_dorsay_nude.jpg">
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">Pointed-Toe Pumps</h3>
+            <a href="../heels/HeelsCatalogue.html" class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest hover:text-light-primary self-start">
+              View Collection
+            </a>
+          </article>
+
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0oyQktrS8-mq6qHJh-xOKHHMyxnsOhnuUxb8_HvmEqJBfQDwAKOlWO8225Ze62nTBQ3f7zSwlgfgsvx9bilJotHZTEsrxh8Vyr9QdB3HwRvA9GKnxstB9Pzn7Ae_diy1hFUZUSj6i3oIICCXPf2SHYiRH4IDMtLeyyaPIxDYOTq5HIffw6EToOQYyTh2O8KM0jmIJmdPv2XRfpkW5bgKPvpln_vf-yW3f1xQUXi3mVrtG27Ddf-5YydpgrWhL" alt="Sculptural metallic heel architecture close-up" class="w-full h-full object-cover" data-stitch-original-src="78e9daf369474fae===../../images/heel_sculptural_gold.jpg">
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">Sculptural Heel Structures</h3>
+            <a href="../collections/Collections.html" class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest hover:text-light-primary self-start">
+              View Collection
+            </a>
+          </article>
+
+          <article class="flex flex-col gap-gutter-sm">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCAMyJrdbGYdfHVUJHhCw55gqIVsXInJLHYrwg4wrbfXh3P7tLV8IPqkUJr4OtIKluyus-bljf2M96Qz8NvCfNq705mkM2Mm2laWV0xv6VwqqlrVpBiCagUAuLwy5y9t_JtUz5ml1gB0UiBj9loikUyJnNmdgMVyOxWN6ES6evjkrGQ2nxj5-KpAFEQEjNTHuAHKD2KimJMtCLS61WruSvonIw-GedZoFwy2IUDa_NAvlxidQK6SNe87y2iZiQja5M" alt="Crystal embellished evening footwear close-up" class="w-full h-full object-cover" data-stitch-original-src="f0ab4a0358f97024===../../images/heel_crystal_champagne.jpg">
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">Embellished Footwear</h3>
+            <a href="../collections/Collections.html" class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest hover:text-light-primary self-start">
+              View Collection
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. BEYOND HEELS — Asymmetrical Editorial Category Layouts -->
+      <section class="border-t border-light-outline-variant bg-light-surface-container py-section lg:py-16">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="mb-gutter-xl">
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary uppercase tracking-tight">BEYOND HEELS</h2>
+          </div>
+
+          <!-- Top Asymmetrical Row: 7 cols + 5 cols -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg mb-gutter-lg items-stretch">
+            <a href="../flats/FlatsCatalogue.html" class="lg:col-span-7 group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary transition-colors">
+              <div class="aspect-[16/10] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9I9UCUDalITZWW9h-_iBM_CTOCkMDmdr3iTbfHyRuWxyL29Oo8iyt2yceYhNQ8w66A22q9D2Ufde5CCquR92SGivo4dsvqNOjU9cZ0hj2-Vw2EkLUVfTQO01whm-PoZeTys-f0HGCGsHKXB7dkDyzcIJ3faPUHg3BPJpzdtbRAsI00P9mNo0ShE8-7IKp_9dfo5An5zL6Tt3xDTG5M_Rku3WuA13nQbTyYenrwPoeEXaj" alt="The Flat Edit — artisanal leather ballet flats" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="2cc7038a978e0b34===../../images/cat_flats.jpg">
+              </div>
+              <div class="p-gutter-lg border-t border-light-outline-variant flex items-end justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-display text-headline-md text-light-primary uppercase tracking-wide">THE FLAT EDIT</h3>
+                  <p class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Ballet, Mesh &amp; Slides</p>
+                </div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest">Explore</span>
+              </div>
+            </a>
+
+            <a href="../shoes/ShoesCatalogue.html" class="lg:col-span-5 group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary transition-colors">
+              <div class="aspect-[4/3] lg:flex-1 w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeTyHE12m4xBtu9E1HVDQRnHz2Vd5ggFslL2AmgWe8L3ZCSN9KTdfh1HqzhOMnu20-kzmWNpBjhleWs1QOwq4iXfrVtfc6xtEJTjzBpqRMtBH81_30sKEni7nM3G5ZqzUwKD85SRypLwrqUaAnbtAsCd5sWd4CtKaPbPeXGc4JAMkv3zLaROXzicqjp0GUI-yZK7ll6UtpDSVvjoYZl6eDr_TKEXCJk5bjQZyyKcQmwY0T2KhF-n3tE4k8" alt="The Sneaker Edit — minimalist leather court sneakers" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="d8cc22ddb5b94928===../../images/shoe_sneaker_white.jpg">
+              </div>
+              <div class="p-gutter-lg border-t border-light-outline-variant flex items-end justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-display text-headline-md text-light-primary uppercase tracking-wide">THE SNEAKER EDIT</h3>
+                  <p class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Clean Court &amp; High-Tops</p>
+                </div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest">Explore</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Second Asymmetrical Row: 4 cols + 4 cols + 4 cols -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-stretch">
+            <a href="../shoes/ShoesCatalogue.html" class="md:col-span-4 group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary transition-colors">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV26HMqjKlUC-YSVRdhe9-JJ5IrayxfcyREGv7WEy0VNH5qXDp8YhfM7iRyur4uyyB6yy_Q4ARzQhF2T24TEmG-HclTSVGvoGxDocyahlAETpGWFuf0Gtk51UtZo4V0bWaTsC-ap6gKw8Apx1SKSYIBBOgBbGcKcD8JhHEbKD13p1iwYyMkRdFZKt39yB6mZhQ32v02Of8e7RfDGRBjuotgQ6cOdAKLIbDramfE_A02hoXXj9rq_3kZrh02Xzy" alt="The Loafer Edit — burgundy calfskin loafers" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="e55901b41662ffd7===../../images/shoe_loafer_burgundy.jpg">
+              </div>
+              <div class="p-gutter-lg border-t border-light-outline-variant flex items-end justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-display text-headline-sm text-light-primary uppercase tracking-wide">THE LOAFER EDIT</h3>
+                  <p class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Tailored Classics</p>
+                </div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest">Explore</span>
+              </div>
+            </a>
+
+            <a href="../boots/BootsCatalogue.html" class="md:col-span-4 group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary transition-colors">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrByHx9OguCW98QIeCMObNTAje7t-lapS3RZRo5uWf2_DVUNv-KzGmBFiErFElmDaEVPGj31azkZp8zj4Qs6iiQuKvj5gbIDv7S-QVY7NFXLu_RzllMgQTTK9NzM1MgB-NuKKGqeJV7p2Fzk38f2Gmr-YyfBY3p_ucrG68yrYgoDF72Pjo-cZBfj-ce8QKpZBLw472dAFWIWKzYYwH565wCc7e7YjE8scA5uJ3jw-CXSlSRl" alt="The Boot Edit — sculpted ankle and knee-high boots" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="5bb4be5b7325ccee===../../images/cat_boots.jpg">
+              </div>
+              <div class="p-gutter-lg border-t border-light-outline-variant flex items-end justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-display text-headline-sm text-light-primary uppercase tracking-wide">THE BOOT EDIT</h3>
+                  <p class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Ankle, Chelsea &amp; Western</p>
+                </div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest">Explore</span>
+              </div>
+            </a>
+
+            <a href="../flats/FlatsCatalogue.html" class="md:col-span-4 group flex flex-col bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary transition-colors">
+              <div class="aspect-[4/5] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCm1NPbOaBNI0kWYnW3lQ5an98-OHzmXwOyAYRXBmGe2GAg1sJ2mO9k9yvMqwieFVw2qh3qy1vMOfP-R1IHibZIthAjuoGmPpObvbL282SB2_3vMma74zTwCXbth3mjs1XhnJvCjWmZsfKINu0DMifhO1G1YvFDSiq5wl2hxnZ1nBfEnco3_c3vLwHUOG0-L_3qjYAVasH4y80Y1fIvPwrUd7VdJmu_zMU2SaxQ7aqCuwuNCEYUmud0845C" alt="The Sandal Edit — strappy leather resort sandals" class="w-full h-full object-cover transition-transform duration-image-zoom group-hover:scale-105" data-stitch-original-src="c3d708286dc66e66===../../images/flat_sandal_olive.jpg">
+              </div>
+              <div class="p-gutter-lg border-t border-light-outline-variant flex items-end justify-between gap-gutter-md">
+                <div>
+                  <h3 class="font-display text-headline-sm text-light-primary uppercase tracking-wide">THE SANDAL EDIT</h3>
+                  <p class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Strappy &amp; Kolhapuri</p>
+                </div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface underline underline-offset-4 tracking-widest">Explore</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. THE FASHION JOURNAL — Magazine Editorial Grid -->
+      <section id="journal" class="max-w-7xl mx-auto px-gutter-lg py-section lg:py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl border-b border-light-outline-variant pb-gutter-md">
+          <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary uppercase tracking-tight">THE FASHION JOURNAL</h2>
+          <a href="../journal/Journal.html" class="font-label text-label-md uppercase text-light-primary border-b border-light-primary pb-gutter-xs tracking-widest hover:text-deep-wine">
+            Read All Essays
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between">
+            <div>
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCItcC92RgABg-ZWDStoz865Ql84WUlffXqTcInhZ6BBP9GOgAy3mRN83YjgIg7OWFNr_mROZSirFek6FrGgnTQqCWEphIqsnrYdZWt2jopGw5RXGbWQTwDyZdQXafLuOJroxEXcIBgC71FbGwSA4MDHsltsk3DeJJFZZ8X3znjm1SWW7uGKDbOpxRN-opYbWCrbpCR2ofWicw-gU176rDF_3m7CT8rZ-emtjwEsPXylx_WOQa3hMvnr2e9Zg" alt="The History of High Heels archival fashion collage" class="w-full h-full object-cover" data-stitch-original-src="52bbd0879d72096f===../../images/blog_intro_collage.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Fashion History · 8 Min Read</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">The History of High Heels: From Men&#39;s Fashion to a Women&#39;s Style Icon.</h3>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <a href="../journal/HistoryOfHighHeels.html" class="font-label text-label-sm uppercase text-light-primary underline underline-offset-4 tracking-widest">Read Story</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between">
+            <div>
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_MbW2-Rwa7oZ8h6_au3azssjSjwVLFfFerUb-XCTsiGYsVQ3DZr-CHZK-MZuK0Iy9ISn0fmhhy3d08Q2f9a14LaWkyY51uMNQyib1g-LzlIV9O1Cp3Wo3V-by98M2QK7fgFJCp4q5l29DM4ZvnwFIVcdDRCGRNYUdv2BqhgaG9FG3lvv8o6a0FKwJFlv0p86rZxAT9a4UUATmtUAEAeVMIKd-vaLhCStWHTGU6apAvWhwSgzHdCRybYVY" alt="The Evolution of Women&#39;s Footwear Through the Decades" class="w-full h-full object-cover" data-stitch-original-src="d3e256e9b51c94e2===../../images/blog_20th_century.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Archive Essay · 6 Min Read</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">The Evolution of Women&#39;s Footwear Through the Decades.</h3>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <a href="../journal/HistoryOfHighHeels.html" class="font-label text-label-sm uppercase text-light-primary underline underline-offset-4 tracking-widest">Read Story</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between">
+            <div>
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfTP9REW4I9eZBxjzqsW9PL3Zl87Lau86cprH_1C6gv82vGqTn2IysiEGHRrCSkTPODWMg7H4-Y6SLAZnNwZGadWT7xg5jiTKFXDhrCEgzoXBTZ8-PR319r73o-7nH_jUV1Gtt7J3uyYx9MJoJ5xhLbZGdAob48rT6beLnaIfNmX8pSpnJ9VKp0ooaWV6ChHZakiRWPHwJYcprJnpRG9BlOHWHL7EklEI1EatTHmZwvUPE" alt="Stilettos vs Block Heels architectural comparison" class="w-full h-full object-cover" data-stitch-original-src="888b9b57ea835ac2===../../images/journal_1.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Silhouette Guide · 5 Min Read</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">Stilettos vs Block Heels: Understanding the Difference.</h3>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <a href="../heels/HeelsCatalogue.html" class="font-label text-label-sm uppercase text-light-primary underline underline-offset-4 tracking-widest">Read Story</a>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between">
+            <div>
+              <div class="aspect-[4/3] w-full overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC31IOKssWeC72CFaz7B5oIbPT2w-3JERsxMO5WjsHtjW6gbfh2gpqexwfmoQeSRuWn-625suLAnsuSQTvC0Sm_PLi1yV5LApwKrL4F8E8VKS4Rcs7iV6PEM1a2WsbIHtMJ5UZa9Yiw9KG1MfVZEJeYEKhqVdemnVp3xicbMAntaOUh_5Oe5WxiPDPxXhrqvX8kA_EV-KGShOYEw1ABxg9fxu2TqIZt9xKAhL_GpFwHS34" alt="The Art of Choosing the Perfect Pair of Heels" class="w-full h-full object-cover" data-stitch-original-src="7ae96db92c053c52===../../images/journal_2.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Editorial Advice · 4 Min Read</span>
+                <h3 class="font-headline text-headline-sm text-light-on-surface">The Art of Choosing the Perfect Pair of Heels.</h3>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <a href="../about/About.html" class="font-label text-label-sm uppercase text-light-primary underline underline-offset-4 tracking-widest">Read Story</a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Luxury Footer -->
+    <footer class="bg-deep-wine text-pure-white border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-display text-headline-md tracking-widest uppercase">THE SOLE EDIT</span>
+          <p class="font-body text-body-md text-soft-beige max-w-sm">
+            Every Step Has a Style. An editorial women&#39;s footwear fashion catalogue celebrating silhouette, craft, and contemporary luxury.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-soft-beige tracking-widest">Navigation</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <a href="TheSoleEditHome.html" class="font-body text-body-md text-pure-white hover:underline">Home</a>
+            <a href="../heels/HeelsCatalogue.html" class="font-body text-body-md text-pure-white hover:underline">Heels</a>
+            <a href="../flats/FlatsCatalogue.html" class="font-body text-body-md text-pure-white hover:underline">Flats</a>
+            <a href="../shoes/ShoesCatalogue.html" class="font-body text-body-md text-pure-white hover:underline">Shoes</a>
+            <a href="../boots/BootsCatalogue.html" class="font-body text-body-md text-pure-white hover:underline">Boots</a>
+            <a href="../collections/Collections.html" class="font-body text-body-md text-pure-white hover:underline">Collections</a>
+            <a href="../journal/HistoryOfHighHeels.html" class="font-body text-body-md text-pure-white hover:underline">Journal</a>
+            <a href="../about/About.html" class="font-body text-body-md text-pure-white hover:underline">About</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-soft-beige tracking-widest">Follow Editorial</span>
+          <div class="flex items-center gap-gutter-md">
+            <a href="#instagram" aria-label="Instagram" class="w-10 h-10 rounded-full border border-soft-beige/40 flex items-center justify-center text-pure-white hover:bg-soft-beige hover:text-charcoal transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+            <a href="#pinterest" aria-label="Lookbook Archive" class="w-10 h-10 rounded-full border border-soft-beige/40 flex items-center justify-center text-pure-white hover:bg-soft-beige hover:text-charcoal transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+            </a>
+            <a href="#journal" aria-label="Editorial Film" class="w-10 h-10 rounded-full border border-soft-beige/40 flex items-center justify-center text-pure-white hover:bg-soft-beige hover:text-charcoal transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-soft-beige/20">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-soft-beige">© 2026 THE SOLE EDIT. Fashion Catalogue &amp; Editorial Showcase.</span>
+          <span class="font-body text-body-sm text-soft-beige">Sample pricing shown in INR</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchBtn = document.getElementById('search-toggle-btn');
+      var searchPanel = document.getElementById('global-search-panel');
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+
+      if (searchBtn && searchPanel) {
+        searchBtn.addEventListener('click', function () {
+          var isHidden = searchPanel.hasAttribute('hidden');
+          if (isHidden) {
+            searchPanel.removeAttribute('hidden');
+          } else {
+            searchPanel.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

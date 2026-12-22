@@ -1,0 +1,698 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flats Catalogue — THE SOLE EDIT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25be401d2449966b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F5F0',
+        'burgundy': '#720F20',
+        'deep-wine': '#4B101B',
+        'soft-beige': '#DED5CA',
+        'charcoal': '#292727',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#720F20',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F2E4E6',
+        'light-on-primary-container': '#4B101B',
+        'light-secondary': '#DED5CA',
+        'light-on-secondary': '#292727',
+        'light-secondary-container': '#EFE9E1',
+        'light-on-secondary-container': '#292727',
+        'light-tertiary': '#4B101B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#F8F5F0',
+        'light-on-surface': '#292727',
+        'light-surface-variant': '#EFE9E1',
+        'light-on-surface-variant': '#5A5350',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F4',
+        'light-surface-container': '#F2EDE6',
+        'light-surface-container-high': '#EAE3DA',
+        'light-surface-container-highest': '#DED5CA',
+        'light-outline': '#8C827A',
+        'light-outline-variant': '#DED5CA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-zoom': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="../home/TheSoleEditHome.html" class="flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tracking-widest uppercase">THE SOLE EDIT</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tracking-widest uppercase">Every Step Has a Style</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/TheSoleEditHome.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Home</a>
+          <a href="../heels/HeelsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Heels</a>
+          <a href="FlatsCatalogue.html" aria-current="page" class="font-label text-label-md uppercase text-light-primary border-b-2 border-light-primary pb-gutter-xs">Flats</a>
+          <a href="../shoes/ShoesCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Shoes</a>
+          <a href="../boots/BootsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Boots</a>
+          <a href="../collections/Collections.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Collections</a>
+          <a href="../home/TheSoleEditHome.html#journal" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Journal</a>
+          <a href="../home/TheSoleEditHome.html#about" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">About</a>
+        </nav>
+
+        <!-- Header Actions: Search & Mobile Menu -->
+        <div class="flex items-center gap-gutter-sm">
+          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Focus catalogue search" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </button>
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../home/TheSoleEditHome.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Home</a>
+        <a href="../heels/HeelsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Heels</a>
+        <a href="FlatsCatalogue.html" aria-current="page" class="font-label text-label-md uppercase text-light-primary py-gutter-xs">Flats</a>
+        <a href="../shoes/ShoesCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Shoes</a>
+        <a href="../boots/BootsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Boots</a>
+        <a href="../collections/Collections.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Collections</a>
+        <a href="../home/TheSoleEditHome.html#journal" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Journal</a>
+        <a href="../home/TheSoleEditHome.html#about" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">About</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Catalogue Header -->
+      <section class="bg-light-surface-container border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col md:flex-row md:items-end justify-between gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Effortless Silhouettes</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              The Flats Edit
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Grounded elegance for unhurried days and luminous evenings—from supple lambskin ballet flats and woven slides to handcrafted Kolhapuri silhouettes.
+            </p>
+          </div>
+
+          <!-- Live Search Interface -->
+          <div class="w-full md:w-96">
+            <form id="catalogue-search-form" role="search" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" class="flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-sm focus-within:border-light-primary transition-colors duration-state-change">
+              <input id="catalogue-search-input" type="search" aria-label="Search flats by name or silhouette" placeholder="Search ballet, slides, Kolhapuri..." class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+              <button type="submit" aria-label="Submit search" class="text-light-on-surface-variant hover:text-light-primary p-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Filter Tabs & Product Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section">
+        <!-- Filter Tabs & Sort -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span id="results-count" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums whitespace-nowrap">12 silhouettes</span>
+              <select id="sort-select" aria-label="Sort flats" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs font-label text-label-sm uppercase text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A–Z</option>
+              </select>
+            </div>
+            <div role="tablist" aria-label="Flats subcategories" class="flex flex-wrap items-center gap-gutter-sm">
+              <button role="tab" type="button" data-filter="all" aria-selected="true" class="filter-tab px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">All Flats</span></button>
+              <button role="tab" type="button" data-filter="Ballet Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Ballet Flats</span></button>
+              <button role="tab" type="button" data-filter="Mesh Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Mesh Flats</span></button>
+              <button role="tab" type="button" data-filter="Pointed-Toe Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Pointed-Toe Flats</span></button>
+              <button role="tab" type="button" data-filter="Satin Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Satin Flats</span></button>
+              <button role="tab" type="button" data-filter="Embellished Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Embellished Flats</span></button>
+              <button role="tab" type="button" data-filter="Slides" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Slides</span></button>
+              <button role="tab" type="button" data-filter="Kolhapuri Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Kolhapuri Flats</span></button>
+              <button role="tab" type="button" data-filter="T-Strap Flats" aria-selected="false" class="filter-tab px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">T-Strap Flats</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flats Grid -->
+        <div id="flats-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- 1. Ballet Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Ballet Flats" data-badge="BESTSELLER" data-name="Céleste Blush Ballet Flat" data-price="1899" data-price-display="₹1,899" data-height="10mm Stacked Leather Heel" data-material="Dusty Rose Lambskin &amp; Satin Ribbon" data-desc="Glove-soft dusty rose lambskin ballet flat finished with a hand-tied grosgrain bow." data-img="../../images/flat_ballet_rose.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcqyWJqz4lo1GUK4HoupHokgO0XmvD-L9R_cAR8dMO0f0EpqoutuoyEanQEueUondnuMm4qmHCvvv7JFaGGtnLxr6NyTXlowuLDVKKroagJPqOkeiUJSuLIx5XzcUh2tKQ87pg4cyPuxan3fwwN3QUJWN11C5dC6LvMKoL81sgKLuMc0WKpdNwn2diF6j9adIj2PYWmNHGu4iYdouYViCTnioKQeYvBAj1fo0aZLO4YKEbJlsKvL3IsAs" alt="Céleste Blush Ballet Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="f105272cc6163b1b===../../images/flat_ballet_rose.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">BESTSELLER</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Ballet Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹1,899</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Céleste Blush Ballet Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Glove-soft dusty rose lambskin ballet flat finished with a hand-tied grosgrain bow.</p>
+            </div>
+          </article>
+
+          <!-- 2. Ballet Flats (Noir) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Ballet Flats" data-badge="EDITOR&#39;S PICK" data-name="Élodie Noir Square Ballet" data-price="2199" data-price-display="₹2,199" data-height="12mm Low Block" data-material="Jet Black Italian Patent Leather" data-desc="Sculpted square-toe ballet silhouette in glossy noir patent leather with a slender instep strap." data-img="../../images/flat_ballet_noir.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGBJxnq7ueDYRztbeX_dyLpIcUhOGMbnm8XsHfIDUAFA_IRCH1sZO4uCa_sY8yf4lR1or1tQ44VMJsSns3XbRn_SiP06MWFwI0hwhzmvIByi6eFVVN3yv5S8IBSZlHdqYDMTQO8MSO4ZWzAXTlBMy8a4qkrEqCtkSMPDZA16sbV3tNTzgKeOm0qwKmL9cs-sB56gFzivHml-h_bmfhjxkEBOZno6ZsWLTifGCA3mbIOUuNV7ugd_LJFmA" alt="Élodie Noir Square Ballet" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="2d4fdb4f5bda2ece===../../images/flat_ballet_noir.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Ballet Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹2,199</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Élodie Noir Square Ballet</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Sculpted square-toe ballet silhouette in glossy noir patent leather with a slender instep strap.</p>
+            </div>
+          </article>
+
+          <!-- 3. Mesh Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Mesh Flats" data-badge="NEW ARRIVAL" data-name="Ivory Sheer Mesh Flat" data-price="2299" data-price-display="₹2,299" data-height="10mm Leather Sole" data-material="Warm Ivory Woven Mesh &amp; Suede Trim" data-desc="Breathable sheer woven mesh flat trimmed in supple ivory suede for warm-weather poise." data-img="../../images/flat_mesh_ivory.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNcnAyfShIkdWnjWYUJWc-C9mrtfduUDi3pmJoaVNHPDpdH9mb2rynK1pn6BF8ufnp5mPJ5hJHTZji_JbZl9oTcVxTHaK36xES_40RpEMVIfSbaBkUQJTgAzj4G1fOVoXuBkxISpe_l2kz_Bcam8FiX0mmbV_QtPJu1j7dVf7uoBktysWuGdHKaOoKFw5jZu6PJgXjj1XK0gQ9MrDHohD3qpLIV00bi4Diz-U83DBYsnc_CJWL2gxeVg" alt="Ivory Sheer Mesh Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="7ec53cffd6b6c680===../../images/flat_mesh_ivory.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Mesh Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹2,299</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Ivory Sheer Mesh Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Breathable sheer woven mesh flat trimmed in supple ivory suede for warm-weather poise.</p>
+            </div>
+          </article>
+
+          <!-- 4. Pointed-Toe Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Pointed-Toe Flats" data-badge="BESTSELLER" data-name="Zoya Midnight Pointed Flat" data-price="2499" data-price-display="₹2,499" data-height="15mm Evening Flat" data-material="Midnight Navy Velvet &amp; Cut Crystal" data-desc="Sharp pointed-toe flat in plush midnight navy velvet crowned with a faceted crystal brooch." data-img="../../images/flat_embellished_navy.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6NQzC2KTOs-JzEeSe6dKGkaFgD4a1g7ALqHeK4QZ1M9BdwR_Yt9KLqm9GuJDOkRVXXL6P7eNBTEuxTFtImhIs2eEUkzaCCSCbHbYxnwQencLSfFjFY-Q7_dMEINgmuXNjjQoIxjKTird2pzxMwBCusD7qsLgYyTS6bDj6gGxdBmJdHX41ZMyErVRlaHhdT7Yvb3hZHJPiuGUnjDmPbfX41zgLrO-SXRxJ4TZGc8BSsSexy6FHKXfm7c_I48SVVg" alt="Zoya Midnight Pointed Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="10fd7e1be80c748e===../../images/flat_embellished_navy.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">BESTSELLER</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Pointed-Toe Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹2,499</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Zoya Midnight Pointed Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Sharp pointed-toe flat in plush midnight navy velvet crowned with a faceted crystal brooch.</p>
+            </div>
+          </article>
+
+          <!-- 5. Satin Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Satin Flats" data-badge="NEW ARRIVAL" data-name="Champagne Silk Satin Flat" data-price="2599" data-price-display="₹2,599" data-height="12mm Satin-Wrapped Heel" data-material="Champagne Silk &amp; Freshwater Pearls" data-desc="Luminous champagne silk flat hand-embroidered with clustered freshwater pearls." data-img="../../images/flat_embellished_pearl.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDYcN4voyBF2TAtUyCnItkmDOUeFM0ohA_SPhITVcDmGOgqmlsx7izwRqXSw508KilAnEz2Dpj4ymSq_KNsUutBbZn9dYmukiPE1ogFsXUa_558KV1s8rCyRFhfx-lAajqzG1W5-_hQ2Q2bNEXjfm9PqIUt2DCgPoVGZxlh2PNgx3YojEmVYvzLp3_gKeuZGKVQAhOpjhB4Y5KQ4JqffOYiSuMWyvZMf9XqjhzoSS5QlwzY8vklFQ0XR8jyLp4zJ-4" alt="Champagne Silk Satin Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="47a2fe8e1000d848===../../images/flat_embellished_pearl.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Satin Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹2,599</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Champagne Silk Satin Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Luminous champagne silk flat hand-embroidered with clustered freshwater pearls.</p>
+            </div>
+          </article>
+
+          <!-- 6. Embellished Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Embellished Flats" data-badge="EDITOR&#39;S PICK" data-name="Meera Pearl Embellished Flat" data-price="2799" data-price-display="₹2,799" data-height="12mm Cushioned Sole" data-material="Soft Champagne Satin &amp; Pearl" data-desc="Festive embellished flat featuring artisanal pearl clusters along a tapered vamp." data-img="../../images/cat_flats.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9I9UCUDalITZWW9h-_iBM_CTOCkMDmdr3iTbfHyRuWxyL29Oo8iyt2yceYhNQ8w66A22q9D2Ufde5CCquR92SGivo4dsvqNOjU9cZ0hj2-Vw2EkLUVfTQO01whm-PoZeTys-f0HGCGsHKXB7dkDyzcIJ3faPUHg3BPJpzdtbRAsI00P9mNo0ShE8-7IKp_9dfo5An5zL6Tt3xDTG5M_Rku3WuA13nQbTyYenrwPoeEXaj" alt="Meera Pearl Embellished Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="2cc7038a978e0b34===../../images/cat_flats.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Embellished Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹2,799</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Meera Pearl Embellished Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Festive embellished flat featuring artisanal pearl clusters along a tapered vamp.</p>
+            </div>
+          </article>
+
+          <!-- 7. Slides (Emerald Woven) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Slides" data-badge="BESTSELLER" data-name="Paloma Emerald Woven Slide" data-price="1999" data-price-display="₹1,999" data-height="15mm Cushioned Sole" data-material="Emerald Green Intrecciato Calfskin" data-desc="Hand-woven emerald leather wide-band slide designed for effortless resort afternoons." data-img="../../images/flat_slides_emerald.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDN6r6DhabTvou8-3GnhRa-PwREdOSkilim96jBK990yq2b2vhrhmv_M8UGRe22lpItrN1KDphRMgpDfqmEYHzoUgzvN2Cq0JLVvVg8RVUa92eS3N-B45rrGYm804KbIohz4SLeUBP5Lo8sH6hTjx_EoaeaW4lbv_p4uS82WV3pul5RaUCY_6HoMEYBaMovjqgwlazouNn9INNrqPmlFfR9f-yu6-G20IWofSsEVTcDatwoggz3AefVUK_CH3E" alt="Paloma Emerald Woven Slide" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="a95cab4ff1cd47b5===../../images/flat_slides_emerald.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">BESTSELLER</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Slides</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹1,999</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Paloma Emerald Woven Slide</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Hand-woven emerald leather wide-band slide designed for effortless resort afternoons.</p>
+            </div>
+          </article>
+
+          <!-- 8. Slides (Cognac Leather) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Slides" data-badge="NEW ARRIVAL" data-name="Sienna Cognac Leather Slide" data-price="1799" data-price-display="₹1,799" data-height="12mm Molded Footbed" data-material="Burnished Cognac Vegetable-Tanned Leather" data-desc="Minimalist burnished cognac leather slide with clean architectural edges." data-img="../../images/flat_slides_cognac.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDGVNXTAbsf9Rkug6EYNXg4M49klMLZZbqs8lY9U-bkrQi3oS69EJ8sihCcE_bdOh60PmOfmgNKjl-HIQi_mdr3px3OaP1ES1r6Nee3K469TWBkvZsZararZUPqNSkUSKr732G25_rQ9FD61UcR04_SMN8L1SZjCRNPVwlN2f6mardW8VcYp1Fo5XsDmLPYwUymNyggRoR6ovQxjUDmQ2aIxT3VQoItm1fCnd1g0yYmipHpxWnmqpwtuqEsRA" alt="Sienna Cognac Leather Slide" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="cccd26ce2a8abc8e===../../images/flat_slides_cognac.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Slides</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹1,799</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Sienna Cognac Leather Slide</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Minimalist burnished cognac leather slide with clean architectural edges.</p>
+            </div>
+          </article>
+
+          <!-- 9. T-Strap Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="T-Strap Flats" data-badge="EDITOR&#39;S PICK" data-name="Clara Olive T-Strap Flat" data-price="1699" data-price-display="₹1,699" data-height="10mm Flexible Rubber-Crepe" data-material="Muted Olive Nappa Leather" data-desc="Breathable olive nappa leather T-strap flat with antique brass buckle and cushioned footbed." data-img="../../images/flat_sandal_olive.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCm1NPbOaBNI0kWYnW3lQ5an98-OHzmXwOyAYRXBmGe2GAg1sJ2mO9k9yvMqwieFVw2qh3qy1vMOfP-R1IHibZIthAjuoGmPpObvbL282SB2_3vMma74zTwCXbth3mjs1XhnJvCjWmZsfKINu0DMifhO1G1YvFDSiq5wl2hxnZ1nBfEnco3_c3vLwHUOG0-L_3qjYAVasH4y80Y1fIvPwrUd7VdJmu_zMU2SaxQ7aqCuwuNCEYUmud0845C" alt="Clara Olive T-Strap Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="c3d708286dc66e66===../../images/flat_sandal_olive.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">T-Strap Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹1,699</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Clara Olive T-Strap Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Breathable olive nappa leather T-strap flat with antique brass buckle and cushioned footbed.</p>
+            </div>
+          </article>
+
+          <!-- 10. Kolhapuri Flats -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Kolhapuri Flats" data-badge="BESTSELLER" data-name="Aanya Heritage Kolhapuri" data-price="1599" data-price-display="₹1,599" data-height="12mm Artisanal Leather Sole" data-material="Hand-Braided Terracotta &amp; Gold Leather" data-desc="Artisanal Kolhapuri silhouette featuring traditional braided straps and whipstitched edges." data-img="../../images/flat_kolhapuri_rust.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6DdraIsJeQRQ5APGLBkWQYHK2fr4-vXLOLAwtf8HDxtXjzuS7yNLnGzxTiaS82KRz3EddCOvAGBem8ymhoLXvE5zsAIHPPJijKDT3WsQpZpiCj2WudEdUsV49pblc-M_Z6yC5B8RerUT-L752AihnONRAjhDg7UODU3xF6k_SssAEMYeV_LYLEj-js59X0OPXyBhpYfH4p8OzemjsU31_cceqm_ZbDy26AYOHjxyXginVo5Swiiyse4j7Nis" alt="Aanya Heritage Kolhapuri" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="bb7cda19f509f012===../../images/flat_kolhapuri_rust.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">BESTSELLER</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Kolhapuri Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹1,599</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Aanya Heritage Kolhapuri</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Artisanal Kolhapuri silhouette featuring traditional braided straps and whipstitched edges.</p>
+            </div>
+          </article>
+
+          <!-- 11. Pointed-Toe Flats (Ivory Mesh) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Pointed-Toe Flats" data-badge="NEW ARRIVAL" data-name="Almond Toe Mesh Sling Flat" data-price="2099" data-price-display="₹2,099" data-height="10mm Low Heel" data-material="Ivory Mesh &amp; Calfskin" data-desc="Elongated pointed-toe flat combining translucent mesh panels with structured leather." data-img="../../images/flat_mesh_ivory.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNcnAyfShIkdWnjWYUJWc-C9mrtfduUDi3pmJoaVNHPDpdH9mb2rynK1pn6BF8ufnp5mPJ5hJHTZji_JbZl9oTcVxTHaK36xES_40RpEMVIfSbaBkUQJTgAzj4G1fOVoXuBkxISpe_l2kz_Bcam8FiX0mmbV_QtPJu1j7dVf7uoBktysWuGdHKaOoKFw5jZu6PJgXjj1XK0gQ9MrDHohD3qpLIV00bi4Diz-U83DBYsnc_CJWL2gxeVg" alt="Almond Toe Mesh Sling Flat" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="7ec53cffd6b6c680===../../images/flat_mesh_ivory.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Pointed-Toe Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹2,099</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Almond Toe Mesh Sling Flat</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Elongated pointed-toe flat combining translucent mesh panels with structured leather.</p>
+            </div>
+          </article>
+
+          <!-- 12. Satin Flats (Rose) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Satin Flats" data-badge="EDITOR&#39;S PICK" data-name="Rose Satin Ribbon Ballet" data-price="1999" data-price-display="₹1,999" data-height="10mm Flexible Sole" data-material="Dusty Rose Silk Satin" data-desc="Softly draped rose satin flat with wrap-around ankle ribbons for romantic styling." data-img="../../images/flat_ballet_rose.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcqyWJqz4lo1GUK4HoupHokgO0XmvD-L9R_cAR8dMO0f0EpqoutuoyEanQEueUondnuMm4qmHCvvv7JFaGGtnLxr6NyTXlowuLDVKKroagJPqOkeiUJSuLIx5XzcUh2tKQ87pg4cyPuxan3fwwN3QUJWN11C5dC6LvMKoL81sgKLuMc0WKpdNwn2diF6j9adIj2PYWmNHGu4iYdouYViCTnioKQeYvBAj1fo0aZLO4YKEbJlsKvL3IsAs" alt="Rose Satin Ribbon Ballet" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="f105272cc6163b1b===../../images/flat_ballet_rose.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Satin Flats</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹1,999</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Rose Satin Ribbon Ballet</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Softly draped rose satin flat with wrap-around ankle ribbons for romantic styling.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Empty State (Shown when search/filter yields 0 items) -->
+        <div id="empty-state" hidden class="py-section text-center flex flex-col items-center gap-gutter-md border border-light-outline-variant bg-light-surface-container-lowest rounded-sm p-gutter-xl">
+          <span class="material-symbols-outlined text-display-md text-light-on-surface-variant" aria-hidden="true">search_off</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">No matching silhouettes found</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">Try clearing your search query or exploring another flats category.</p>
+          <button id="reset-filters-btn" type="button" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-sm uppercase tracking-widest hover:bg-light-on-primary-container">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Show All Flats</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Silhouette Quick-View Modal (Non-Commerce) -->
+    <div id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 bg-light-on-primary-container/60 flex items-center justify-center p-gutter-lg">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm max-w-3xl w-full grid grid-cols-1 md:grid-cols-2 overflow-hidden relative">
+        <button id="close-modal-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close silhouette details" class="absolute top-gutter-md right-gutter-md z-10 inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+        <div class="aspect-[3/4] w-full bg-light-surface-container">
+          <img id="modal-img" src alt class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span id="modal-category" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest"></span>
+              <span id="modal-badge" class="bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase"></span>
+            </div>
+            <h2 id="modal-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"></h2>
+            <span id="modal-price" data-design-text-token="title-md" class="font-body text-title-md text-light-primary tabular-nums"></span>
+            <p id="modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty pt-gutter-sm border-t border-light-outline-variant"></p>
+            <div class="pt-gutter-sm flex flex-col gap-gutter-xs">
+              <div class="flex justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Sole Profile</span>
+                <span id="modal-height" class="font-body text-body-sm text-light-on-surface"></span>
+              </div>
+              <div class="flex justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Craftsmanship</span>
+                <span id="modal-material" class="font-body text-body-sm text-light-on-surface text-right"></span>
+              </div>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-outline-variant">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Editorial Catalogue Reference — Available for seasonal styling inspiration.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Elegant Footer (Shared Shell) -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-widest uppercase">THE SOLE EDIT</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-secondary max-w-sm">
+            Every Step Has a Style. An editorial women&#39;s footwear fashion catalogue celebrating craft, comfort, and personal expression.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Navigation</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <a href="../home/TheSoleEditHome.html" class="font-body text-body-md text-light-surface hover:underline">Home</a>
+            <a href="../heels/HeelsCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Heels</a>
+            <a href="FlatsCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Flats</a>
+            <a href="../shoes/ShoesCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Shoes</a>
+            <a href="../boots/BootsCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Boots</a>
+            <a href="../collections/Collections.html" class="font-body text-body-md text-light-surface hover:underline">Collections</a>
+            <a href="../home/TheSoleEditHome.html#journal" class="font-body text-body-md text-light-surface hover:underline">Journal</a>
+            <a href="../home/TheSoleEditHome.html#about" class="font-body text-body-md text-light-surface hover:underline">About</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Follow Editorial</span>
+          <div class="flex items-center gap-gutter-md">
+            <a href="#instagram" aria-label="Instagram" class="w-10 h-10 rounded-full border border-light-secondary/40 flex items-center justify-center text-light-surface hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+            <a href="#pinterest" aria-label="Lookbook Archive" class="w-10 h-10 rounded-full border border-light-secondary/40 flex items-center justify-center text-light-surface hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+            </a>
+            <a href="#journal" aria-label="Editorial Film" class="w-10 h-10 rounded-full border border-light-secondary/40 flex items-center justify-center text-light-surface hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-light-secondary/20">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">© 2026 THE SOLE EDIT. Fashion Catalogue &amp; Editorial Showcase.</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">Sample pricing shown in INR</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var grid = document.getElementById('flats-grid');
+      var tabs = document.querySelectorAll('.filter-tab');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.product-card'));
+      var originalOrder = cards.slice();
+      var searchInput = document.getElementById('catalogue-search-input');
+      var searchForm = document.getElementById('catalogue-search-form');
+      var searchToggleBtn = document.getElementById('search-toggle-btn');
+      var sortSelect = document.getElementById('sort-select');
+      var resultsCount = document.getElementById('results-count');
+      var emptyState = document.getElementById('empty-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+
+      var modal = document.getElementById('detail-modal');
+      var closeModalBtn = document.getElementById('close-modal-btn');
+      var modalImg = document.getElementById('modal-img');
+      var modalCategory = document.getElementById('modal-category');
+      var modalBadge = document.getElementById('modal-badge');
+      var modalTitle = document.getElementById('modal-title');
+      var modalPrice = document.getElementById('modal-price');
+      var modalDesc = document.getElementById('modal-desc');
+      var modalHeight = document.getElementById('modal-height');
+      var modalMaterial = document.getElementById('modal-material');
+
+      var activeCategory = 'all';
+
+      function applySort() {
+        if (!grid) return;
+        var mode = sortSelect ? sortSelect.value : 'featured';
+        var sorted = originalOrder.slice();
+        if (mode === 'price-asc') {
+          sorted.sort(function (a, b) {
+            return parseInt(a.getAttribute('data-price') || '0', 10) - parseInt(b.getAttribute('data-price') || '0', 10);
+          });
+        } else if (mode === 'price-desc') {
+          sorted.sort(function (a, b) {
+            return parseInt(b.getAttribute('data-price') || '0', 10) - parseInt(a.getAttribute('data-price') || '0', 10);
+          });
+        } else if (mode === 'name-asc') {
+          sorted.sort(function (a, b) {
+            return (a.getAttribute('data-name') || '').localeCompare(b.getAttribute('data-name') || '');
+          });
+        }
+        sorted.forEach(function (card) {
+          grid.appendChild(card);
+        });
+      }
+
+      function applyFilters() {
+        var query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visibleCount = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category') || '';
+          var name = (card.getAttribute('data-name') || '').toLowerCase();
+          var desc = (card.getAttribute('data-desc') || '').toLowerCase();
+          var matchesCategory = activeCategory === 'all' || cat === activeCategory;
+          var matchesQuery = !query || name.indexOf(query) !== -1 || cat.toLowerCase().indexOf(query) !== -1 || desc.indexOf(query) !== -1;
+
+          if (matchesCategory && matchesQuery) {
+            card.removeAttribute('hidden');
+            visibleCount++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        if (resultsCount) {
+          resultsCount.textContent = visibleCount + (visibleCount === 1 ? ' silhouette' : ' silhouettes');
+        }
+        if (emptyState) {
+          if (visibleCount === 0) {
+            emptyState.removeAttribute('hidden');
+          } else {
+            emptyState.setAttribute('hidden', '');
+          }
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-filter') || 'all';
+          tabs.forEach(function (t) {
+            var isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+              t.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            }
+          });
+          applyFilters();
+        });
+      });
+
+      if (sortSelect) {
+        sortSelect.addEventListener('change', applySort);
+      }
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+      if (searchForm) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          applyFilters();
+        });
+      }
+      if (searchToggleBtn && searchInput) {
+        searchToggleBtn.addEventListener('click', function () {
+          searchInput.focus();
+        });
+      }
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (searchInput) searchInput.value = '';
+          if (tabs[0]) tabs[0].click();
+        });
+      }
+
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          if (!modal) return;
+          var cardImg = card.querySelector('img');
+          modalImg.src = (cardImg && (cardImg.currentSrc || cardImg.src)) ? (cardImg.currentSrc || cardImg.src) : (card.getAttribute('data-img') || '');
+          modalImg.alt = card.getAttribute('data-name') || '';
+          modalCategory.textContent = card.getAttribute('data-category') || '';
+          if (modalBadge) modalBadge.textContent = card.getAttribute('data-badge') || '';
+          modalTitle.textContent = card.getAttribute('data-name') || '';
+          modalPrice.textContent = card.getAttribute('data-price-display') || card.getAttribute('data-price') || '';
+          modalDesc.textContent = card.getAttribute('data-desc') || '';
+          modalHeight.textContent = card.getAttribute('data-height') || '';
+          modalMaterial.textContent = card.getAttribute('data-material') || '';
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      if (closeModalBtn && modal) {
+        closeModalBtn.addEventListener('click', function () {
+          modal.setAttribute('hidden', '');
+        });
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            modal.setAttribute('hidden', '');
+          }
+        });
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var q = params.get('q');
+      if (q && searchInput) {
+        searchInput.value = q;
+        applyFilters();
+      }
+    })();
+  </script>
+
+
+</body></html>

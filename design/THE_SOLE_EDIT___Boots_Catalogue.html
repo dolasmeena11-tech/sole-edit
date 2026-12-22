@@ -1,0 +1,617 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boots Catalogue — THE SOLE EDIT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="25be401d2449966b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F5F0',
+        'burgundy': '#720F20',
+        'deep-wine': '#4B101B',
+        'soft-beige': '#DED5CA',
+        'charcoal': '#292727',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#720F20',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#F2E4E6',
+        'light-on-primary-container': '#4B101B',
+        'light-secondary': '#DED5CA',
+        'light-on-secondary': '#292727',
+        'light-secondary-container': '#EFE9E1',
+        'light-on-secondary-container': '#292727',
+        'light-tertiary': '#4B101B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#F8F5F0',
+        'light-on-surface': '#292727',
+        'light-surface-variant': '#EFE9E1',
+        'light-on-surface-variant': '#5A5350',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF8F4',
+        'light-surface-container': '#F2EDE6',
+        'light-surface-container-high': '#EAE3DA',
+        'light-surface-container-highest': '#DED5CA',
+        'light-outline': '#8C827A',
+        'light-outline-variant': '#DED5CA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-zoom': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+
+    <!-- Top Navigation Bar (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../home/TheSoleEditHome.html" class="flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface tracking-widest uppercase">THE SOLE EDIT</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tracking-widest uppercase">Every Step Has a Style</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/TheSoleEditHome.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Home</a>
+          <a href="../heels/HeelsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Heels</a>
+          <a href="../flats/FlatsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Flats</a>
+          <a href="../shoes/ShoesCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Shoes</a>
+          <a href="BootsCatalogue.html" aria-current="page" class="font-label text-label-md uppercase text-light-primary border-b-2 border-light-primary pb-gutter-xs">Boots</a>
+          <a href="../collections/Collections.html" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Collections</a>
+          <a href="../home/TheSoleEditHome.html#journal" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">Journal</a>
+          <a href="../home/TheSoleEditHome.html#about" class="font-label text-label-md uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs">About</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Focus catalogue search" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </button>
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="../home/TheSoleEditHome.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Home</a>
+        <a href="../heels/HeelsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Heels</a>
+        <a href="../flats/FlatsCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Flats</a>
+        <a href="../shoes/ShoesCatalogue.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Shoes</a>
+        <a href="BootsCatalogue.html" aria-current="page" class="font-label text-label-md uppercase text-light-primary py-gutter-xs">Boots</a>
+        <a href="../collections/Collections.html" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Collections</a>
+        <a href="../home/TheSoleEditHome.html#journal" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">Journal</a>
+        <a href="../home/TheSoleEditHome.html#about" class="font-label text-label-md uppercase text-light-on-surface-variant py-gutter-xs">About</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Catalogue Header -->
+      <section class="bg-light-surface-container border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-section flex flex-col md:flex-row md:items-end justify-between gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest">Seasonal Architecture</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              The Boots Edit
+            </h1>
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Sculpted ankle boots, supple Chelsea silhouettes, knee-high riding leather, and statement Western and platform designs.
+            </p>
+          </div>
+
+          <!-- Live Search Interface -->
+          <div class="w-full md:w-96">
+            <form id="catalogue-search-form" role="search" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" class="flex items-center bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-sm focus-within:border-light-primary transition-colors duration-state-change">
+              <input id="catalogue-search-input" type="search" aria-label="Search boots by name or silhouette" placeholder="Search ankle, Chelsea, knee-high..." class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+              <button type="submit" aria-label="Submit search" class="text-light-on-surface-variant hover:text-light-primary p-gutter-xs">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Filter Tabs, Sorting & Product Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-lg py-section">
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="mb-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+            <div role="tablist" aria-label="Boots subcategories" class="flex flex-wrap items-center gap-gutter-sm">
+              <button role="tab" type="button" data-filter="all" aria-selected="true" class="filter-tab px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">All Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Ankle Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Ankle Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Chelsea Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Chelsea Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Knee-High Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Knee-High Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Western Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Western Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Combat Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Combat Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Platform Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Platform Boots</span>
+              </button>
+              <button role="tab" type="button" data-filter="Sock Boots" aria-selected="false" class="filter-tab px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase">Sock Boots</span>
+              </button>
+            </div>
+            <div class="flex items-center gap-gutter-md shrink-0">
+              <span id="results-count" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums whitespace-nowrap">8 silhouettes</span>
+              <select id="sort-select" aria-label="Sort boots" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs font-label text-label-sm uppercase text-light-on-surface focus:border-light-primary focus:ring-0">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A–Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Boots Grid -->
+        <div id="boots-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- 1. Classic Ankle Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Ankle Boots" data-badge="BESTSELLER" data-name="Classic Ankle Boots" data-price="3299" data-price-display="₹3,299" data-height="55mm Stacked Heel" data-material="Chestnut Full-Grain Calfskin" data-desc="Minimal everyday ankle boots in supple chestnut leather with a sleek almond toe." data-img="../../images/cat_boots.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrByHx9OguCW98QIeCMObNTAje7t-lapS3RZRo5uWf2_DVUNv-KzGmBFiErFElmDaEVPGj31azkZp8zj4Qs6iiQuKvj5gbIDv7S-QVY7NFXLu_RzllMgQTTK9NzM1MgB-NuKKGqeJV7p2Fzk38f2Gmr-YyfBY3p_ucrG68yrYgoDF72Pjo-cZBfj-ce8QKpZBLw472dAFWIWKzYYwH565wCc7e7YjE8scA5uJ3jw-CXSlSRl" alt="Classic Ankle Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="5bb4be5b7325ccee===../../images/cat_boots.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">BESTSELLER</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Ankle Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹3,299</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Classic Ankle Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Minimal everyday ankle boots in supple chestnut leather with a sleek almond toe.</p>
+            </div>
+          </article>
+
+          <!-- 2. Chelsea Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Chelsea Boots" data-badge="EDITOR&#39;S PICK" data-name="Chelsea Boots" data-price="3499" data-price-display="₹3,499" data-height="35mm Lugged Heel" data-material="Jet Black Polished Calfskin" data-desc="Elastic side-panel design crafted in sleek black leather with tonal pull tabs." data-img="../../images/boot_chelsea_noir.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMRXG9JGzQTeK-TsHjL98sBlsevfLmZfGvE0e5ydaq5OuLTum03yOItfiNonHSG6OytT6xICnds5GOysqCvjDsj0PTVwpPPRxtvJn2ucnaIjeG-Wx_v9xo1GIsKb9uoLeQ1_hyBnNyMSpQ8M3E6j5jDIil2ILklwEU3ztNHrI62Yxw90oZ9YwHBch3CRH5D1I3dhvQ2CGlbU3El9FqBPZ-5zTgBIjr7DrvdGbHSOognEci0eFGIi4HpAVq" alt="Chelsea Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="f33afcfcda4f5c72===../../images/boot_chelsea_noir.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Chelsea Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹3,499</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Chelsea Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Elastic side-panel design crafted in sleek black leather with tonal pull tabs.</p>
+            </div>
+          </article>
+
+          <!-- 3. Knee-High Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Knee-High Boots" data-badge="NEW ARRIVAL" data-name="Knee-High Boots" data-price="4299" data-price-display="₹4,299" data-height="60mm Sculpted Block" data-material="Burnished Cognac Saddle Leather" data-desc="Elegant tall boots in burnished cognac leather with a structured shaft." data-img="../../images/boot_kneehigh_cognac.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy5oCjJagxrZzMSqjoS7S0j5uTNULpxneuJ37bid7qmxAvlYRUQfUXOBxUvEHMlXsgSZZgFJGJyf1REj1ptULkQM7451BkEXuxevIQ8ZPko61gmV6tbuFzWOIWM58EQpendhfBTKuqEJEgjwNOdRdIO7mFESMFMBcEB0gRSZRReDqTx4WlK2ve6Xe_CbuKQvpvusowAQajfmEaDrvEOWBDxmbPxhbM1x_qOoTqqthr4BoUifck22WJyCDFoCCC" alt="Knee-High Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="2958c372e6cae200===../../images/boot_kneehigh_cognac.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Knee-High Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹4,299</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Knee-High Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Elegant tall boots in burnished cognac leather with a structured shaft.</p>
+            </div>
+          </article>
+
+          <!-- 4. Western Cowboy Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Western Boots" data-badge="NEW ARRIVAL" data-name="Western Cowboy Boots" data-price="3999" data-price-display="₹3,999" data-height="50mm Cuban Heel" data-material="Sand Beige Italian Suede" data-desc="Western-inspired pointed boots with subtle tonal stitching and angled Cuban heel." data-img="../../images/boot_western_suede.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRQR_rq1KHbpU6PQQ1cZgrnMSHtKPW1PVH9FRolRUJ05N9Iwz0q2B9PjILqK73pLcOsjdWJXuSPrb-0PoB1MIqxtI3BN4logvQhh2XTrWTfXMIzDl6gNCbdPwhmKK4f00L6wkxDLkE5jEq96sOKCWZsAzpqDgIXi9KSU3faisB_GTkw9bOWP2KW13Qj-Jrxil2klJWez-sPB4VX2OZo8RLweNYncqqoEhFXwCSC44eRguIsvnE3xFSq4A1" alt="Western Cowboy Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="4754985e3d635ec1===../../images/boot_western_suede.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Western Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹3,999</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Western Cowboy Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Western-inspired pointed boots with subtle tonal stitching and angled Cuban heel.</p>
+            </div>
+          </article>
+
+          <!-- 5. Combat Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Combat Boots" data-badge="BESTSELLER" data-name="Combat Boots" data-price="3499" data-price-display="₹3,499" data-height="40mm Commando Sole" data-material="Deep Olive Grained Leather" data-desc="Edgy lace-up boots in deep olive leather grounded on a durable commando tread." data-img="../../images/boot_combat_olive.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmP6Lty_wMY3R301rLXqYIcJuEcf2fPMA6hDjJCtLv3PExI8lgSYpxHxL1tNJeo312W342GF-IzaLxQ4SGwJyLB3MPifffpkE8C1OTg9xD67u3MCCOuL_V7x-eGBwwPwRd0DpIoIwwTgeSolBPd-_CH0QdyEHMb5oiOH1ivP0_Wfca41WxA6SOZpSl9G9lgl0KMAk11NmY_4aR7DfyeyrupK1xIYOXq_Cw7ctUDKlQED3g3rpyHzB10nfg" alt="Combat Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="b1cacf02a18517bd===../../images/boot_combat_olive.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">BESTSELLER</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Combat Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹3,499</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Combat Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Edgy lace-up boots in deep olive leather grounded on a durable commando tread.</p>
+            </div>
+          </article>
+
+          <!-- 6. Platform Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Platform Boots" data-badge="EDITOR&#39;S PICK" data-name="Platform Boots" data-price="3799" data-price-display="₹3,799" data-height="75mm Block / 25mm Platform" data-material="Espresso Box Calfskin" data-desc="Elevated chunky sole ankle boot in rich espresso leather for effortless winter height." data-img="../../images/boot_platform_espresso.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7K2yqnH0VL8NeyPDb4JQ-VYklpz8uU8pdnV8iIoeshl3Nezo9yZh4Bne8DLfzXabIyjv2Lq3TA28UcD__N716qmGOuEb0W4Hrn5NVEqzbR5M6-0UcFLEMp8QLbxZgdG6vBtOpHXOAW6D7C5LWIidUXvUWNTqhkdhj3V3KlOEfqW0fKABKVtxjcOaV99UlFXlPQ3nuafqb3-SW3bp61wpwGQMsyJ49d9-0jlTudwO95LwSNBkKvRRv2vx4qbunUw4" alt="Platform Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="868ad759d8e8ceb0===../../images/boot_platform_espresso.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Platform Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹3,799</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Platform Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Elevated chunky sole ankle boot in rich espresso leather for effortless winter height.</p>
+            </div>
+          </article>
+
+          <!-- 7. Heeled Sock Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Sock Boots" data-badge="NEW ARRIVAL" data-name="Heeled Sock Boots" data-price="3499" data-price-display="₹3,499" data-height="70mm Slim Heel" data-material="Burgundy Ribbed Stretch Knit" data-desc="Fitted silhouette with a sleek heel in deep burgundy stretch knit for second-skin comfort." data-img="../../images/boot_sock_burgundy.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW--SL3hSJmdwgsRUkWWzGWjso0j_szf1gkaJLrhAsQs2Ka7SWIYDHxYytnjF_cluovcVA0dCiNB3u5eaWmjKuT6niedyG8C6Lh0QaRH5nTv-xLABe2xPesV2dfbVCnYDjFZnmSiLALEaFGQ7yojcBWW1bWcJwvjsAuJQg3HFF92bWqD16oSwmWwja_sxNyRU5fACuRGzj6shLKTPW7cjFsCBcRdg_1zXOPE73Vcoa6Kx7oXarHSmWIc_pag" alt="Heeled Sock Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="e8928c305a289cc8===../../images/boot_sock_burgundy.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-primary text-light-on-primary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">NEW ARRIVAL</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Sock Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹3,499</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Heeled Sock Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Fitted silhouette with a sleek heel in deep burgundy stretch knit for second-skin comfort.</p>
+            </div>
+          </article>
+
+          <!-- 8. Over-the-Knee Boots -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="Knee-High Boots" data-badge="EDITOR&#39;S PICK" data-name="Over-the-Knee Boots" data-price="4799" data-price-display="₹4,799" data-height="65mm Block Heel" data-material="Espresso Stretch Suede" data-desc="Statement thigh-high silhouette in velvety espresso suede with an effortless inner zip." data-img="../../images/boot_kneehigh_cognac.jpg" class="product-card group cursor-pointer h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change">
+            <div class="aspect-[3/4] w-full bg-light-surface-container overflow-hidden relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDy5oCjJagxrZzMSqjoS7S0j5uTNULpxneuJ37bid7qmxAvlYRUQfUXOBxUvEHMlXsgSZZgFJGJyf1REj1ptULkQM7451BkEXuxevIQ8ZPko61gmV6tbuFzWOIWM58EQpendhfBTKuqEJEgjwNOdRdIO7mFESMFMBcEB0gRSZRReDqTx4WlK2ve6Xe_CbuKQvpvusowAQajfmEaDrvEOWBDxmbPxhbM1x_qOoTqqthr4BoUifck22WJyCDFoCCC" alt="Over-the-Knee Boots" class="w-full h-full object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105" data-stitch-original-src="2958c372e6cae200===../../images/boot_kneehigh_cognac.jpg">
+              <span class="absolute top-gutter-sm left-gutter-sm bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase tracking-wider">EDITOR&#39;S PICK</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant">Knee-High Boots</span>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface tabular-nums">₹4,799</span>
+              </header>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Over-the-Knee Boots</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Statement thigh-high silhouette in velvety espresso suede with an effortless inner zip.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" hidden class="py-section text-center flex flex-col items-center gap-gutter-md border border-light-outline-variant bg-light-surface-container-lowest rounded-sm p-gutter-xl">
+          <span class="material-symbols-outlined text-display-md text-light-on-surface-variant" aria-hidden="true">search_off</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">No matching silhouettes found</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">Try clearing your search query or exploring another boot category.</p>
+          <button id="reset-filters-btn" type="button" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-gutter-xl py-gutter-md rounded-sm uppercase tracking-widest hover:bg-light-on-primary-container">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">Show All Boots</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Silhouette Quick-View Modal (Non-Commerce) -->
+    <div id="detail-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 bg-light-on-primary-container/60 flex items-center justify-center p-gutter-lg">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm max-w-3xl w-full grid grid-cols-1 md:grid-cols-2 overflow-hidden relative">
+        <button id="close-modal-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close silhouette details" class="absolute top-gutter-md right-gutter-md z-10 inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+        <div class="aspect-[3/4] w-full bg-light-surface-container">
+          <img id="modal-img" src alt class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span id="modal-category" data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-widest"></span>
+              <span id="modal-badge" class="bg-light-secondary text-light-on-secondary px-gutter-sm py-gutter-xs rounded-sm font-label text-label-sm uppercase"></span>
+            </div>
+            <h2 id="modal-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface"></h2>
+            <span id="modal-price" data-design-text-token="title-md" class="font-body text-title-md text-light-primary tabular-nums"></span>
+            <p id="modal-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty pt-gutter-sm border-t border-light-outline-variant"></p>
+            <div class="pt-gutter-sm flex flex-col gap-gutter-xs">
+              <div class="flex justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Shaft &amp; Heel</span>
+                <span id="modal-height" class="font-body text-body-sm text-light-on-surface"></span>
+              </div>
+              <div class="flex justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Craftsmanship</span>
+                <span id="modal-material" class="font-body text-body-sm text-light-on-surface text-right"></span>
+              </div>
+            </div>
+          </div>
+          <div class="pt-gutter-md border-t border-light-outline-variant">
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Editorial Catalogue Reference — Available for seasonal styling inspiration.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Elegant Footer (Shared Shell) -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-widest uppercase">THE SOLE EDIT</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-secondary max-w-sm">
+            Every Step Has a Style. An editorial women&#39;s footwear fashion catalogue celebrating craft, comfort, and personal expression.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Navigation</span>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <a href="../home/TheSoleEditHome.html" class="font-body text-body-md text-light-surface hover:underline">Home</a>
+            <a href="../heels/HeelsCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Heels</a>
+            <a href="../flats/FlatsCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Flats</a>
+            <a href="../shoes/ShoesCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Shoes</a>
+            <a href="BootsCatalogue.html" class="font-body text-body-md text-light-surface hover:underline">Boots</a>
+            <a href="../collections/Collections.html" class="font-body text-body-md text-light-surface hover:underline">Collections</a>
+            <a href="../home/TheSoleEditHome.html#journal" class="font-body text-body-md text-light-surface hover:underline">Journal</a>
+            <a href="../home/TheSoleEditHome.html#about" class="font-body text-body-md text-light-surface hover:underline">About</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary tracking-widest">Follow Editorial</span>
+          <div class="flex items-center gap-gutter-md">
+            <a href="#instagram" aria-label="Instagram" class="w-10 h-10 rounded-full border border-light-secondary/40 flex items-center justify-center text-light-surface hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+            </a>
+            <a href="#pinterest" aria-label="Lookbook Archive" class="w-10 h-10 rounded-full border border-light-secondary/40 flex items-center justify-center text-light-surface hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+            </a>
+            <a href="#journal" aria-label="Editorial Film" class="w-10 h-10 rounded-full border border-light-secondary/40 flex items-center justify-center text-light-surface hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-light-secondary/20">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">© 2026 THE SOLE EDIT. Fashion Catalogue &amp; Editorial Showcase.</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">Sample pricing shown in INR</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var grid = document.getElementById('boots-grid');
+      var tabs = document.querySelectorAll('.filter-tab');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.product-card'));
+      var originalOrder = cards.slice();
+      var searchInput = document.getElementById('catalogue-search-input');
+      var searchForm = document.getElementById('catalogue-search-form');
+      var searchToggleBtn = document.getElementById('search-toggle-btn');
+      var sortSelect = document.getElementById('sort-select');
+      var resultsCount = document.getElementById('results-count');
+      var emptyState = document.getElementById('empty-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+
+      var modal = document.getElementById('detail-modal');
+      var closeModalBtn = document.getElementById('close-modal-btn');
+      var modalImg = document.getElementById('modal-img');
+      var modalCategory = document.getElementById('modal-category');
+      var modalBadge = document.getElementById('modal-badge');
+      var modalTitle = document.getElementById('modal-title');
+      var modalPrice = document.getElementById('modal-price');
+      var modalDesc = document.getElementById('modal-desc');
+      var modalHeight = document.getElementById('modal-height');
+      var modalMaterial = document.getElementById('modal-material');
+
+      var activeCategory = 'all';
+
+      function applySort() {
+        var mode = sortSelect ? sortSelect.value : 'featured';
+        var sorted = originalOrder.slice();
+        if (mode === 'price-asc') {
+          sorted.sort(function (a, b) {
+            return parseInt(a.getAttribute('data-price') || '0', 10) - parseInt(b.getAttribute('data-price') || '0', 10);
+          });
+        } else if (mode === 'price-desc') {
+          sorted.sort(function (a, b) {
+            return parseInt(b.getAttribute('data-price') || '0', 10) - parseInt(a.getAttribute('data-price') || '0', 10);
+          });
+        } else if (mode === 'name-asc') {
+          sorted.sort(function (a, b) {
+            return (a.getAttribute('data-name') || '').localeCompare(b.getAttribute('data-name') || '');
+          });
+        }
+        sorted.forEach(function (card) {
+          grid.appendChild(card);
+        });
+      }
+
+      function applyFilters() {
+        var query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visibleCount = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category') || '';
+          var name = (card.getAttribute('data-name') || '').toLowerCase();
+          var desc = (card.getAttribute('data-desc') || '').toLowerCase();
+          var matchesCategory = activeCategory === 'all' || cat === activeCategory;
+          var matchesQuery = !query || name.indexOf(query) !== -1 || cat.toLowerCase().indexOf(query) !== -1 || desc.indexOf(query) !== -1;
+
+          if (matchesCategory && matchesQuery) {
+            card.removeAttribute('hidden');
+            visibleCount++;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        if (resultsCount) {
+          resultsCount.textContent = visibleCount + (visibleCount === 1 ? ' silhouette' : ' silhouettes');
+        }
+        if (emptyState) {
+          if (visibleCount === 0) {
+            emptyState.removeAttribute('hidden');
+          } else {
+            emptyState.setAttribute('hidden', '');
+          }
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCategory = tab.getAttribute('data-filter') || 'all';
+          tabs.forEach(function (t) {
+            var isSelected = t === tab;
+            t.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            if (isSelected) {
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+              t.classList.remove('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('border', 'border-light-outline-variant', 'bg-light-surface-container-lowest', 'text-light-on-surface');
+            }
+          });
+          applyFilters();
+        });
+      });
+
+      if (sortSelect) sortSelect.addEventListener('change', applySort);
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      if (searchForm) searchForm.addEventListener('submit', function (e) { e.preventDefault(); applyFilters(); });
+      if (searchToggleBtn && searchInput) searchToggleBtn.addEventListener('click', function () { searchInput.focus(); });
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          if (searchInput) searchInput.value = '';
+          if (tabs[0]) tabs[0].click();
+        });
+      }
+
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hasAttribute('hidden');
+          if (isHidden) {
+            mobileNav.removeAttribute('hidden');
+            mobileBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            mobileNav.setAttribute('hidden', '');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          if (!modal) return;
+          var cardImg = card.querySelector('img');
+          modalImg.src = (cardImg && (cardImg.currentSrc || cardImg.src)) ? (cardImg.currentSrc || cardImg.src) : (card.getAttribute('data-img') || '');
+          modalImg.alt = card.getAttribute('data-name') || '';
+          modalCategory.textContent = card.getAttribute('data-category') || '';
+          modalBadge.textContent = card.getAttribute('data-badge') || '';
+          modalTitle.textContent = card.getAttribute('data-name') || '';
+          modalPrice.textContent = card.getAttribute('data-price-display') || '';
+          modalDesc.textContent = card.getAttribute('data-desc') || '';
+          modalHeight.textContent = card.getAttribute('data-height') || '';
+          modalMaterial.textContent = card.getAttribute('data-material') || '';
+          modal.removeAttribute('hidden');
+        });
+      });
+
+      if (closeModalBtn && modal) {
+        closeModalBtn.addEventListener('click', function () { modal.setAttribute('hidden', ''); });
+        modal.addEventListener('click', function (e) { if (e.target === modal) modal.setAttribute('hidden', ''); });
+      }
+    })();
+  </script>
+
+
+</body></html>
