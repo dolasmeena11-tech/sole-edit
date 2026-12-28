@@ -13,7 +13,7 @@ public/
     editorial/    # Home hero, lookbook pairs, Journal essay & About banners
 ```
 
-> **Generation Status:** Due to the platform limit of **6 generated images per request**, **30 flagship photographs** have now been generated, compressed to optimized **WebP**, and wired live into the app (**all 20/20 Heels collection cards**, **all 16/16 Home Heel Edit cards**, **all 5/5 Home Category Showcase cards**, **all 7/7 Collections cards**, **all 8/8 Journal Heel Type cards**, and the Home hero). The remaining **25 unique product photographs** and **editorial shots** below have individually tailored prompts ready for subsequent batches (say *"generate the next batch"*) or local upload to their exact paths.
+> **Generation Status:** Due to the platform limit of **6 generated images per request**, **50 flagship photographs** have now been generated, compressed to optimized **WebP**, and wired live into the app (**all 20/20 unique Heels collection cards**, **all 12/12 unique Flats collection cards**, **all 14/14 unique Shoes & Sneakers collection cards**, **all 16/16 Home Heel Edit cards**, **all 5/5 Home Category Showcase cards**, **all 7/7 Collections cards**, **all 8/8 Journal Heel Type cards**, and the Home hero). The remaining **5 Boots product photographs** and **editorial shots** below have individually tailored prompts ready for subsequent batches (say *"generate the next batch"*) or local upload to their exact paths.
 
 ---
 
@@ -27,7 +27,7 @@ public/
 
 ---
 
-## Generated & Live Now (30 Files)
+## Generated & Live Now (50 Files)
 
 | Product / Slot | Target Path | Aspect / Size | Status |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ public/
 | `heel-2` Low Block Heels | `public/images/heels/emerald-low-block-heels.webp` | 3:4 (`896×1200`, 46 KB) | **GENERATED & LIVE** |
 | `heel-3` Kitten Heel Pumps | `public/images/heels/black-suede-kitten-heel-pumps.webp` | 3:4 (`896×1200`, 41 KB) | **GENERATED & LIVE** |
 | `heel-4` Platform Sandal Heels | `public/images/heels/champagne-satin-platform-sandals.webp` | 3:4 (`896×1200`, 41 KB) | **GENERATED & LIVE** |
-| `heel-5` Wedge Heels *(also `heel-20` until decoupled)* | `public/images/heels/ivory-canvas-wedge-heels.webp` | 3:4 (`896×1200`, 77 KB) | **GENERATED & LIVE** |
+| `heel-5` Wedge Heels | `public/images/heels/ivory-canvas-wedge-heels.webp` | 3:4 (`896×1200`, 77 KB) | **GENERATED & LIVE** |
 | `heel-6` Mule Heels | `public/images/heels/terracotta-suede-mule-heels.webp` | 3:4 (`896×1200`, 62 KB) | **GENERATED & LIVE** |
 | `heel-7` Office Slingbacks | `public/images/heels/cognac-leather-office-slingbacks.webp` | 3:4 (`896×1200`, 51 KB) | **GENERATED & LIVE** |
 | `heel-8` Mary Jane Heels | `public/images/heels/noir-patent-mary-jane-heels.webp` | 3:4 (`896×1200`, 46 KB) | **GENERATED & LIVE** |
@@ -51,13 +51,33 @@ public/
 | `heel-17` Bow Accent Heels | `public/images/heels/pearl-ivory-bow-heels.webp` | 3:4 (`896×1200`, 42 KB) | **GENERATED & LIVE** |
 | `heel-18` Metallic Silver Heels | `public/images/heels/mirror-silver-stiletto-heels.webp` | 3:4 (`896×1200`, 57 KB) | **GENERATED & LIVE** |
 | `heel-19` Feather Detail Heels | `public/images/heels/dusty-blush-feather-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-20` Espadrille Wedges | `public/images/heels/ivory-jute-espadrille-wedges.webp` | 3:4 (`896×1200`, 109 KB) | **GENERATED & LIVE** |
 | `flat-1` Céleste Blush Ballet Flat | `public/images/flats/celeste-blush-ballet-flat.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
-| `flat-6` Meera Pearl Embellished Flat | `public/images/flats/meera-pearl-embellished-flat.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
-| `flat-9` Clara Olive T-Strap Flat | `public/images/flats/clara-olive-t-strap-flat.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `flat-2` Élodie Noir Square Ballet | `public/images/flats/elodie-noir-square-ballet.webp` | 3:4 (`896×1200`, 46 KB) | **GENERATED & LIVE** |
+| `flat-3` Ivory Sheer Mesh Flat | `public/images/flats/ivory-sheer-mesh-flat.webp` | 3:4 (`896×1200`, 80 KB) | **GENERATED & LIVE** |
+| `flat-4` Zoya Midnight Pointed Flat | `public/images/flats/zoya-midnight-pointed-flat.webp` | 3:4 (`896×1200`, 55 KB) | **GENERATED & LIVE** |
+| `flat-5` Champagne Silk Satin Flat | `public/images/flats/champagne-silk-satin-flat.webp` | 3:4 (`896×1200`, 59 KB) | **GENERATED & LIVE** |
+| `flat-6` Meera Pearl Embellished Flat | `public/images/flats/meera-pearl-embellished-flat.webp` | 3:4 (`896×1200`, 55 KB) | **GENERATED & LIVE** |
+| `flat-7` Paloma Emerald Woven Slide | `public/images/flats/paloma-emerald-woven-slide.webp` | 3:4 (`896×1200`, 139 KB) | **GENERATED & LIVE** |
+| `flat-8` Sienna Cognac Leather Slide | `public/images/flats/sienna-cognac-leather-slide.webp` | 3:4 (`896×1200`, 61 KB) | **GENERATED & LIVE** |
+| `flat-9` Clara Olive T-Strap Flat | `public/images/flats/clara-olive-t-strap-flat.webp` | 3:4 (`896×1200`, 76 KB) | **GENERATED & LIVE** |
+| `flat-10` Aanya Heritage Kolhapuri | `public/images/flats/aanya-heritage-kolhapuri.webp` | 3:4 (`896×1200`, 114 KB) | **GENERATED & LIVE** |
+| `flat-11` Almond Toe Mesh Sling Flat | `public/images/flats/almond-toe-mesh-sling-flat.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
 | `flat-12` Rose Satin Ribbon Ballet | `public/images/flats/rose-satin-ribbon-ballet.webp` | 3:4 (`896×1200`, 65 KB) | **GENERATED & LIVE** |
 | `shoe-1` Louisa Crisp Court Sneaker | `public/images/sneakers/louisa-crisp-court-sneaker.webp` | 3:4 (`896×1200`, 59 KB) | **GENERATED & LIVE** |
+| `shoe-2` Nora Sage Retro Runner | `public/images/sneakers/nora-sage-retro-runner.webp` | 3:4 (`896×1200`, 94 KB) | **GENERATED & LIVE** |
+| `shoe-3` Mila Dusty Rose Chunky Sneaker | `public/images/sneakers/mila-dusty-rose-chunky-sneaker.webp` | 3:4 (`896×1200`, 68 KB) | **GENERATED & LIVE** |
 | `shoe-4` Elevated Cream Platform Sneaker | `public/images/sneakers/elevated-cream-platform-sneaker.webp` | 3:4 (`896×1200`, 82 KB) | **GENERATED & LIVE** |
-| `shoe-8` Beatrice Bordeaux Penny Loafer *(also `shoe-12` until decoupled)* | `public/images/sneakers/beatrice-bordeaux-penny-loafer.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `shoe-5` Canvas High-Top Trainer | `public/images/sneakers/canvas-high-top-trainer.webp` | 3:4 (`896×1200`, 61 KB) | **GENERATED & LIVE** |
+| `shoe-6` Airy Sage Mesh Runner | `public/images/sneakers/airy-sage-mesh-runner.webp` | 3:4 (`896×1200`, 69 KB) | **GENERATED & LIVE** |
+| `shoe-7` Blush Suede Slip-On | `public/images/sneakers/blush-suede-slip-on.webp` | 3:4 (`896×1200`, 59 KB) | **GENERATED & LIVE** |
+| `shoe-8` Beatrice Bordeaux Penny Loafer | `public/images/sneakers/beatrice-bordeaux-penny-loafer.webp` | 3:4 (`896×1200`, 63 KB) | **GENERATED & LIVE** |
+| `shoe-9` Giselle Espresso Horsebit | `public/images/sneakers/giselle-espresso-horsebit.webp` | 3:4 (`896×1200`, 49 KB) | **GENERATED & LIVE** |
+| `shoe-10` Cocoa Soft Suede Loafer | `public/images/sneakers/cocoa-soft-suede-loafer.webp` | 3:4 (`896×1200`, 147 KB) | **GENERATED & LIVE** |
+| `shoe-11` Noir Lug-Sole Loafer | `public/images/sneakers/noir-lug-sole-loafer.webp` | 3:4 (`896×1200`, 62 KB) | **GENERATED & LIVE** |
+| `shoe-12` Bordeaux Mule Loafer | `public/images/sneakers/bordeaux-mule-loafer.webp` | 3:4 (`896×1200`, 55 KB) | **GENERATED & LIVE** |
+| `shoe-13` Eleanor Cognac Oxford | `public/images/sneakers/eleanor-cognac-oxford.webp` | 3:4 (`896×1200`, 61 KB) | **GENERATED & LIVE** |
+| `shoe-14` Claire Crimson Mary Jane | `public/images/sneakers/claire-crimson-mary-jane.webp` | 3:4 (`896×1200`, 64 KB) | **GENERATED & LIVE** |
 | `boot-1` Classic Ankle Boots | `public/images/boots/classic-chestnut-ankle-boots.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
 | `boot-3` Knee-High Boots | `public/images/boots/cognac-knee-high-boots.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
 | `boot-8` Over-the-Knee Boots | `public/images/boots/espresso-over-the-knee-boots.webp` | 3:4 (`896×1200`, 51 KB) | **GENERATED & LIVE** |
