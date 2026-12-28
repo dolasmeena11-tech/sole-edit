@@ -30,30 +30,19 @@ export const IMAGES = {
   heelStiletto: '/images/heels/crimson-rhinestone-stilettos.webp',
   heelBlock: '/images/heels/emerald-low-block-heels.webp',
   heelKitten: '/images/heels/black-suede-kitten-heel-pumps.webp',
-  heelPlatform:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBEOMmV9k_YUwc3mDjplpF95pOW9B2NckOY7HjDiD0IK_HaPClDc5EWpxSJv-pSAosZf9eiNI4bt963ouNB5BG3eQycLqepf4z2_aYOFmh-VW-P2C4xp92AexY9cokpBPPDeZL5MtOiG7G6KI0ll4kfMrZHvtC1eyGoCzl7PssPJ5HfeahOtEu-0XJF5VNLTL0-6paS37c_I74EiFrwJdLKikaHTQmPCG1Fv3WjvlW8T9DWFAe_',
+  heelPlatform: '/images/heels/champagne-satin-platform-sandals.webp',
   heelSlingback: '/images/heels/cognac-leather-office-slingbacks.webp',
   heelConePending: '/images/heels/cognac-leather-cone-heels.webp',
-  heelMaryjaneBlack:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDT24E_eeFhzLBBW5VeUFxzwjaLZ46y28u-DrDgc8R3VRAJYMOTtF1qTztUOBBgJeqtOl_fXIa0ZJaT7UDbw55pyPJndF5qxqquJPUOmG_OEEyhvEtQCFQMXDS9E0lBTcYIeQrlDAysWXoxLi7xgCohSbgz1QfEC4U5lhphpW-JgVPcqqqXDaUroalGqW6Yd5my1mSce9bUexWVtdPkV2rdvmGJIgG5g6diDI_A4TiingOI3PGFD3-GkoY1eNA',
-  heelSculpturalGold:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC0oyQktrS8-mq6qHJh-xOKHHMyxnsOhnuUxb8_HvmEqJBfQDwAKOlWO8225Ze62nTBQ3f7zSwlgfgsvx9bilJotHZTEsrxh8Vyr9QdB3HwRvA9GKnxstB9Pzn7Ae_diy1hFUZUSj6i3oIICCXPf2SHYiRH4IDMtLeyyaPIxDYOTq5HIffw6EToOQYyTh2O8KM0jmIJmdPv2XRfpkW5bgKPvpln_vf-yW3f1xQUXi3mVrtG27Ddf-5YydpgrWhL',
-  heelMuleTerracotta:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBKGkx5r-sslJ1CWAckuSHbQ41g6-CDX6VqPbOrae_Z9GgrgLCpdrIsQCQJHsO7AbpZmnGb7_i3wfA5XkqVq15qf88M5_eIN7Dq6sFuKWRVsOVk0swQ9z0S-YgzgIC66v6nbqGttao95_crzQUGTtybxYRk_W_aMzkm0BjKMqc-1WJi5has9EOOwt_z1u8kesqXJHnOwP99FJvYBL9eFNFchd4WkKreRaCoMmZuRD61ONxDdMsHIXs8CgfLDFd6',
-  heelWedgeEspadrille:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAzd8vXOVBQRwKj9chD9o8PMY82k6Nm66JySoGmAweNw05h2TR9MRkQx2FUkePBSJg5GQe7x5PUn28wmuz4ZnwG6w7ocvv7gUHKjG2Dbvt5xf2tXwiXQLgX7bD4ElwceQLO6kJlF8b0flUW9oJ3DSKi_BhQUYja8nNRvkI61EN1WkUkXijqSX_h5YCk56zo_h8biUH_RbssM9fG8RZmxZJibxfNlyGPaEJlcfLA7SsKIsKs8UzeDF-h4v5BfsgW',
-  heelCrystalChampagne:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCAMyJrdbGYdfHVUJHhCw55gqIVsXInJLHYrwg4wrbfXh3P7tLV8IPqkUJr4OtIKluyus-bljf2M96Qz8NvCfNq705mkM2Mm2laWV0xv6VwqqlrVpBiCagUAuLwy5y9t_JtUz5ml1gB0UiBj9loikUyJnNmdgMVyOxWN6ES6evjkrGQ2nxj5-KpAFEQEjNTHuAHKD2KimJMtCLS61WruSvonIw-GedZoFwy2IUDa_NAvlxidQK6SNe87y2iZiQja5M',
-  heelStrappy:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBMDtdluqzFwiNwU8uRJuoRS0bUPJSbe4ZP8FJbwPobQKzCURfCxGReJeHX9a8xN1fb1ih-BORuKMZ-a0IZkOcMKIyFxXvONiIKfgfm4z0vGqN5-OB6lR7Xhi5ySIP7b5703awFFDWB85imwCdcpFfIRwpAhLo0rKmSSc1rtyZKWPu6ByRMinagvgOZbOCG8ElYyaneBZKZqK86_Oe_cghJdfcBn8SFCchcR3F74DVaUmJK_FD8',
-  heelMetallicSilver:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDBZJnojTFF88B7ubgByr8G7MUf6YBZ3_zEyT9Mas5KTKxTOVr-Qr4HXsO1iVhLML-_WVOoA_mOcxrdvVlXjMAtPRpyDEf-niS4a9B-fWXIW3pjNOnUxByRkpJSzJheWcBbPCiU6iir4AYodJBwrWQORsT9uDUcH4XSx6qWiI9jzsbzVJUNRuFXjwPcHKaXeh6iLtO9gST1CWfrT67ZbUn1ldzGUoB7yhbo2Is79_C7AlvdZs1SmdS-nVQ4tebe',
-  heelBow:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCTCsb96D1x3CdDtadusw2MqTd5XhPXO59-ve7X4PXK1fkn-Pozt_n_OLZuyvGezBx2FwFgencLLdv-e4xNxFIiSpkFiHtFYkIlRo0nn9NgxLGCWIQzi8eypnQQ4vWJH90aXDbfjuab8n_vx0e2WkiyC_TDu44HZ3wRixtnqX8nCVpQqJaJnZlFMjhAzZUQrO5NiGvaZAOPalibFjYfXp2ysURiPM9UiVbB7WPVtawIcWo',
-  heelPeeptoeBurgundy:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAbpWz6ryg_vqi9He7IIaG4z52hnUAp04A2R8A2s0KObos3XZcwWVYRCsk4dInEpxl9L3U7Va3y8srvInamB4_rEhgFuSsdHRGqlYDEFEXOEqjOzCpFUZkSHojQh0spWSCKNRBeu2Iwe6gNVFuc0X4vcLbbaOq-A5sc91ismv1XUg0uEUgD4nbxyGLAUeLzmGHmOzpdNp9HgfUCWUvd5tFI-pMVOwn_YKgfJotm6BW32GO87n4iDa_6rZi5YNJE',
-  heelTstrapNoir:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC6axGGZcPBCjwT4LSUmRwbRePDC9LsswBZecQJ593L-6_J5LjVWbNfly2dGiwnDEN37drjvuEHndo7zzbtwAtQr_Bp3r-mhKbSgmb_H5bV-fmJe57wrdWTk9bGMxkPSiOtCQD0Ce1b4gVMMJ5JABUi0pABEEtLlNJh2okL6gUryrwe0wKRXUaeKNcKxyravLHPaNSYIHFUvcyf_iiJX9RlVtbGxkiG85kWkqaSwwPZET8FqMAz_UKl9IU',
+  heelMaryjaneBlack: '/images/heels/noir-patent-mary-jane-heels.webp',
+  heelSculpturalGold: '/images/heels/black-brass-sculptural-heels.webp',
+  heelMuleTerracotta: '/images/heels/terracotta-suede-mule-heels.webp',
+  heelWedgeEspadrille: '/images/heels/ivory-canvas-wedge-heels.webp',
+  heelCrystalChampagne: '/images/heels/champagne-crystal-evening-heels.webp',
+  heelStrappy: '/images/heels/midnight-navy-strappy-heels.webp',
+  heelMetallicSilver: '/images/heels/mirror-silver-stiletto-heels.webp',
+  heelBow: '/images/heels/pearl-ivory-bow-heels.webp',
+  heelPeeptoeBurgundy: '/images/heels/burgundy-calfskin-peep-toe-heels.webp',
+  heelTstrapNoir: '/images/heels/noir-patent-t-strap-heels.webp',
   heelDorsayNude: '/images/heels/nude-patent-dorsay-heels.webp',
   heelTransparent:
     'https://lh3.googleusercontent.com/aida/ALJJyrA3M-Ijmcnr8BipMdZ-SjFaiHtSkyY-xeyBMP7f4r2rfxrY-JoTI_R8Ig0-L-f-IxDYrnDxX0nxrT1ia69ESWMqKuJ9tCx_xsULbxPv3wJy0dRrHa7SIlnjfALzrddUI9ksrB2Ti0n2WcoMsNkgymgGAWtFUSQFdmvBwOq_3_XXAKB-k-AbJqQaaQnAQ4iBDMqOfzt-DUNnUmc2pevSnnliZV-kEnucqIw1gmqIRhGQyfj9T2Qg0cLEqdY',
