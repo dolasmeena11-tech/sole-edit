@@ -65,36 +65,24 @@ export const IMAGES = {
   shoeFormalCognac: '/images/sneakers/eleanor-cognac-oxford.webp',
   shoeMaryjaneCrimson: '/images/sneakers/claire-crimson-mary-jane.webp',
   catBoots: '/images/boots/classic-chestnut-ankle-boots.webp',
-  bootChelseaNoir:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDMRXG9JGzQTeK-TsHjL98sBlsevfLmZfGvE0e5ydaq5OuLTum03yOItfiNonHSG6OytT6xICnds5GOysqCvjDsj0PTVwpPPRxtvJn2ucnaIjeG-Wx_v9xo1GIsKb9uoLeQ1_hyBnNyMSpQ8M3E6j5jDIil2ILklwEU3ztNHrI62Yxw90oZ9YwHBch3CRH5D1I3dhvQ2CGlbU3El9FqBPZ-5zTgBIjr7DrvdGbHSOognEci0eFGIi4HpAVq',
+  bootChelseaNoir: '/images/boots/black-polished-chelsea-boots.webp',
   bootKneehighCognac: '/images/boots/cognac-knee-high-boots.webp',
   bootOverTheKneePending: '/images/boots/espresso-over-the-knee-boots.webp',
-  bootWesternSuede:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBRQR_rq1KHbpU6PQQ1cZgrnMSHtKPW1PVH9FRolRUJ05N9Iwz0q2B9PjILqK73pLcOsjdWJXuSPrb-0PoB1MIqxtI3BN4logvQhh2XTrWTfXMIzDl6gNCbdPwhmKK4f00L6wkxDLkE5jEq96sOKCWZsAzpqDgIXi9KSU3faisB_GTkw9bOWP2KW13Qj-Jrxil2klJWez-sPB4VX2OZo8RLweNYncqqoEhFXwCSC44eRguIsvnE3xFSq4A1',
-  bootCombatOlive:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAmP6Lty_wMY3R301rLXqYIcJuEcf2fPMA6hDjJCtLv3PExI8lgSYpxHxL1tNJeo312W342GF-IzaLxQ4SGwJyLB3MPifffpkE8C1OTg9xD67u3MCCOuL_V7x-eGBwwPwRd0DpIoIwwTgeSolBPd-_CH0QdyEHMb5oiOH1ivP0_Wfca41WxA6SOZpSl9G9lgl0KMAk11NmY_4aR7DfyeyrupK1xIYOXq_Cw7ctUDKlQED3g3rpyHzB10nfg',
-  bootPlatformEspresso:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB7K2yqnH0VL8NeyPDb4JQ-VYklpz8uU8pdnV8iIoeshl3Nezo9yZh4Bne8DLfzXabIyjv2Lq3TA28UcD__N716qmGOuEb0W4Hrn5NVEqzbR5M6-0UcFLEMp8QLbxZgdG6vBtOpHXOAW6D7C5LWIidUXvUWNTqhkdhj3V3KlOEfqW0fKABKVtxjcOaV99UlFXlPQ3nuafqb3-SW3bp61wpwGQMsyJ49d9-0jlTudwO95LwSNBkKvRRv2vx4qbunUw4',
-  bootSockBurgundy:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAW--SL3hSJmdwgsRUkWWzGWjso0j_szf1gkaJLrhAsQs2Ka7SWIYDHxYytnjF_cluovcVA0dCiNB3u5eaWmjKuT6niedyG8C6Lh0QaRH5nTv-xLABe2xPesV2dfbVCnYDjFZnmSiLALEaFGQ7yojcBWW1bWcJwvjsAuJQg3HFF92bWqD16oSwmWwja_sxNyRU5fACuRGzj6shLKTPW7cjFsCBcRdg_1zXOPE73Vcoa6Kx7oXarHSmWIc_pag',
-  editorialBanner:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAEQA1ayjG2eQN7WUqX59X9mYwsSv2aqDuNp93gdoTMIKfLea654G0BQabr1E_8z_3-nF_H2EM7EuGvQxY3Bqqkm1QTPwpGptUKrGUP_PkXP8aAGYuTyUPGmK0EtUQM7g_quxP4suc0xK19wJL3Wjchcs9OAnXrjVQQoWldwB5dP-hlye_MgRqZklVivQWgPv_1N_jHFcJMeVqwSBK6sKxTZYc2EHGRbTpM77J_LbmIE8Oj2kCRKUa2-Q',
+  bootWesternSuede: '/images/boots/sand-suede-western-boots.webp',
+  bootCombatOlive: '/images/boots/olive-leather-combat-boots.webp',
+  bootPlatformEspresso: '/images/boots/espresso-leather-platform-boots.webp',
+  bootSockBurgundy: '/images/boots/burgundy-knit-sock-boots.webp',
+  editorialBanner: '/images/editorial/editorial-banner.webp',
   journal1: '/assets/aistudio/journal_stilettos_vs_block_heels_7f167c94.jpeg',
   journal2: '/assets/aistudio/journal_choosing_the_perfect_heels_9f52c9b8.jpeg',
-  journal3:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBtC8jhNjE77ExaSj8EJCQK3dm_Mj6f7zVV9pk7gztTk5LYv6DGH_oKe_BSHEize5711ul6tV8Aaee4PYUpJxWNE6xiJp7v6B1sJy_yLWiN-yoYittxJt4AmJbghYxvrrajwJtwp4IR2F1oDBp65YqnZt30YkqXdZ1NyIj_6Kykw8_Aofk0_rNbjWBhrToNpQv52pFFYQSUrI2MKoNqKZD5rOZ716k-iRwPj08Z_cRszrNi',
+  journal3: '/images/about/atelier-wooden-lasts.webp',
   blogIntroCollage: '/assets/aistudio/journal_history_of_high_heels_d9423a94.jpeg',
-  blogPersianRider:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA4qM4jkMwXTioAvtm-U-Ro1GN6qZkH6dxywjq_pBqUd-jgg8hIRn23uqfZXoJyUvG_d5SWgJm7nwZnKcbEtmD1YqJsX8BOVGrUiN8cHQ6cEwzNl5vOIeCTQMTJMDvC7Z8Q0JOtzjJ859inKvmU39B8SAAaerO2dSLL4hBu2A7LJD-c9lxkyOtJKakZxPc5V3ylOV3TVXbSgvq9kuVU7Ji31ujaHB1yW8iNZVJba-N2mwD7bXqTXgA3UfgFww',
-  blogEuropeanMen:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCzcggswEedmgGMWeSYAVZmnxbNe0DFjbFkLdBJTw69vSelhWk1G6RR0gfkOFcwoUD_U4xRdVbCRJ1EiF_rOM9R0Nrw-jFrp8RGRYEhBRDWUvUNkw_bV_poQYMbkB2nPUpBPlXgf4rD8BbAIIQ9JXbLLUXOzLcN-TS46O-W8tPkOkSIrQv4nDZVgeZvPTrT3643nSsPao13FfUTT4ISDfjmSAODIf1t4m6QayxCSACk212Uo-s7izDaiVAO',
-  blogLouisXiv:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCIXr5biDK317vyzyhVzI65afJZsGHwoYLGRfw3aAkALsTrUyLhbygVh6g-U_GnAkufHFNWDB5XrbwsqlBf3rWb5IYKUE1YnnggyOGHeUm_h4K1i7X60mvEgo74mFsakHWlEmJ2ntRq7SCRvGPc3hXqLY-FOVL2izHLukZMZISrPTbXHsTjoy5uvh3XHe9OQWgEaw1JbUBAoKbTgOx8xajKEtXzRfNDxIxwQFjYh1yzBqB6PK9E8o6Q',
-  blog18thWomens:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCw2whs4i-oYpbY2Lb_fIiJICdEWb2zdl3WlfQ0gbwmadXhkrfLCIgqI9aqWAhQE83jjXE4WrZYTTZAz9lreJ6ncHW_4kCpUccEOGw1nBkj-zdKOo2pO3zAyJWWoPqNne0K_t4rZ58ls6lpSdNv0P0KYYNPnjQ7E9jWVAi6iSHQoEi9nx1_jWhICQzFcDOC7eYO40uTeJRr15QcdHf_NfPrncc68qIWyW1j1ea9acxeClY6ZCHbIYcrGA',
+  blogPersianRider: '/assets/aistudio/journal_persian_cavalry_rider_c6ee32b1.jpeg',
+  blogEuropeanMen: '/images/editorial/blog-european-men.webp',
+  blogLouisXiv: '/images/editorial/blog-louis-xiv.webp',
+  blog18thWomens: '/images/editorial/blog-18th-womens.webp',
   blog20thCentury: '/assets/aistudio/journal_evolution_of_footwear_f78aeba2.jpeg',
-  blogModernRunway:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAP8aIOhcGy4uXTdP-KTsEPR52rCVlqYG9NvK_Ntwv1B-ZiRjZHXIQ035kIyZ9yYwQ2-f1Z8yojJIyJoRF5-tKBzhxQMJT5zLG0VzWXh2LugJR5uShuq4N_QBSpyt33raktep7PV3iCP2aHgEXwtMb9hnAy2o63qRL9ZTm5Kmz97Cr3PPOGnKiJjU4WC7iPmINoJ9aXp6y_VfhNjjKvMKFC7LjQcJLpUrbAFONfQ81TMne25_qRKxMnU2I6',
+  blogModernRunway: '/images/editorial/blog-modern-runway.webp',
 } as const;
 
 export const LOOKBOOK_ITEMS: LookbookItem[] = [

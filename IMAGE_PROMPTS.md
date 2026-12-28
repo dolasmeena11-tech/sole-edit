@@ -13,7 +13,7 @@ public/
     editorial/    # Home hero, lookbook pairs, Journal essay & About banners
 ```
 
-> **Generation Status:** Due to the platform limit of **6 generated images per request**, **50 flagship photographs** have now been generated, compressed to optimized **WebP**, and wired live into the app (**all 20/20 unique Heels collection cards**, **all 12/12 unique Flats collection cards**, **all 14/14 unique Shoes & Sneakers collection cards**, **all 16/16 Home Heel Edit cards**, **all 5/5 Home Category Showcase cards**, **all 7/7 Collections cards**, **all 8/8 Journal Heel Type cards**, and the Home hero). The remaining **5 Boots product photographs** and **editorial shots** below have individually tailored prompts ready for subsequent batches (say *"generate the next batch"*) or local upload to their exact paths.
+> **Generation Status:** **61 flagship photographs** have now been generated, compressed to optimized **WebP**, and wired live into the app (**100% of all 54/54 catalogue products**, **100% of the Homepage**, **100% of `/journal/history-of-high-heels`**, **all 7/7 Collections cards**, and the **About hero banner**). Only **1 secondary atelier image** (`journal3` on `/about`) remains on a legacy URL.
 
 ---
 
@@ -27,11 +27,17 @@ public/
 
 ---
 
-## Generated & Live Now (50 Files)
+## Generated & Live Now (61 Files)
 
 | Product / Slot | Target Path | Aspect / Size | Status |
 | --- | --- | --- | --- |
 | Home Hero Campaign | `public/images/editorial/hero-redline-lookbook.webp` | 16:9 (`1376×768`, 53 KB) | **GENERATED & LIVE** |
+| About Hero Banner | `public/images/editorial/editorial-banner.webp` | 4:3 (`1200×896`, 103 KB) | **GENERATED & LIVE** |
+| Journal 10th-Century Persia | `public/images/editorial/blog-persian-rider.webp` | 4:3 (`1200×896`, 109 KB) | **GENERATED & LIVE** |
+| Journal 17th-Century Europe | `public/images/editorial/blog-european-men.webp` | 4:3 (`1200×896`, 186 KB) | **GENERATED & LIVE** |
+| Journal King Louis XIV | `public/images/editorial/blog-louis-xiv.webp` | 3:4 (`896×1200`, 143 KB) | **GENERATED & LIVE** |
+| Journal 18th-Century Women's | `public/images/editorial/blog-18th-womens.webp` | 4:3 (`1200×896`, 87 KB) | **GENERATED & LIVE** |
+| Journal Modern Runway | `public/images/editorial/blog-modern-runway.webp` | 16:9 (`1376×768`, 88 KB) | **GENERATED & LIVE** |
 | `heel-1` Rhinestone Stilettos | `public/images/heels/crimson-rhinestone-stilettos.webp` | 3:4 (`896×1200`, 65 KB) | **GENERATED & LIVE** |
 | `heel-2` Low Block Heels | `public/images/heels/emerald-low-block-heels.webp` | 3:4 (`896×1200`, 46 KB) | **GENERATED & LIVE** |
 | `heel-3` Kitten Heel Pumps | `public/images/heels/black-suede-kitten-heel-pumps.webp` | 3:4 (`896×1200`, 41 KB) | **GENERATED & LIVE** |
@@ -78,8 +84,13 @@ public/
 | `shoe-12` Bordeaux Mule Loafer | `public/images/sneakers/bordeaux-mule-loafer.webp` | 3:4 (`896×1200`, 55 KB) | **GENERATED & LIVE** |
 | `shoe-13` Eleanor Cognac Oxford | `public/images/sneakers/eleanor-cognac-oxford.webp` | 3:4 (`896×1200`, 61 KB) | **GENERATED & LIVE** |
 | `shoe-14` Claire Crimson Mary Jane | `public/images/sneakers/claire-crimson-mary-jane.webp` | 3:4 (`896×1200`, 64 KB) | **GENERATED & LIVE** |
-| `boot-1` Classic Ankle Boots | `public/images/boots/classic-chestnut-ankle-boots.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `boot-1` Classic Ankle Boots | `public/images/boots/classic-chestnut-ankle-boots.webp` | 3:4 (`896×1200`, 56 KB) | **GENERATED & LIVE** |
+| `boot-2` Chelsea Boots | `public/images/boots/black-polished-chelsea-boots.webp` | 3:4 (`896×1200`, 41 KB) | **GENERATED & LIVE** |
 | `boot-3` Knee-High Boots | `public/images/boots/cognac-knee-high-boots.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
+| `boot-4` Western Cowboy Boots | `public/images/boots/sand-suede-western-boots.webp` | 3:4 (`896×1200`, 102 KB) | **GENERATED & LIVE** |
+| `boot-5` Combat Boots | `public/images/boots/olive-leather-combat-boots.webp` | 3:4 (`896×1200`, 63 KB) | **GENERATED & LIVE** |
+| `boot-6` Platform Boots | `public/images/boots/espresso-leather-platform-boots.webp` | 3:4 (`896×1200`, 30 KB) | **GENERATED & LIVE** |
+| `boot-7` Heeled Sock Boots | `public/images/boots/burgundy-knit-sock-boots.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
 | `boot-8` Over-the-Knee Boots | `public/images/boots/espresso-over-the-knee-boots.webp` | 3:4 (`896×1200`, 51 KB) | **GENERATED & LIVE** |
 
 ---
