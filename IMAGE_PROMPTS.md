@@ -13,7 +13,7 @@ public/
     editorial/    # Home hero, lookbook pairs, Journal essay & About banners
 ```
 
-> **Generation Status:** Due to the platform limit of **6 generated images per request**, **24 flagship photographs** have now been generated, compressed to optimized **WebP**, and wired live into the app (**all 16/16 Home Heel Edit cards**, **all 7/7 Collections cards**, **all 8/8 Journal Heel Type cards**, and the Home hero). The remaining **31 unique product photographs** and **editorial shots** below have individually tailored prompts ready for subsequent batches (say *"generate the next batch"*) or local upload to their exact paths.
+> **Generation Status:** Due to the platform limit of **6 generated images per request**, **30 flagship photographs** have now been generated, compressed to optimized **WebP**, and wired live into the app (**all 20/20 Heels collection cards**, **all 16/16 Home Heel Edit cards**, **all 5/5 Home Category Showcase cards**, **all 7/7 Collections cards**, **all 8/8 Journal Heel Type cards**, and the Home hero). The remaining **25 unique product photographs** and **editorial shots** below have individually tailored prompts ready for subsequent batches (say *"generate the next batch"*) or local upload to their exact paths.
 
 ---
 
@@ -27,7 +27,7 @@ public/
 
 ---
 
-## Generated & Live Now (24 Files)
+## Generated & Live Now (30 Files)
 
 | Product / Slot | Target Path | Aspect / Size | Status |
 | --- | --- | --- | --- |
@@ -36,23 +36,29 @@ public/
 | `heel-2` Low Block Heels | `public/images/heels/emerald-low-block-heels.webp` | 3:4 (`896×1200`, 46 KB) | **GENERATED & LIVE** |
 | `heel-3` Kitten Heel Pumps | `public/images/heels/black-suede-kitten-heel-pumps.webp` | 3:4 (`896×1200`, 41 KB) | **GENERATED & LIVE** |
 | `heel-4` Platform Sandal Heels | `public/images/heels/champagne-satin-platform-sandals.webp` | 3:4 (`896×1200`, 41 KB) | **GENERATED & LIVE** |
-| `heel-5` Wedge Heels *(also `heel-20` until decoupled)* | `public/images/heels/ivory-canvas-wedge-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-5` Wedge Heels *(also `heel-20` until decoupled)* | `public/images/heels/ivory-canvas-wedge-heels.webp` | 3:4 (`896×1200`, 77 KB) | **GENERATED & LIVE** |
 | `heel-6` Mule Heels | `public/images/heels/terracotta-suede-mule-heels.webp` | 3:4 (`896×1200`, 62 KB) | **GENERATED & LIVE** |
 | `heel-7` Office Slingbacks | `public/images/heels/cognac-leather-office-slingbacks.webp` | 3:4 (`896×1200`, 51 KB) | **GENERATED & LIVE** |
-| `heel-8` Mary Jane Heels | `public/images/heels/noir-patent-mary-jane-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-8` Mary Jane Heels | `public/images/heels/noir-patent-mary-jane-heels.webp` | 3:4 (`896×1200`, 46 KB) | **GENERATED & LIVE** |
 | `heel-9` Sculptural Heels | `public/images/heels/black-brass-sculptural-heels.webp` | 3:4 (`896×1200`, 48 KB) | **GENERATED & LIVE** |
-| `heel-10` Golden Strappy Heels | `public/images/heels/midnight-navy-strappy-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
-| `heel-11` T-Strap Heels | `public/images/heels/noir-patent-t-strap-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-10` Golden Strappy Heels | `public/images/heels/midnight-navy-strappy-heels.webp` | 3:4 (`896×1200`, 66 KB) | **GENERATED & LIVE** |
+| `heel-11` T-Strap Heels | `public/images/heels/noir-patent-t-strap-heels.webp` | 3:4 (`896×1200`, 48 KB) | **GENERATED & LIVE** |
 | `heel-12` Cone Heels | `public/images/heels/cognac-leather-cone-heels.webp` | 3:4 (`896×1200`, 49 KB) | **GENERATED & LIVE** |
-| `heel-14` Peep-Toe Heels | `public/images/heels/burgundy-calfskin-peep-toe-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-13` Flared Heels | `public/images/heels/clear-silver-flared-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-14` Peep-Toe Heels | `public/images/heels/burgundy-calfskin-peep-toe-heels.webp` | 3:4 (`896×1200`, 59 KB) | **GENERATED & LIVE** |
 | `heel-15` D'Orsay Heels | `public/images/heels/nude-patent-dorsay-heels.webp` | 3:4 (`896×1200`, 49 KB) | **GENERATED & LIVE** |
 | `heel-16` Crystal Embellished Heels | `public/images/heels/champagne-crystal-evening-heels.webp` | 3:4 (`896×1200`, 55 KB) | **GENERATED & LIVE** |
-| `heel-17` Bow Accent Heels | `public/images/heels/pearl-ivory-bow-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `heel-17` Bow Accent Heels | `public/images/heels/pearl-ivory-bow-heels.webp` | 3:4 (`896×1200`, 42 KB) | **GENERATED & LIVE** |
 | `heel-18` Metallic Silver Heels | `public/images/heels/mirror-silver-stiletto-heels.webp` | 3:4 (`896×1200`, 57 KB) | **GENERATED & LIVE** |
+| `heel-19` Feather Detail Heels | `public/images/heels/dusty-blush-feather-heels.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
 | `flat-1` Céleste Blush Ballet Flat | `public/images/flats/celeste-blush-ballet-flat.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
+| `flat-6` Meera Pearl Embellished Flat | `public/images/flats/meera-pearl-embellished-flat.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `flat-9` Clara Olive T-Strap Flat | `public/images/flats/clara-olive-t-strap-flat.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
 | `flat-12` Rose Satin Ribbon Ballet | `public/images/flats/rose-satin-ribbon-ballet.webp` | 3:4 (`896×1200`, 65 KB) | **GENERATED & LIVE** |
 | `shoe-1` Louisa Crisp Court Sneaker | `public/images/sneakers/louisa-crisp-court-sneaker.webp` | 3:4 (`896×1200`, 59 KB) | **GENERATED & LIVE** |
 | `shoe-4` Elevated Cream Platform Sneaker | `public/images/sneakers/elevated-cream-platform-sneaker.webp` | 3:4 (`896×1200`, 82 KB) | **GENERATED & LIVE** |
+| `shoe-8` Beatrice Bordeaux Penny Loafer *(also `shoe-12` until decoupled)* | `public/images/sneakers/beatrice-bordeaux-penny-loafer.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
+| `boot-1` Classic Ankle Boots | `public/images/boots/classic-chestnut-ankle-boots.webp` | 3:4 (`896×1200`) | **GENERATED & LIVE** |
 | `boot-3` Knee-High Boots | `public/images/boots/cognac-knee-high-boots.webp` | 3:4 (`896×1200`, 52 KB) | **GENERATED & LIVE** |
 | `boot-8` Over-the-Knee Boots | `public/images/boots/espresso-over-the-knee-boots.webp` | 3:4 (`896×1200`, 51 KB) | **GENERATED & LIVE** |
 

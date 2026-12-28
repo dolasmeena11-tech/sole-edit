@@ -9,24 +9,15 @@ import type {
 
 export const IMAGES = {
   heroRedline: '/images/editorial/hero-redline-lookbook.webp',
-  look01Main:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDKM_-XAru9eqpFEUlPB19Ca6sFJiVWVHADSR5OVSGRmDIgeDSlgaktsp__zWkUHjQ6c6dqHBpEk1ksl6utjDgbHQUIJoXdONGT-4bL5h7jJYp6UgT2mEmk8AEPNQ6UdQht9U026rdPSJZ0g-3eys7VuoQrP9A0z6zssHuZAeYi3S_jTSCaTx0ivnrh8pfiv59GwAj6UJOpmgm5cm44FHdrbD7ATIphy6FX-H0POBmJQX7HCiGo2yyT8qmTenfrPZw',
-  look01Closeup:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBWZe0Ow9md8edKTIPNB7utye9hSl1itr4L2D-zBtwRo8Vaadu6AIXydplTCgnkLZ_mCcuiF0R8qg8tfIqC_xeN9dog-dHEndj_yyyz4yGdmHiYCq7eVyQPX4hFe3J-wm-WLAhQfKu12lTGsmxkWpx4tril9Sn9AwlVAQNkcNwOpbXO2IZjfeZTN_GYaQ644MhQIZspH-6y92q_8C-iIWf1HehaHQllG5O8RxBYbw7ww_RyjB_6tBJfYqCuD30',
-  look02Main:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA2IxgLYJ9ad_fJPcpBxyM17hd_n5ObcVqquCmZXe53m0hcHx0gHCvMXhifAxLi_4jye85Wj8UCwny-AOo4k9eq8Uipu0Un0nYT9pSu1_pAWyQqP16kN7fSlZjiEgvQapFPMe3MegXw-mHrpQ4g_oCwUcoYXKhWtpHSbhKsqZOZHXqJ_nh8E27kAJ2DmKFUEW3hq0psm7OGB9E2DNdDnAyFmuMidkZhvrpfsN2Wgj7_TvoccrpepFDjlT2jcYNj2wyM',
-  look02Closeup:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDnmeq7PtGdpzvKPtOgH2zvkyWV3kjSH-L884z4fdsSd38PGulglrNFu551VqvtwN5xnujBxGnQ3-fohHkjXzrh_49K-3-F3C754u7SzhWoAufFM96WiQlm_rDwManfcUTciRJQNs1so7omST3J3b7nnESvCuh5pPNYWMUDlYB7EpGmRH53fPvg23jM1kY-P1r9J3SG_8tqt3JR4YW2CqW88sJZH6yEXXffXTFqBIGrRdkTCyEPC-3WMLi3HMY',
-  look03Main:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCQLxKtRVLHhAxl9aEYt5QzfTsyr4o0RIUtRVZPF2d7oOyRWP7PdKSxUpyNCDqMb1g_HT29hEAaFyFHpbfDl-MG98L1p2M7CqS2UMuLlM4eakk9ROIPkXti6g3ePD1VjlncUM8i1xk131cVCWJK09LpTPrC0pSrlPo1oN66UBtkAvc0bQHQUEfIkLv8s6eD5j73YdHzvsXTo_jh0jkM7uB6oGxJs4n8w_HdMnRCTvhCGNhjF3OAIQUDwclr3hZy',
-  look03Closeup:
-    'https://lh3.googleusercontent.com/aida/ALJJyrATYVgpsTw2qk0gL2I_SpuE_D_0hQGaTkGSDE-RBWCUCReS6fW4YET2B3VccswRn0eDIcdqPJzKn4_b3ETVAzqdosStdGsc9kkj3xYhPf5Fhwlwz6myNgMkLQJOpn8oyGKGzzxWHXO4bSLLm3QEiq4KsUNDMhsnpYqVQfctmHli30_MAp7oWJrgrycEF38h7Ehl2z9-60mFv9ieNwt4EgCWsQfrxzbp1b0UbpLW-1w_E-TVQUyX5zInlltEH1Q',
-  look04Main:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD3svXHX97-qk_Uunuz6KIJG23OJ0nci-mbxQQF-P5hbZtQTjTVXh_6fTEwq1fe79rDcwQYQxgl8K7lrRHtbYuQA1ak7qtFCFfNGqNXFsO-02YfvDQhOXCrRMZwPtJ7Vtuxa1mawIbR_SPjcnUFguLNkj-axLUxF-haS2chI-7vWx7dKnQ_pjah6wcVWlL6BqvAYaumYuGphcWA51BFDlRWrELccwoU1jsKdIVGgrKy16F4MIKFOjERgeq72tva',
-  look04Closeup:
-    'https://lh3.googleusercontent.com/aida/ALJJyrBdgSK_fib3t2Jr0VF7dsPMMUozlupCgqgaqJLgeG0zNxhAbztmLfVAu8-AbdOE_ZTc-e4PXwnYT0nc72bCDDgQ3j8sz0rSKnQOKwz8nxrVyOYe4FbCfZxaxl-eEf3IrTt1yxel4LR7-b9bY55qD4zzPa_Bek1iYbuGu_d3AOz6LsY58CrOaDtjhOzztT1LF9EJHINoO29Wzjgz7_p6HPpSFd0jLo-5BUymV0HHrO1qUagjmwmP2mbC6Clyofw',
-  detailRedSole:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCXldJ6h0MeeZMoS5yWwptDgyKjqFVF8z_SA4WTpQY985KD-j06xPQ0a-lenfHnFRA2O14pwYTlATFkU4ivEUdc10tgvGUvGuWV0dcYvOkG42RCSPntGNSzSML2wZ-Jw-josc3t8gaOZe5bZvv6k5HAM_UWu2Ej_2_a87DG6w3RnR2hNYPkM2qSRyCRuIibIdPsSgmN_fJCzkg1ilGODSk0BHYCT-yJ3WSeIJPtzPJEU0OHXAUExHp1Xw',
+  look01Main: '/assets/aistudio/look_01_the_power_pump_ffc90b4c.jpeg',
+  look01Closeup: '/assets/aistudio/look_01_close_up_6ae562d3.jpeg',
+  look02Main: '/assets/aistudio/look_02_after_hours_7872c44e.jpeg',
+  look02Closeup: '/assets/aistudio/look_02_close_up_1b6a4534.jpeg',
+  look03Main: '/assets/aistudio/look_03_everyday_elegance_8216f88e.jpeg',
+  look03Closeup: '/assets/aistudio/look_03_close_up_cdea7084.jpeg',
+  look04Main: '/assets/aistudio/look_04_the_statement_heel_c1d1b704.jpeg',
+  look04Closeup: '/assets/aistudio/look_04_close_up_4caf3ff5.jpeg',
+  detailRedSole: '/assets/aistudio/detail_red_sole_3e5b9a00.jpeg',
   heelStiletto: '/images/heels/crimson-rhinestone-stilettos.webp',
   heelBlock: '/images/heels/emerald-low-block-heels.webp',
   heelKitten: '/images/heels/black-suede-kitten-heel-pumps.webp',
@@ -44,10 +35,8 @@ export const IMAGES = {
   heelPeeptoeBurgundy: '/images/heels/burgundy-calfskin-peep-toe-heels.webp',
   heelTstrapNoir: '/images/heels/noir-patent-t-strap-heels.webp',
   heelDorsayNude: '/images/heels/nude-patent-dorsay-heels.webp',
-  heelTransparent:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA3M-Ijmcnr8BipMdZ-SjFaiHtSkyY-xeyBMP7f4r2rfxrY-JoTI_R8Ig0-L-f-IxDYrnDxX0nxrT1ia69ESWMqKuJ9tCx_xsULbxPv3wJy0dRrHa7SIlnjfALzrddUI9ksrB2Ti0n2WcoMsNkgymgGAWtFUSQFdmvBwOq_3_XXAKB-k-AbJqQaaQnAQ4iBDMqOfzt-DUNnUmc2pevSnnliZV-kEnucqIw1gmqIRhGQyfj9T2Qg0cLEqdY',
-  heelFeatherBlush:
-    'https://lh3.googleusercontent.com/aida/ALJJyrASyTEY9Bdy3MNQFVlckRUaCavlKda4yQqMYwYAcSWcWqVxkF0K1D3fEFI83aFhBbPjANV2efttVWywfc9Iay3efDZxl9g9csiKLNEyfH1m5kpv3S3ixXDXHHXEXgrAhzHSOilFlX6Xkm78OGyAbccpznHQ6VTfE76hOiKmECrmhoC6TwyW7nTgPfdxZZ7Yb7rI6ZxvYs76djL7hMy4-dxVkXZFSd6CqY9T09FKoSLuBAKCqGAWzvZHgnunsw',
+  heelTransparent: '/images/heels/clear-silver-flared-heels.webp',
+  heelFeatherBlush: '/images/heels/dusty-blush-feather-heels.webp',
   flatBalletRose: '/images/flats/celeste-blush-ballet-flat.webp',
   flatRoseSatinPending: '/images/flats/rose-satin-ribbon-ballet.webp',
   flatBalletNoir:
@@ -58,14 +47,12 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrB6NQzC2KTOs-JzEeSe6dKGkaFgD4a1g7ALqHeK4QZ1M9BdwR_Yt9KLqm9GuJDOkRVXXL6P7eNBTEuxTFtImhIs2eEUkzaCCSCbHbYxnwQencLSfFjFY-Q7_dMEINgmuXNjjQoIxjKTird2pzxMwBCusD7qsLgYyTS6bDj6gGxdBmJdHX41ZMyErVRlaHhdT7Yvb3hZHJPiuGUnjDmPbfX41zgLrO-SXRxJ4TZGc8BSsSexy6FHKXfm7c_I48SVVg',
   flatEmbellishedPearl:
     'https://lh3.googleusercontent.com/aida/ALJJyrDYcN4voyBF2TAtUyCnItkmDOUeFM0ohA_SPhITVcDmGOgqmlsx7izwRqXSw508KilAnEz2Dpj4ymSq_KNsUutBbZn9dYmukiPE1ogFsXUa_558KV1s8rCyRFhfx-lAajqzG1W5-_hQ2Q2bNEXjfm9PqIUt2DCgPoVGZxlh2PNgx3YojEmVYvzLp3_gKeuZGKVQAhOpjhB4Y5KQ4JqffOYiSuMWyvZMf9XqjhzoSS5QlwzY8vklFQ0XR8jyLp4zJ-4',
-  catFlats:
-    'https://lh3.googleusercontent.com/aida/ALJJyrD9I9UCUDalITZWW9h-_iBM_CTOCkMDmdr3iTbfHyRuWxyL29Oo8iyt2yceYhNQ8w66A22q9D2Ufde5CCquR92SGivo4dsvqNOjU9cZ0hj2-Vw2EkLUVfTQO01whm-PoZeTys-f0HGCGsHKXB7dkDyzcIJ3faPUHg3BPJpzdtbRAsI00P9mNo0ShE8-7IKp_9dfo5An5zL6Tt3xDTG5M_Rku3WuA13nQbTyYenrwPoeEXaj',
+  catFlats: '/images/flats/meera-pearl-embellished-flat.webp',
   flatSlidesEmerald:
     'https://lh3.googleusercontent.com/aida/ALJJyrDN6r6DhabTvou8-3GnhRa-PwREdOSkilim96jBK990yq2b2vhrhmv_M8UGRe22lpItrN1KDphRMgpDfqmEYHzoUgzvN2Cq0JLVvVg8RVUa92eS3N-B45rrGYm804KbIohz4SLeUBP5Lo8sH6hTjx_EoaeaW4lbv_p4uS82WV3pul5RaUCY_6HoMEYBaMovjqgwlazouNn9INNrqPmlFfR9f-yu6-G20IWofSsEVTcDatwoggz3AefVUK_CH3E',
   flatSlidesCognac:
     'https://lh3.googleusercontent.com/aida/ALJJyrDGVNXTAbsf9Rkug6EYNXg4M49klMLZZbqs8lY9U-bkrQi3oS69EJ8sihCcE_bdOh60PmOfmgNKjl-HIQi_mdr3px3OaP1ES1r6Nee3K469TWBkvZsZararZUPqNSkUSKr732G25_rQ9FD61UcR04_SMN8L1SZjCRNPVwlN2f6mardW8VcYp1Fo5XsDmLPYwUymNyggRoR6ovQxjUDmQ2aIxT3VQoItm1fCnd1g0yYmipHpxWnmqpwtuqEsRA',
-  flatSandalOlive:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCm1NPbOaBNI0kWYnW3lQ5an98-OHzmXwOyAYRXBmGe2GAg1sJ2mO9k9yvMqwieFVw2qh3qy1vMOfP-R1IHibZIthAjuoGmPpObvbL282SB2_3vMma74zTwCXbth3mjs1XhnJvCjWmZsfKINu0DMifhO1G1YvFDSiq5wl2hxnZ1nBfEnco3_c3vLwHUOG0-L_3qjYAVasH4y80Y1fIvPwrUd7VdJmu_zMU2SaxQ7aqCuwuNCEYUmud0845C',
+  flatSandalOlive: '/images/flats/clara-olive-t-strap-flat.webp',
   flatKolhapuriRust:
     'https://lh3.googleusercontent.com/aida/ALJJyrB6DdraIsJeQRQ5APGLBkWQYHK2fr4-vXLOLAwtf8HDxtXjzuS7yNLnGzxTiaS82KRz3EddCOvAGBem8ymhoLXvE5zsAIHPPJijKDT3WsQpZpiCj2WudEdUsV49pblc-M_Z6yC5B8RerUT-L752AihnONRAjhDg7UODU3xF6k_SssAEMYeV_LYLEj-js59X0OPXyBhpYfH4p8OzemjsU31_cceqm_ZbDy26AYOHjxyXginVo5Swiiyse4j7Nis',
   shoeSneakerWhite: '/images/sneakers/louisa-crisp-court-sneaker.webp',
@@ -76,8 +63,7 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrD8qlFL_zJdfDghGOWXWOPdHkdOJO5NNDF3d4ALzlxOp3VIWhN8MldgVVNusgpisCqI3XVfnWUfIEcfbyg4l29HBxtR6jGfM73Ji8iSkqnlG8TiV9XyyE1lv5wPE_WrEA9OsBhDpi9zStqzwAeSTKUpiP3hqXXuKR1Tn3Y5girQXElt1LFBdAqaY4FsEnG-uakn3VS5hruMrmKCGoDbettEf-F9fIADexfo5PKYQqQXBfVx64rJsP_YON4',
   shoeSneakerHightop:
     'https://lh3.googleusercontent.com/aida/ALJJyrD4zofxsaOQNs3Xby6QgixquRBkH5wytdYrZpt2-kMKrpphfDQzUqLnW8vtPjxsBoQ4l4NU4pViBHlAAzUlT-qzWsSU7JVM7l4LCBefTap1E-uQ4Wi_bKQqUrCSSkMloVv7CVVODzAn_23DLcxpfS2Lylobm7LsLZy-aemxQ9U1xKcCtV-AiMShZLir97n3IdRk_Cd-noCTmDY87lpcYEXlUQhkyUdotX0pHsxTFyRBpfT09zP4Qr19GF1JF30',
-  shoeLoaferBurgundy:
-    'https://lh3.googleusercontent.com/aida/ALJJyrDV26HMqjKlUC-YSVRdhe9-JJ5IrayxfcyREGv7WEy0VNH5qXDp8YhfM7iRyur4uyyB6yy_Q4ARzQhF2T24TEmG-HclTSVGvoGxDocyahlAETpGWFuf0Gtk51UtZo4V0bWaTsC-ap6gKw8Apx1SKSYIBBOgBbGcKcD8JhHEbKD13p1iwYyMkRdFZKt39yB6mZhQ32v02Of8e7RfDGRBjuotgQ6cOdAKLIbDramfE_A02hoXXj9rq_3kZrh02Xzy',
+  shoeLoaferBurgundy: '/images/sneakers/beatrice-bordeaux-penny-loafer.webp',
   shoeLoaferEspresso:
     'https://lh3.googleusercontent.com/aida/ALJJyrDWpWPMNr3_aiTjrjBHFdY6_SK3Lu7i2CCfnbSh-Dl7DRk8ZbkkmA7Jd9OUk-bxn_GdutAFLadWO20UjWHrEM-TZp-sf3DJwu7x-WBbiJRQ3LY1Wtu9RjGcynuIgWhH9Hekir-NMO5SUlZYPKrLLbUDtG49BKuGs0C1zRHAzpTAxlCkk9wunv2JY6d0zjworeJE599F2hdQmG78TnbGPdWjAnl3e4PUf2agAXAH-R8uJhFmxL7hfNaYfhXIo5eY',
   catShoes:
@@ -88,8 +74,7 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrB-Ao5Cxhlpy_-YgxkDWRwijYEMkE8tS8ncpFi8DGpwnI0oRIfcmXuW7imYP5DJ35JuXrwDn0adupHB6YszSlnHE3wQptF1a7r4bcznUvhUzcnl8h7RbOeFEcKLobsnFeVy2M9BmfvMHkQr4dwjj8FbOWqjt4yRbbaTKF3b6ERX5yRTCdkkKz9E6dFxHPBMk9jAlGNxSpgpo9rGqiyUkWISpNZt4mPL1aiqtecAHOixJezFtB59p3nrPIcWbg',
   shoeMaryjaneCrimson:
     'https://lh3.googleusercontent.com/aida/ALJJyrCSfsPnMKF_bJ0mCQmKFtP8Pe5laiARwR8beBuXUzh1sVU2aGunBCg6XBAiSjLNH0igrQCFBzP6KuOKHw_L3sQOrzCocHIWe4Y3xoerrr3nsWzII-6fuaXpFd_fai16qgCPQRdGGPcjx8-p4ZXXSdoXP9WrUvyNBdk-hnJJcyySo60zY6SrvunOQQ_xvEyYoP1DoOspKjhGO-bHkLu1aaObzWAg_0ONxeamjBcESqrgiC1t2AWmeK-dgDHmQ-Twag',
-  catBoots:
-    'https://lh3.googleusercontent.com/aida/ALJJyrByHx9OguCW98QIeCMObNTAje7t-lapS3RZRo5uWf2_DVUNv-KzGmBFiErFElmDaEVPGj31azkZp8zj4Qs6iiQuKvj5gbIDv7S-QVY7NFXLu_RzllMgQTTK9NzM1MgB-NuKKGqeJV7p2Fzk38f2Gmr-YyfBY3p_ucrG68yrYgoDF72Pjo-cZBfj-ce8QKpZBLw472dAFWIWKzYYwH565wCc7e7YjE8scA5uJ3jw-CXSlSRl',
+  catBoots: '/images/boots/classic-chestnut-ankle-boots.webp',
   bootChelseaNoir:
     'https://lh3.googleusercontent.com/aida/ALJJyrDMRXG9JGzQTeK-TsHjL98sBlsevfLmZfGvE0e5ydaq5OuLTum03yOItfiNonHSG6OytT6xICnds5GOysqCvjDsj0PTVwpPPRxtvJn2ucnaIjeG-Wx_v9xo1GIsKb9uoLeQ1_hyBnNyMSpQ8M3E6j5jDIil2ILklwEU3ztNHrI62Yxw90oZ9YwHBch3CRH5D1I3dhvQ2CGlbU3El9FqBPZ-5zTgBIjr7DrvdGbHSOognEci0eFGIi4HpAVq',
   bootKneehighCognac: '/images/boots/cognac-knee-high-boots.webp',
@@ -104,14 +89,11 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrAW--SL3hSJmdwgsRUkWWzGWjso0j_szf1gkaJLrhAsQs2Ka7SWIYDHxYytnjF_cluovcVA0dCiNB3u5eaWmjKuT6niedyG8C6Lh0QaRH5nTv-xLABe2xPesV2dfbVCnYDjFZnmSiLALEaFGQ7yojcBWW1bWcJwvjsAuJQg3HFF92bWqD16oSwmWwja_sxNyRU5fACuRGzj6shLKTPW7cjFsCBcRdg_1zXOPE73Vcoa6Kx7oXarHSmWIc_pag',
   editorialBanner:
     'https://lh3.googleusercontent.com/aida/ALJJyrAEQA1ayjG2eQN7WUqX59X9mYwsSv2aqDuNp93gdoTMIKfLea654G0BQabr1E_8z_3-nF_H2EM7EuGvQxY3Bqqkm1QTPwpGptUKrGUP_PkXP8aAGYuTyUPGmK0EtUQM7g_quxP4suc0xK19wJL3Wjchcs9OAnXrjVQQoWldwB5dP-hlye_MgRqZklVivQWgPv_1N_jHFcJMeVqwSBK6sKxTZYc2EHGRbTpM77J_LbmIE8Oj2kCRKUa2-Q',
-  journal1:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCfTP9REW4I9eZBxjzqsW9PL3Zl87Lau86cprH_1C6gv82vGqTn2IysiEGHRrCSkTPODWMg7H4-Y6SLAZnNwZGadWT7xg5jiTKFXDhrCEgzoXBTZ8-PR319r73o-7nH_jUV1Gtt7J3uyYx9MJoJ5xhLbZGdAob48rT6beLnaIfNmX8pSpnJ9VKp0ooaWV6ChHZakiRWPHwJYcprJnpRG9BlOHWHL7EklEI1EatTHmZwvUPE',
-  journal2:
-    'https://lh3.googleusercontent.com/aida/ALJJyrC31IOKssWeC72CFaz7B5oIbPT2w-3JERsxMO5WjsHtjW6gbfh2gpqexwfmoQeSRuWn-625suLAnsuSQTvC0Sm_PLi1yV5LApwKrL4F8E8VKS4Rcs7iV6PEM1a2WsbIHtMJ5UZa9Yiw9KG1MfVZEJeYEKhqVdemnVp3xicbMAntaOUh_5Oe5WxiPDPxXhrqvX8kA_EV-KGShOYEw1ABxg9fxu2TqIZt9xKAhL_GpFwHS34',
+  journal1: '/assets/aistudio/journal_stilettos_vs_block_heels_7f167c94.jpeg',
+  journal2: '/assets/aistudio/journal_choosing_the_perfect_heels_9f52c9b8.jpeg',
   journal3:
     'https://lh3.googleusercontent.com/aida/ALJJyrBtC8jhNjE77ExaSj8EJCQK3dm_Mj6f7zVV9pk7gztTk5LYv6DGH_oKe_BSHEize5711ul6tV8Aaee4PYUpJxWNE6xiJp7v6B1sJy_yLWiN-yoYittxJt4AmJbghYxvrrajwJtwp4IR2F1oDBp65YqnZt30YkqXdZ1NyIj_6Kykw8_Aofk0_rNbjWBhrToNpQv52pFFYQSUrI2MKoNqKZD5rOZ716k-iRwPj08Z_cRszrNi',
-  blogIntroCollage:
-    'https://lh3.googleusercontent.com/aida/ALJJyrCItcC92RgABg-ZWDStoz865Ql84WUlffXqTcInhZ6BBP9GOgAy3mRN83YjgIg7OWFNr_mROZSirFek6FrGgnTQqCWEphIqsnrYdZWt2jopGw5RXGbWQTwDyZdQXafLuOJroxEXcIBgC71FbGwSA4MDHsltsk3DeJJFZZ8X3znjm1SWW7uGKDbOpxRN-opYbWCrbpCR2ofWicw-gU176rDF_3m7CT8rZ-emtjwEsPXylx_WOQa3hMvnr2e9Zg',
+  blogIntroCollage: '/assets/aistudio/journal_history_of_high_heels_d9423a94.jpeg',
   blogPersianRider:
     'https://lh3.googleusercontent.com/aida/ALJJyrA4qM4jkMwXTioAvtm-U-Ro1GN6qZkH6dxywjq_pBqUd-jgg8hIRn23uqfZXoJyUvG_d5SWgJm7nwZnKcbEtmD1YqJsX8BOVGrUiN8cHQ6cEwzNl5vOIeCTQMTJMDvC7Z8Q0JOtzjJ859inKvmU39B8SAAaerO2dSLL4hBu2A7LJD-c9lxkyOtJKakZxPc5V3ylOV3TVXbSgvq9kuVU7Ji31ujaHB1yW8iNZVJba-N2mwD7bXqTXgA3UfgFww',
   blogEuropeanMen:
@@ -120,8 +102,7 @@ export const IMAGES = {
     'https://lh3.googleusercontent.com/aida/ALJJyrCIXr5biDK317vyzyhVzI65afJZsGHwoYLGRfw3aAkALsTrUyLhbygVh6g-U_GnAkufHFNWDB5XrbwsqlBf3rWb5IYKUE1YnnggyOGHeUm_h4K1i7X60mvEgo74mFsakHWlEmJ2ntRq7SCRvGPc3hXqLY-FOVL2izHLukZMZISrPTbXHsTjoy5uvh3XHe9OQWgEaw1JbUBAoKbTgOx8xajKEtXzRfNDxIxwQFjYh1yzBqB6PK9E8o6Q',
   blog18thWomens:
     'https://lh3.googleusercontent.com/aida/ALJJyrCw2whs4i-oYpbY2Lb_fIiJICdEWb2zdl3WlfQ0gbwmadXhkrfLCIgqI9aqWAhQE83jjXE4WrZYTTZAz9lreJ6ncHW_4kCpUccEOGw1nBkj-zdKOo2pO3zAyJWWoPqNne0K_t4rZ58ls6lpSdNv0P0KYYNPnjQ7E9jWVAi6iSHQoEi9nx1_jWhICQzFcDOC7eYO40uTeJRr15QcdHf_NfPrncc68qIWyW1j1ea9acxeClY6ZCHbIYcrGA',
-  blog20thCentury:
-    'https://lh3.googleusercontent.com/aida/ALJJyrA_MbW2-Rwa7oZ8h6_au3azssjSjwVLFfFerUb-XCTsiGYsVQ3DZr-CHZK-MZuK0Iy9ISn0fmhhy3d08Q2f9a14LaWkyY51uMNQyib1g-LzlIV9O1Cp3Wo3V-by98M2QK7fgFJCp4q5l29DM4ZvnwFIVcdDRCGRNYUdv2BqhgaG9FG3lvv8o6a0FKwJFlv0p86rZxAT9a4UUATmtUAEAeVMIKd-vaLhCStWHTGU6apAvWhwSgzHdCRybYVY',
+  blog20thCentury: '/assets/aistudio/journal_evolution_of_footwear_f78aeba2.jpeg',
   blogModernRunway:
     'https://lh3.googleusercontent.com/aida/ALJJyrAP8aIOhcGy4uXTdP-KTsEPR52rCVlqYG9NvK_Ntwv1B-ZiRjZHXIQ035kIyZ9yYwQ2-f1Z8yojJIyJoRF5-tKBzhxQMJT5zLG0VzWXh2LugJR5uShuq4N_QBSpyt33raktep7PV3iCP2aHgEXwtMb9hnAy2o63qRL9ZTm5Kmz97Cr3PPOGnKiJjU4WC7iPmINoJ9aXp6y_VfhNjjKvMKFC7LjQcJLpUrbAFONfQ81TMne25_qRKxMnU2I6',
 } as const;
