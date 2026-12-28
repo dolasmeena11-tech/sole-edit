@@ -3,7 +3,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://sole-edit.vercel.app/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,7 +11,7 @@
   <!-- Collections Hub -->
   <url>
     <loc>https://sole-edit.vercel.app/collections</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -19,25 +19,25 @@
   <!-- Footwear Collection Catalogues -->
   <url>
     <loc>https://sole-edit.vercel.app/collections/heels</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sole-edit.vercel.app/collections/flats</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sole-edit.vercel.app/collections/shoes</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://sole-edit.vercel.app/collections/boots</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -45,7 +45,7 @@
   <!-- Fashion Journal Articles (add new articles below) -->
   <url>
     <loc>https://sole-edit.vercel.app/journal/history-of-high-heels</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -53,7 +53,7 @@
   <!-- About, Philosophy & Size Guide -->
   <url>
     <loc>https://sole-edit.vercel.app/about</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

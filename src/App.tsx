@@ -17,7 +17,6 @@ import {
   SHOES_CATEGORIES,
   SHOES_PRODUCTS,
 } from './data/catalogue';
-import { PAGE_SEO } from './data/seo';
 import type { CataloguePageId, ProductItem, RouteState } from './data/types';
 import { AboutPage } from './pages/AboutPage';
 import { CataloguePage } from './pages/CataloguePage';
@@ -25,6 +24,7 @@ import { CollectionsPage } from './pages/CollectionsPage';
 import { HomePage } from './pages/HomePage';
 import { JournalPage } from './pages/JournalPage';
 import { buildPath, parseLocation } from './utils/routes';
+import { applyDocumentSeo } from './utils/seo';
 
 const CATALOGUE_CONFIG: Record<
   CataloguePageId,
@@ -126,115 +126,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const seo = PAGE_SEO[route.page];
-    document.title = seo.title;
-
-    const setMeta = (
-      selector: string,
-      attribute: 'name' | 'property',
-      key: string,
-      content: string
-    ) => {
-      let el = document.querySelector<HTMLMetaElement>(selector);
-      if (!el) {
-        el = document.createElement('meta');
-        el.setAttribute(attribute, key);
-        document.head.appendChild(el);
-      }
-      el.setAttribute('content', content);
-    };
-
-    const origin = window.location.origin;
-    const canonicalUrl = `${origin}${seo.path}`;
-
-    setMeta('meta[name="description"]', 'name', 'description', seo.description);
-    setMeta('meta[name="keywords"]', 'name', 'keywords', seo.keywords);
-    setMeta('meta[property="og:title"]', 'property', 'og:title', seo.title);
-    setMeta('meta[property="og:description"]', 'property', 'og:description', seo.description);
-    setMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
-    const absoluteOgImage = seo.ogImage.startsWith('/')
-      ? `${origin}${seo.ogImage}`
-      : seo.ogImage;
-
-    setMeta('meta[property="og:image"]', 'property', 'og:image', absoluteOgImage);
-    setMeta('meta[property="og:image:alt"]', 'property', 'og:image:alt', seo.ogImageAlt);
-    setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', seo.title);
-    setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', seo.description);
-    setMeta('meta[name="twitter:image"]', 'name', 'twitter:image', absoluteOgImage);
-
-    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
-    if (!canonical) {
-      canonical = document.createElement('link');
-      canonical.setAttribute('rel', 'canonical');
-      document.head.appendChild(canonical);
-    }
-    canonical.setAttribute('href', canonicalUrl);
-
-    const existingArticleLd = document.getElementById('journal-article-jsonld');
-    if (route.page === 'journal') {
-      const script = existingArticleLd || document.createElement('script');
-      script.id = 'journal-article-jsonld';
-      script.setAttribute('type', 'application/ld+json');
-      script.textContent = JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Article',
-        headline: "The History of High Heels: From Men's Fashion to a Women's Style Icon",
-        description: seo.description,
-        keywords: seo.keywords,
-        image: seo.ogImage,
-        author: { '@type': 'Organization', name: 'THE SOLE EDIT' },
-        publisher: { '@type': 'Organization', name: 'THE SOLE EDIT' },
-        mainEntityOfPage: canonicalUrl,
-      });
-      if (!existingArticleLd) {
-        document.head.appendChild(script);
-      }
-    } else if (existingArticleLd) {
-      existingArticleLd.remove();
-    }
-
-    const existingBreadcrumbLd = document.getElementById('breadcrumb-jsonld');
-    if (route.page !== 'home') {
-      const crumbs: Array<{ name: string; item: string }> = [
-        { name: 'Home', item: `${origin}/` },
-      ];
-      if (
-        route.page === 'heels' ||
-        route.page === 'flats' ||
-        route.page === 'shoes' ||
-        route.page === 'boots'
-      ) {
-        crumbs.push({ name: 'Collections', item: `${origin}/collections` });
-      }
-      crumbs.push({
-        name:
-          route.page === 'journal'
-            ? 'History of High Heels'
-            : route.page === 'about'
-              ? 'About & Size Guide'
-              : route.page.charAt(0).toUpperCase() + route.page.slice(1),
-        item: canonicalUrl,
-      });
-
-      const script = existingBreadcrumbLd || document.createElement('script');
-      script.id = 'breadcrumb-jsonld';
-      script.setAttribute('type', 'application/ld+json');
-      script.textContent = JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'BreadcrumbList',
-        itemListElement: crumbs.map((crumb, index) => ({
-          '@type': 'ListItem',
-          position: index + 1,
-          name: crumb.name,
-          item: crumb.item,
-        })),
-      });
-      if (!existingBreadcrumbLd) {
-        document.head.appendChild(script);
-      }
-    } else if (existingBreadcrumbLd) {
-      existingBreadcrumbLd.remove();
-    }
+    applyDocumentSeo(route.page);
   }, [route.page]);
 
   useEffect(() => {
