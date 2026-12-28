@@ -1,5 +1,12 @@
+import { buildRouteJsonLd } from '../data/prerenderSeo';
 import { PAGE_SEO, SITE_ORIGIN } from '../data/routeSeo';
 import type { PageId } from '../data/types';
+
+const MANAGED_JSONLD_IDS = [
+  'journal-article-jsonld',
+  'itemlist-jsonld',
+  'breadcrumb-jsonld',
+] as const;
 
 export function getCanonicalUrl(path: string): string {
   return `${SITE_ORIGIN}${path}`;
@@ -58,64 +65,23 @@ export function applyDocumentSeo(page: PageId): void {
   setMetaTag('name', 'twitter:description', seo.description);
   setMetaTag('name', 'twitter:image', absoluteOgImage);
 
-  const existingArticleLd = document.getElementById('journal-article-jsonld');
-  if (page === 'journal') {
-    const script = existingArticleLd || document.createElement('script');
-    script.id = 'journal-article-jsonld';
-    script.setAttribute('type', 'application/ld+json');
-    script.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'Article',
-      headline: "The History of High Heels: From Men's Fashion to a Women's Style Icon",
-      description: seo.description,
-      keywords: seo.keywords,
-      image: absoluteOgImage,
-      author: { '@type': 'Organization', name: 'THE SOLE EDIT' },
-      publisher: { '@type': 'Organization', name: 'THE SOLE EDIT' },
-      mainEntityOfPage: canonicalUrl,
-    });
-    if (!existingArticleLd) {
-      document.head.appendChild(script);
+  const desiredBlocks = buildRouteJsonLd(seo);
+  const desiredIds = new Set(desiredBlocks.map((b) => b.id));
+
+  for (const id of MANAGED_JSONLD_IDS) {
+    if (!desiredIds.has(id)) {
+      document.getElementById(id)?.remove();
     }
-  } else if (existingArticleLd) {
-    existingArticleLd.remove();
   }
 
-  const existingBreadcrumbLd = document.getElementById('breadcrumb-jsonld');
-  if (page !== 'home') {
-    const crumbs: Array<{ name: string; item: string }> = [
-      { name: 'Home', item: `${SITE_ORIGIN}/` },
-    ];
-    if (page === 'heels' || page === 'flats' || page === 'shoes' || page === 'boots') {
-      crumbs.push({ name: 'Collections', item: `${SITE_ORIGIN}/collections` });
-    }
-    crumbs.push({
-      name:
-        page === 'journal'
-          ? 'History of High Heels'
-          : page === 'about'
-            ? 'About & Size Guide'
-            : page.charAt(0).toUpperCase() + page.slice(1),
-      item: canonicalUrl,
-    });
-
-    const script = existingBreadcrumbLd || document.createElement('script');
-    script.id = 'breadcrumb-jsonld';
-    script.setAttribute('type', 'application/ld+json');
-    script.textContent = JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: crumbs.map((crumb, index) => ({
-        '@type': 'ListItem',
-        position: index + 1,
-        name: crumb.name,
-        item: crumb.item,
-      })),
-    });
-    if (!existingBreadcrumbLd) {
+  for (const block of desiredBlocks) {
+    let script = document.getElementById(block.id) as HTMLScriptElement | null;
+    if (!script) {
+      script = document.createElement('script');
+      script.id = block.id;
+      script.setAttribute('type', 'application/ld+json');
       document.head.appendChild(script);
     }
-  } else if (existingBreadcrumbLd) {
-    existingBreadcrumbLd.remove();
+    script.textContent = JSON.stringify(block.data);
   }
 }

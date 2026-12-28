@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 import {ROUTE_SEO_LIST, SITE_ORIGIN} from './src/data/routeSeo';
+import {buildFallbackRootHtml, buildRouteJsonLd} from './src/data/prerenderSeo';
 
 function escapeHtmlAttr(value: string): string {
   return value
@@ -44,6 +45,10 @@ function injectRouteSeo(
     '',
   );
   html = html.replace(
+    /<script\s+id="(?:journal-article-jsonld|itemlist-jsonld|breadcrumb-jsonld)"[^>]*>[\s\S]*?<\/script>\s*/gi,
+    '',
+  );
+  html = html.replace(
     /<title>[\s\S]*?<\/title>/i,
     `<title>${escapeHtmlAttr(seo.title)}</title>`,
   );
@@ -63,6 +68,22 @@ function injectRouteSeo(
   html = replaceMetaTag(html, 'name', 'twitter:title', seo.title);
   html = replaceMetaTag(html, 'name', 'twitter:description', seo.description);
   html = replaceMetaTag(html, 'name', 'twitter:image', ogImageUrl);
+
+  const jsonLdScripts = buildRouteJsonLd(seo)
+    .map(
+      (block) =>
+        `    <script id="${block.id}" type="application/ld+json">${JSON.stringify(block.data).replace(/</g, '\\u003c')}</script>`,
+    )
+    .join('\n');
+  if (jsonLdScripts) {
+    html = html.replace('  </head>', `${jsonLdScripts}\n  </head>`);
+  }
+
+  const fallbackHtml = buildFallbackRootHtml(seo);
+  html = html.replace(
+    '<div id="root"></div>',
+    `<div id="root">${fallbackHtml}</div>`,
+  );
 
   return html;
 }
